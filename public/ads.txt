@@ -1,8 +1,10 @@
 # ads.txt — IAB Authorized Digital Sellers file for Google AdSense.
 #
-# After AdSense approval, uncomment the line below and replace
-# pub-0000000000000000 with your publisher ID (found in AdSense under
-# Account → Settings → Account information), then commit, push and redeploy.
-# Google's crawler must be able to fetch https://pcpower.concreteinfo.net/ads.txt
+# Publisher ID ca-pub-8599682152885332, uncommented 2026-12-01.
 #
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# Google reads ads.txt from the ROOT domain only — AdSense does not accept
+# subdomains as sites, so the record that authorizes this inventory lives at
+# https://concreteinfo.net/ads.txt. This copy ships with the site so the
+# record is not forgotten if the site ever moves to its own domain.
+#
+google.com, pub-8599682152885332, DIRECT, f08c47fec0942fa0
