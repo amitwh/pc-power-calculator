@@ -33,8 +33,9 @@
     <meta name="apple-mobile-web-app-title" content="PC Power" />
     <!-- frame-ancestors 'none' is intentionally HTTP-only — HTML spec disallows
          it in <meta> tags. Enforced via nginx/default.conf instead.
-         CSP also allowlists Google AdSense hosts (2026-11-05) — inert until a
-         deployment sets VITE_ADSENSE_CLIENT; synced with nginx + public/_headers.
+         CSP also allowlists Google AdSense hosts (2026-11-05) — exercised by
+         the static site tag below since 2026-11-30; synced with nginx +
+         public/_headers.
          2026-11-22: the Google Tag Manager container was removed. Its GA4 tag
          already tracked this site, so loading gtag.js as well would have counted
          every page view twice; GA4 now arrives directly, gated by the app's own
@@ -51,6 +52,13 @@
          src/lib/analytics/gtag.ts once the deployment sets
          VITE_GA4_MEASUREMENT_ID, which keeps it behind the app's own Consent
          Mode v2 banner — the GTM container fired before any consent was given. -->
+    <!-- Google AdSense site tag for pcpower.concreteinfo.net. Google's
+         verification crawler reads it from the served HTML, so it lives here
+         rather than in the consent-gated loader (lib/analytics/adsense.ts):
+         the app's ad slots stay behind getConsent() and render nothing until
+         the deployment sets VITE_ADSENSE_CLIENT at build time. -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8599682152885332"
+         crossorigin="anonymous"></script>
   </head>
   <body>
     <div id="root">
