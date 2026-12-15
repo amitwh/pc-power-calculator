@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "slug": "pc-power-calculator",
+  "name": "PC Power Calculator",
+  "path": "PC_Power_Calculator",
+  "classification": "product",
+  "platform": "web",
+  "license_mode": "cloud",
+  "description": "Web calculator for PC power draw and running cost.",
+  "subjects": [
+    "user",
+    "device",
+    "domain",
+    "subscriber"
+  ],
+  "stack": [
+    "react",
+    "vite"
+  ],
+  "sdk": {
+    "language": "javascript",
+    "source": "sdks/javascript"
+  },
+  "call_home": {
+    "interval_hours": 24,
+    "grace_hours": 72
+  },
+  "env": {
+    "server_url": "LICENSING_SERVER_URL",
+    "app_slug": "LICENSING_APP_SLUG",
+    "public_key": "LICENSING_PUBLIC_KEY",
+    "serial_key": "LICENSING_KEY",
+    "api_key": "LICENSING_API_KEY"
+  },
+  "plans": [
+    {
+      "name": "Starter",
+      "description": "Small team rollout",
+      "seat_limit": 1,
+      "term_days": 365,
+      "billing_cycle": "monthly",
+      "is_popular": false,
+      "sort_order": 10
+    },
+    {
+      "name": "Professional",
+      "description": "Standard commercial plan",
+      "seat_limit": 1,
+      "term_days": 365,
+      "billing_cycle": "monthly",
+      "is_popular": true,
+      "sort_order": 20
+    },
+    {
+      "name": "Enterprise",
+      "description": "Unlimited seats, priority support",
+      "seat_limit": null,
+      "term_days": 365,
+      "billing_cycle": "monthly",
+      "is_popular": false,
+      "sort_order": 30
+    }
+  ]
+}
