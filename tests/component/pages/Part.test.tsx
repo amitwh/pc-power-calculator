@@ -44,7 +44,9 @@ describe('/parts/:id', () => {
     expect(screen.queryByRole('link', { name: /Intel GMA 900/i })).not.toBeInTheDocument();
 
     if (screen.queryByText(/Lower-power parts in the same category/i)) {
-      expect(screen.getByRole('link', { name: /NVIDIA GeForce GT 1030/i })).toBeInTheDocument();
+      // The list is capped at five parts nearest below this card's TDP, so the
+      // exact set grows as the catalog does; assert a modern same-era option.
+      expect(screen.getByRole('link', { name: /Intel Arc A370M/i })).toBeInTheDocument();
     }
   });
 

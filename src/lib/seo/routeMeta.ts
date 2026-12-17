@@ -35,7 +35,7 @@ export interface PageMeta {
 
 /** The home page's description — also the WebApplication JSON-LD copy. */
 export const ROOT_DESCRIPTION =
-  "Estimate your PC's power draw, yearly electricity use and running cost — 2,200+ CPUs, GPUs and parts, local tariffs in any currency, shareable comparison and a PDF report.";
+  "Estimate your PC's power draw, yearly electricity use and running cost — 2,500+ CPUs, GPUs and parts, local tariffs in any currency, shareable comparison and a PDF report.";
 
 /**
  * The guides hub's one-liner. It is also the visible `lede` on the hub page —

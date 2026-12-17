@@ -90,6 +90,23 @@ describe('era-specific component profiles', () => {
     expect(componentPowerW(ide, 1)).toBe(10); // ide_hdd active
   });
 
+  test('storage uses idle_profile or interface/type instead of defaulting to NVMe', () => {
+    const sata = part('storage', 3, { interface: 'SATA', idle_profile: 'sata_ssd' });
+    expect(componentPowerW(sata, 0)).toBeCloseTo(0.5, 5);
+    expect(componentPowerW(sata, 1)).toBeCloseTo(3, 5);
+
+    const hddByType = part('storage', 8, { type: 'HDD' });
+    expect(componentPowerW(hddByType, 0)).toBeCloseTo(5, 5);
+    expect(componentPowerW(hddByType, 1)).toBeCloseTo(8, 5);
+
+    // SATA without rpm/type is treated as a SATA SSD…
+    const sataByInterface = part('storage', 3, { interface: 'SATA' });
+    expect(componentPowerW(sataByInterface, 0)).toBeCloseTo(0.5, 5);
+    // …but an rpm value identifies a spinning disk.
+    const hddByRpm = part('storage', 8, { interface: 'SATA', rpm: 7200 });
+    expect(componentPowerW(hddByRpm, 1)).toBeCloseTo(8, 5);
+  });
+
   test('DDR1 sticks draw more than modern DDR5', () => {
     const ddr1 = part('ram', 7, { generation: 'DDR' });
     const ddr2 = part('ram', 5, { generation: 'DDR2' });

@@ -1,0 +1,1596 @@
+[
+  {
+    "id": "cpu-amd-ryzen-5-5500",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 5500",
+    "releaseYear": 2022,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.2,
+      "igpu": false
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-5500gt",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 5500GT",
+    "releaseYear": 2024,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.4,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-4500",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 4500",
+    "releaseYear": 2022,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.1,
+      "igpu": false
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-4600g",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 4600G",
+    "releaseYear": 2022,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4",
+      "base_clock_ghz": 3.7,
+      "boost_clock_ghz": 4.2,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-4600ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 4600GE",
+    "releaseYear": 2020,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM4",
+      "base_clock_ghz": 3.3,
+      "boost_clock_ghz": 4.2,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-4700g",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 4700G",
+    "releaseYear": 2020,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "AM4",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.4,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-4700ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 4700GE",
+    "releaseYear": 2020,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "AM4",
+      "base_clock_ghz": 3.1,
+      "boost_clock_ghz": 4.3,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-3-4300g",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 3 4300G",
+    "releaseYear": 2020,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "AM4",
+      "base_clock_ghz": 3.8,
+      "boost_clock_ghz": 4.0,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-3-4300ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 3 4300GE",
+    "releaseYear": 2020,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "AM4",
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 4.0,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7500f",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 7500F",
+    "releaseYear": 2023,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "AM5",
+      "base_clock_ghz": 3.7,
+      "boost_clock_ghz": 5.0,
+      "igpu": false
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-3-5300g",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 3 5300G",
+    "releaseYear": 2021,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "AM4",
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 4.2,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-3-5300ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 3 5300GE",
+    "releaseYear": 2021,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "AM4",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.2,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-athlon-200ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Athlon 200GE",
+    "releaseYear": 2018,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 2,
+      "threads": 4,
+      "socket": "AM4",
+      "base_clock_ghz": 3.2,
+      "boost_clock_ghz": 3.2,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-athlon-220ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Athlon 220GE",
+    "releaseYear": 2018,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 2,
+      "threads": 4,
+      "socket": "AM4",
+      "base_clock_ghz": 3.4,
+      "boost_clock_ghz": 3.4,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-athlon-240ge",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Athlon 240GE",
+    "releaseYear": 2018,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 2,
+      "threads": 4,
+      "socket": "AM4",
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 3.5,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-athlon-3000g",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Athlon 3000G",
+    "releaseYear": 2019,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 2,
+      "threads": 4,
+      "socket": "AM4",
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 3.5,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-2500x",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 2500X",
+    "releaseYear": 2018,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "AM4",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 4.0,
+      "igpu": false
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-3-2300x",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 3 2300X",
+    "releaseYear": 2018,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 4,
+      "threads": 4,
+      "socket": "AM4",
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 4.0,
+      "igpu": false
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-9-7845hx",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 9 7845HX",
+    "releaseYear": 2023,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 12,
+      "threads": 24,
+      "socket": "FL1",
+      "base_clock_ghz": 3.0,
+      "boost_clock_ghz": 5.2,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-7745hx",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 7745HX",
+    "releaseYear": 2023,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FL1",
+      "base_clock_ghz": 3.6,
+      "boost_clock_ghz": 5.1,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7645hx",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 7645HX",
+    "releaseYear": 2023,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "FL1",
+      "base_clock_ghz": 4.0,
+      "boost_clock_ghz": 5.0,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-9-8945hx",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 9 8945HX",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 16,
+      "threads": 32,
+      "socket": "FL1",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-7840u",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 7840U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP8",
+      "base_clock_ghz": 3.3,
+      "boost_clock_ghz": 5.1,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7640u",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 7640U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "FP8",
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 4.9,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-7735u",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 7735U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP7",
+      "base_clock_ghz": 2.7,
+      "boost_clock_ghz": 4.75,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7535u",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 7535U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "FP7",
+      "base_clock_ghz": 2.9,
+      "boost_clock_ghz": 4.55,
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-8840hs",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 8840HS",
+    "releaseYear": 2024,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP8",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-9-270",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 9 270",
+    "releaseYear": 2025,
+    "tdp_w": 45,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP8",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-7-260",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 260",
+    "releaseYear": 2025,
+    "tdp_w": 45,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP8",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-5-240",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 240",
+    "releaseYear": 2025,
+    "tdp_w": 45,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "FP8",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-ai-7-350",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen AI 7 350",
+    "releaseYear": 2025,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP8",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-ai-5-340",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen AI 5 340",
+    "releaseYear": 2025,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 6,
+      "threads": 12,
+      "socket": "FP8",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-amd-ryzen-ai-max-385",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen AI Max 385",
+    "releaseYear": 2025,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 8,
+      "threads": 16,
+      "socket": "FP11",
+      "igpu": true
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i3-14100f",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i3-14100F",
+    "releaseYear": 2024,
+    "tdp_w": 60,
+    "specs": {
+      "cores": 4,
+      "threads": 8,
+      "socket": "LGA1700",
+      "base_clock_ghz": 3.5,
+      "boost_clock_ghz": 4.7,
+      "igpu": false
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-225f",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 225F",
+    "releaseYear": 2025,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 10,
+      "threads": 10,
+      "socket": "LGA1851",
+      "igpu": false,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-235",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 235",
+    "releaseYear": 2025,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 14,
+      "threads": 14,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-245",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 245",
+    "releaseYear": 2025,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 14,
+      "threads": 14,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-265",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 265",
+    "releaseYear": 2025,
+    "tdp_w": 65,
+    "specs": {
+      "cores": 20,
+      "threads": 20,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-225t",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 225T",
+    "releaseYear": 2025,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 10,
+      "threads": 10,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-245t",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 245T",
+    "releaseYear": 2025,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 14,
+      "threads": 14,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-265t",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 265T",
+    "releaseYear": 2025,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 20,
+      "threads": 20,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-9-285t",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 9 285T",
+    "releaseYear": 2025,
+    "tdp_w": 35,
+    "specs": {
+      "cores": 24,
+      "threads": 24,
+      "socket": "LGA1851",
+      "igpu": true,
+      "tdp_mode": "base"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-1240p",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-1240P",
+    "releaseYear": 2022,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 12,
+      "threads": 16,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i7-1260p",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i7-1260P",
+    "releaseYear": 2022,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 12,
+      "threads": 16,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i7-1280p",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i7-1280P",
+    "releaseYear": 2022,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 14,
+      "threads": 20,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-1335u",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-1335U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 10,
+      "threads": 12,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i7-1355u",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i7-1355U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 10,
+      "threads": 12,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-1340p",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-1340P",
+    "releaseYear": 2023,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 12,
+      "threads": 16,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i7-1360p",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i7-1360P",
+    "releaseYear": 2023,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 12,
+      "threads": 16,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-13500h",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-13500H",
+    "releaseYear": 2023,
+    "tdp_w": 45,
+    "specs": {
+      "cores": 12,
+      "threads": 16,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-13450hx",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-13450HX",
+    "releaseYear": 2023,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 10,
+      "threads": 16,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i9-13900hk",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i9-13900HK",
+    "releaseYear": 2023,
+    "tdp_w": 45,
+    "specs": {
+      "cores": 14,
+      "threads": 20,
+      "socket": "BGA1744",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i9-13900hx",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i9-13900HX",
+    "releaseYear": 2023,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 24,
+      "threads": 32,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-14450hx",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-14450HX",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 10,
+      "threads": 16,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i5-14500hx",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-14500HX",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 14,
+      "threads": 20,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-i7-14650hx",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i7-14650HX",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 16,
+      "threads": 24,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-125u",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 125U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 12,
+      "threads": 14,
+      "socket": "BGA2049",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-135u",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 135U",
+    "releaseYear": 2024,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 12,
+      "threads": 14,
+      "socket": "BGA2049",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-155u",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 155U",
+    "releaseYear": 2023,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 12,
+      "threads": 14,
+      "socket": "BGA2049",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-165u",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 165U",
+    "releaseYear": 2024,
+    "tdp_w": 15,
+    "specs": {
+      "cores": 12,
+      "threads": 14,
+      "socket": "BGA2049",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-225h",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 225H",
+    "releaseYear": 2025,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 14,
+      "threads": 14,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-235h",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 235H",
+    "releaseYear": 2025,
+    "tdp_w": 28,
+    "specs": {
+      "cores": 14,
+      "threads": 14,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-265h",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 265H",
+    "releaseYear": 2025,
+    "tdp_w": 45,
+    "specs": {
+      "cores": 16,
+      "threads": 16,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-255hx",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 255HX",
+    "releaseYear": 2025,
+    "tdp_w": 55,
+    "specs": {
+      "cores": 20,
+      "threads": 20,
+      "socket": "BGA1964",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-226v",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 226V",
+    "releaseYear": 2024,
+    "tdp_w": 17,
+    "specs": {
+      "cores": 8,
+      "threads": 8,
+      "socket": "BGA1923",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-236v",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 236V",
+    "releaseYear": 2024,
+    "tdp_w": 17,
+    "specs": {
+      "cores": 8,
+      "threads": 8,
+      "socket": "BGA1923",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-5-238v",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 5 238V",
+    "releaseYear": 2024,
+    "tdp_w": 17,
+    "specs": {
+      "cores": 8,
+      "threads": 8,
+      "socket": "BGA1923",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cpu-intel-core-ultra-7-256v",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core Ultra 7 256V",
+    "releaseYear": 2024,
+    "tdp_w": 17,
+    "specs": {
+      "cores": 8,
+      "threads": 8,
+      "socket": "BGA1923",
+      "igpu": true,
+      "form_factor": "mobile"
+    },
+    "source": "intel-ark",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-5050-laptop-gpu",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 5050 Laptop GPU",
+    "releaseYear": 2025,
+    "tdp_w": 100,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR7"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-rtx-pro-6000-blackwell-max-q",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "RTX PRO 6000 Blackwell Max-Q",
+    "releaseYear": 2025,
+    "tdp_w": 300,
+    "specs": {
+      "vram_gb": 96,
+      "vram_type": "GDDR7"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-rtx-pro-5000-blackwell",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "RTX PRO 5000 Blackwell",
+    "releaseYear": 2025,
+    "tdp_w": 300,
+    "specs": {
+      "vram_gb": 48,
+      "vram_type": "GDDR7"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-rtx-pro-4500-blackwell",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "RTX PRO 4500 Blackwell",
+    "releaseYear": 2025,
+    "tdp_w": 200,
+    "specs": {
+      "vram_gb": 32,
+      "vram_type": "GDDR7"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-rtx-pro-2000-blackwell",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "RTX PRO 2000 Blackwell",
+    "releaseYear": 2025,
+    "tdp_w": 70,
+    "specs": {
+      "vram_gb": 16,
+      "vram_type": "GDDR7"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-a10",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "A10",
+    "releaseYear": 2021,
+    "tdp_w": 150,
+    "specs": {
+      "vram_gb": 24,
+      "vram_type": "GDDR6"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-a30",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "A30",
+    "releaseYear": 2021,
+    "tdp_w": 165,
+    "specs": {
+      "vram_gb": 24,
+      "vram_type": "HBM2"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-a40",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "A40",
+    "releaseYear": 2021,
+    "tdp_w": 300,
+    "specs": {
+      "vram_gb": 48,
+      "vram_type": "GDDR6"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-a100-pcie-80gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "A100 PCIe 80GB",
+    "releaseYear": 2021,
+    "tdp_w": 300,
+    "specs": {
+      "vram_gb": 80,
+      "vram_type": "HBM2e"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-a100-sxm-80gb",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "A100 SXM 80GB",
+    "releaseYear": 2020,
+    "tdp_w": 400,
+    "specs": {
+      "vram_gb": 80,
+      "vram_type": "HBM2e"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-h100-pcie",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "H100 PCIe",
+    "releaseYear": 2022,
+    "tdp_w": 350,
+    "specs": {
+      "vram_gb": 80,
+      "vram_type": "HBM3"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-h100-sxm",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "H100 SXM",
+    "releaseYear": 2022,
+    "tdp_w": 700,
+    "specs": {
+      "vram_gb": 80,
+      "vram_type": "HBM3"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-h200-sxm",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "H200 SXM",
+    "releaseYear": 2024,
+    "tdp_w": 700,
+    "specs": {
+      "vram_gb": 141,
+      "vram_type": "HBM3e"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-b200-sxm",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "B200 SXM",
+    "releaseYear": 2024,
+    "tdp_w": 1000,
+    "specs": {
+      "vram_gb": 192,
+      "vram_type": "HBM3e"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-l4",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "L4",
+    "releaseYear": 2023,
+    "tdp_w": 72,
+    "specs": {
+      "vram_gb": 24,
+      "vram_type": "GDDR6"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-nvidia-l40s",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "L40S",
+    "releaseYear": 2023,
+    "tdp_w": 350,
+    "specs": {
+      "vram_gb": 48,
+      "vram_type": "GDDR6"
+    },
+    "source": "nvidia.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-9070-gre",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 9070 GRE",
+    "releaseYear": 2025,
+    "tdp_w": 220,
+    "specs": {
+      "vram_gb": 12,
+      "vram_type": "GDDR6"
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-9060",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 9060",
+    "releaseYear": 2025,
+    "tdp_w": 150,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-7650-gre",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 7650 GRE",
+    "releaseYear": 2025,
+    "tdp_w": 170,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-7600m-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 7600M XT",
+    "releaseYear": 2023,
+    "tdp_w": 120,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-7600m",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 7600M",
+    "releaseYear": 2023,
+    "tdp_w": 90,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-7700s",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 7700S",
+    "releaseYear": 2023,
+    "tdp_w": 100,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-amd-radeon-rx-7600s",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 7600S",
+    "releaseYear": 2023,
+    "tdp_w": 75,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "amd.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-pro-b50",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc Pro B50",
+    "releaseYear": 2025,
+    "tdp_w": 70,
+    "specs": {
+      "vram_gb": 16,
+      "vram_type": "GDDR6"
+    },
+    "source": "intel.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-pro-b60",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc Pro B60",
+    "releaseYear": 2025,
+    "tdp_w": 200,
+    "specs": {
+      "vram_gb": 24,
+      "vram_type": "GDDR6"
+    },
+    "source": "intel.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-a370m",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc A370M",
+    "releaseYear": 2022,
+    "tdp_w": 50,
+    "specs": {
+      "vram_gb": 4,
+      "vram_type": "GDDR6"
+    },
+    "source": "intel.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-a550m",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc A550M",
+    "releaseYear": 2022,
+    "tdp_w": 60,
+    "specs": {
+      "vram_gb": 8,
+      "vram_type": "GDDR6"
+    },
+    "source": "intel.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-a730m",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc A730M",
+    "releaseYear": 2022,
+    "tdp_w": 80,
+    "specs": {
+      "vram_gb": 12,
+      "vram_type": "GDDR6"
+    },
+    "source": "intel.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-a770m",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc A770M",
+    "releaseYear": 2022,
+    "tdp_w": 120,
+    "specs": {
+      "vram_gb": 16,
+      "vram_type": "GDDR6"
+    },
+    "source": "intel.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "gpu-intel-arc-graphics-130v",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc Graphics 130V",
+    "releaseYear": 2024,
+    "tdp_w": 30,
+    "specs": {
+      "vram_gb": 0,
+      "vram_type": "shared"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  }
+]

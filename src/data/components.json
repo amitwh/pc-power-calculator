@@ -1,6 +1,6 @@
 {
- "version": "2026-10-29",
- "lastUpdated": "2026-10-29",
+ "version": "2026-12-17",
+ "lastUpdated": "2026-12-17",
  "components": [
   {
    "id": "cpu-amd-athlon-1000",
@@ -3352,6 +3352,60 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cpu-amd-athlon-200ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Athlon 200GE",
+   "releaseYear": 2018,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 2,
+    "threads": 4,
+    "socket": "AM4",
+    "base_clock_ghz": 3.2,
+    "boost_clock_ghz": 3.2,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-athlon-220ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Athlon 220GE",
+   "releaseYear": 2018,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 2,
+    "threads": 4,
+    "socket": "AM4",
+    "base_clock_ghz": 3.4,
+    "boost_clock_ghz": 3.4,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-athlon-240ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Athlon 240GE",
+   "releaseYear": 2018,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 2,
+    "threads": 4,
+    "socket": "AM4",
+    "base_clock_ghz": 3.5,
+    "boost_clock_ghz": 3.5,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-3-2200g",
    "category": "cpu",
    "brand": "AMD",
@@ -3366,6 +3420,24 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-3-2300x",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 3 2300X",
+   "releaseYear": 2018,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 4,
+    "threads": 4,
+    "socket": "AM4",
+    "base_clock_ghz": 3.5,
+    "boost_clock_ghz": 4,
+    "igpu": false
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen5-2400g",
@@ -3383,6 +3455,24 @@
    },
    "source": "amd-product-page",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cpu-amd-ryzen-5-2500x",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 2500X",
+   "releaseYear": 2018,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 4,
+    "threads": 8,
+    "socket": "AM4",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 4,
+    "igpu": false
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen5-2600",
@@ -3503,6 +3593,24 @@
    },
    "source": "amd-product-page",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cpu-amd-athlon-3000g",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Athlon 3000G",
+   "releaseYear": 2019,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 2,
+    "threads": 4,
+    "socket": "AM4",
+    "base_clock_ghz": 3.5,
+    "boost_clock_ghz": 3.5,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-epyc-7232p",
@@ -3986,6 +4094,42 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-3-4300g",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 3 4300G",
+   "releaseYear": 2020,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 4,
+    "threads": 8,
+    "socket": "AM4",
+    "base_clock_ghz": 3.8,
+    "boost_clock_ghz": 4,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-3-4300ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 3 4300GE",
+   "releaseYear": 2020,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 4,
+    "threads": 8,
+    "socket": "AM4",
+    "base_clock_ghz": 3.5,
+    "boost_clock_ghz": 4,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-3-4300u",
    "category": "cpu",
    "brand": "AMD",
@@ -4066,6 +4210,24 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-5-4600ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 4600GE",
+   "releaseYear": 2020,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM4",
+    "base_clock_ghz": 3.3,
+    "boost_clock_ghz": 4.2,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-amd-ryzen5-4600h",
    "category": "cpu",
    "brand": "AMD",
@@ -4114,6 +4276,42 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-7-4700g",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 4700G",
+   "releaseYear": 2020,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "AM4",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 4.4,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-7-4700ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 4700GE",
+   "releaseYear": 2020,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "AM4",
+    "base_clock_ghz": 3.1,
+    "boost_clock_ghz": 4.3,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen-7-4700u",
@@ -4531,6 +4729,42 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cpu-amd-ryzen-3-5300g",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 3 5300G",
+   "releaseYear": 2021,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 4,
+    "threads": 8,
+    "socket": "AM4",
+    "base_clock_ghz": 4,
+    "boost_clock_ghz": 4.2,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-3-5300ge",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 3 5300GE",
+   "releaseYear": 2021,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 4,
+    "threads": 8,
+    "socket": "AM4",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 4.2,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-3-5300u",
    "category": "cpu",
    "brand": "AMD",
@@ -4810,6 +5044,60 @@
    },
    "source": "amd.com",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cpu-amd-ryzen-5-4500",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 4500",
+   "releaseYear": 2022,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM4",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 4.1,
+    "igpu": false
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-5-4600g",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 4600G",
+   "releaseYear": 2022,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM4",
+    "base_clock_ghz": 3.7,
+    "boost_clock_ghz": 4.2,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-5-5500",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 5500",
+   "releaseYear": 2022,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM4",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 4.2,
+    "igpu": false
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen-5-5600",
@@ -5280,6 +5568,24 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-5-7500f",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 7500F",
+   "releaseYear": 2023,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM5",
+    "base_clock_ghz": 3.7,
+    "boost_clock_ghz": 5,
+    "igpu": false
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-5-7535hs",
    "category": "cpu",
    "brand": "AMD",
@@ -5294,6 +5600,24 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-5-7535u",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 7535U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "FP7",
+    "base_clock_ghz": 2.9,
+    "boost_clock_ghz": 4.55,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen-5-7600",
@@ -5360,6 +5684,42 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-5-7640u",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 7640U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "FP8",
+    "base_clock_ghz": 3.5,
+    "boost_clock_ghz": 4.9,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-5-7645hx",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 7645HX",
+   "releaseYear": 2023,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "FL1",
+    "base_clock_ghz": 4,
+    "boost_clock_ghz": 5,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-7-7700x",
    "category": "cpu",
    "brand": "AMD",
@@ -5389,6 +5749,42 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-7-7735u",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 7735U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP7",
+    "base_clock_ghz": 2.7,
+    "boost_clock_ghz": 4.75,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-7-7745hx",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 7745HX",
+   "releaseYear": 2023,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FL1",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 5.1,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen-7-7800x3d",
@@ -5438,6 +5834,42 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-7-7840u",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 7840U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP8",
+    "base_clock_ghz": 3.3,
+    "boost_clock_ghz": 5.1,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-9-7845hx",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 9 7845HX",
+   "releaseYear": 2023,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 12,
+    "threads": 24,
+    "socket": "FL1",
+    "base_clock_ghz": 3,
+    "boost_clock_ghz": 5.2,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen9-7900x3d",
@@ -5732,6 +6164,24 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-5-5500gt",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 5500GT",
+   "releaseYear": 2024,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "AM4",
+    "base_clock_ghz": 3.6,
+    "boost_clock_ghz": 4.4,
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-5-5600gt",
    "category": "cpu",
    "brand": "AMD",
@@ -5943,6 +6393,22 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cpu-amd-ryzen-7-8840hs",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 8840HS",
+   "releaseYear": 2024,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP8",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-7-8840u",
    "category": "cpu",
    "brand": "AMD",
@@ -6090,6 +6556,22 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-9-8945hx",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 9 8945HX",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 16,
+    "threads": 32,
+    "socket": "FL1",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-9-9900x",
    "category": "cpu",
    "brand": "AMD",
@@ -6168,6 +6650,22 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-5-240",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 5 240",
+   "releaseYear": 2025,
+   "tdp_w": 45,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "FP8",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-5-9600",
    "category": "cpu",
    "brand": "AMD",
@@ -6182,6 +6680,38 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-7-260",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 7 260",
+   "releaseYear": 2025,
+   "tdp_w": 45,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP8",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-9-270",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen 9 270",
+   "releaseYear": 2025,
+   "tdp_w": 45,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP8",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen-9-9900x3d",
@@ -6216,6 +6746,38 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-amd-ryzen-ai-5-340",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen AI 5 340",
+   "releaseYear": 2025,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 6,
+    "threads": 12,
+    "socket": "FP8",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-amd-ryzen-ai-7-350",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen AI 7 350",
+   "releaseYear": 2025,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP8",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-amd-ryzen-ai-9-hx-375",
    "category": "cpu",
    "brand": "AMD",
@@ -6230,6 +6792,22 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-amd-ryzen-ai-max-385",
+   "category": "cpu",
+   "brand": "AMD",
+   "model": "Ryzen AI Max 385",
+   "releaseYear": 2025,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 8,
+    "threads": 16,
+    "socket": "FP11",
+    "igpu": true
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-amd-ryzen-ai-max-390",
@@ -14281,6 +14859,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i5-1240p",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-1240P",
+   "releaseYear": 2022,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 12,
+    "threads": 16,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-i5-12450h",
    "category": "cpu",
    "brand": "Intel",
@@ -14436,6 +15031,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i7-1260p",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i7-1260P",
+   "releaseYear": 2022,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 12,
+    "threads": 16,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-i7-12650h",
    "category": "cpu",
    "brand": "Intel",
@@ -14572,6 +15184,23 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-intel-core-i7-1280p",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i7-1280P",
+   "releaseYear": 2022,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 14,
+    "threads": 20,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-intel-i7-13700kf",
@@ -14778,6 +15407,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i5-1335u",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-1335U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 10,
+    "threads": 12,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-intel-i5-13400",
    "category": "cpu",
    "brand": "Intel",
@@ -14811,6 +15457,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i5-1340p",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-1340P",
+   "releaseYear": 2023,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 12,
+    "threads": 16,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-i5-13420h",
    "category": "cpu",
    "brand": "Intel",
@@ -14829,6 +15492,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i5-13450hx",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-13450HX",
+   "releaseYear": 2023,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 10,
+    "threads": 16,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-intel-i5-13500",
    "category": "cpu",
    "brand": "Intel",
@@ -14845,6 +15525,23 @@
    },
    "source": "ark.intel.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-intel-core-i5-13500h",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-13500H",
+   "releaseYear": 2023,
+   "tdp_w": 45,
+   "specs": {
+    "cores": 12,
+    "threads": 16,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-intel-i5-13600t",
@@ -14914,6 +15611,40 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cpu-intel-core-i7-1355u",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i7-1355U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 10,
+    "threads": 12,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-i7-1360p",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i7-1360P",
+   "releaseYear": 2023,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 12,
+    "threads": 16,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-mobile-intel-i7-13650hx",
@@ -15140,6 +15871,40 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cpu-intel-core-i9-13900hk",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i9-13900HK",
+   "releaseYear": 2023,
+   "tdp_w": 45,
+   "specs": {
+    "cores": 14,
+    "threads": 20,
+    "socket": "BGA1744",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-i9-13900hx",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i9-13900HX",
+   "releaseYear": 2023,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 24,
+    "threads": 32,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-intel-i9-13900k",
    "category": "cpu",
    "brand": "Intel",
@@ -15242,6 +16007,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cpu-intel-core-ultra-5-125u",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 125U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 12,
+    "threads": 14,
+    "socket": "BGA2049",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-core-ultra-5-135h",
    "category": "cpu",
    "brand": "Intel",
@@ -15276,6 +16058,23 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-155u",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 155U",
+   "releaseYear": 2023,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 12,
+    "threads": 14,
+    "socket": "BGA2049",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-mobile-intel-core-ultra-9-185h",
@@ -15474,6 +16273,24 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i3-14100f",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i3-14100F",
+   "releaseYear": 2024,
+   "tdp_w": 60,
+   "specs": {
+    "cores": 4,
+    "threads": 8,
+    "socket": "LGA1700",
+    "base_clock_ghz": 3.5,
+    "boost_clock_ghz": 4.7,
+    "igpu": false
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-intel-i5-14400",
    "category": "cpu",
    "brand": "Intel",
@@ -15507,6 +16324,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i5-14450hx",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-14450HX",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 10,
+    "threads": 16,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-intel-i5-14500",
    "category": "cpu",
    "brand": "Intel",
@@ -15525,6 +16359,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-i5-14500hx",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i5-14500HX",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 14,
+    "threads": 20,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-intel-i5-14600t",
    "category": "cpu",
    "brand": "Intel",
@@ -15540,6 +16391,23 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cpu-intel-core-i7-14650hx",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core i7-14650HX",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 16,
+    "threads": 24,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-intel-i7-14700",
@@ -15712,6 +16580,40 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cpu-intel-core-ultra-5-135u",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 135U",
+   "releaseYear": 2024,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 12,
+    "threads": 14,
+    "socket": "BGA2049",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-226v",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 226V",
+   "releaseYear": 2024,
+   "tdp_w": 17,
+   "specs": {
+    "cores": 8,
+    "threads": 8,
+    "socket": "BGA1923",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-core-ultra-5-228v",
    "category": "cpu",
    "brand": "Intel",
@@ -15728,6 +16630,40 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-236v",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 236V",
+   "releaseYear": 2024,
+   "tdp_w": 17,
+   "specs": {
+    "cores": 8,
+    "threads": 8,
+    "socket": "BGA1923",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-238v",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 238V",
+   "releaseYear": 2024,
+   "tdp_w": 17,
+   "specs": {
+    "cores": 8,
+    "threads": 8,
+    "socket": "BGA1923",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-intel-core-ultra-5-245k",
@@ -15784,6 +16720,40 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-165u",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 165U",
+   "releaseYear": 2024,
+   "tdp_w": 15,
+   "specs": {
+    "cores": 12,
+    "threads": 14,
+    "socket": "BGA2049",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-256v",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 256V",
+   "releaseYear": 2024,
+   "tdp_w": 17,
+   "specs": {
+    "cores": 8,
+    "threads": 8,
+    "socket": "BGA1923",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-mobile-intel-core-ultra-7-258v",
@@ -15946,6 +16916,125 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-ultra-5-225f",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 225F",
+   "releaseYear": 2025,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 10,
+    "threads": 10,
+    "socket": "LGA1851",
+    "igpu": false,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-225h",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 225H",
+   "releaseYear": 2025,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 14,
+    "threads": 14,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-225t",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 225T",
+   "releaseYear": 2025,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 10,
+    "threads": 10,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-235",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 235",
+   "releaseYear": 2025,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 14,
+    "threads": 14,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-235h",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 235H",
+   "releaseYear": 2025,
+   "tdp_w": 28,
+   "specs": {
+    "cores": 14,
+    "threads": 14,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-245",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 245",
+   "releaseYear": 2025,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 14,
+    "threads": 14,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-5-245t",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 5 245T",
+   "releaseYear": 2025,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 14,
+    "threads": 14,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-core-ultra-7-255h",
    "category": "cpu",
    "brand": "Intel",
@@ -15964,6 +17053,57 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cpu-intel-core-ultra-7-255hx",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 255HX",
+   "releaseYear": 2025,
+   "tdp_w": 55,
+   "specs": {
+    "cores": 20,
+    "threads": 20,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-265",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 265",
+   "releaseYear": 2025,
+   "tdp_w": 65,
+   "specs": {
+    "cores": 20,
+    "threads": 20,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-265h",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 265H",
+   "releaseYear": 2025,
+   "tdp_w": 45,
+   "specs": {
+    "cores": 16,
+    "threads": 16,
+    "socket": "BGA1964",
+    "igpu": true,
+    "form_factor": "mobile"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cpu-mobile-intel-core-ultra-7-265hx",
    "category": "cpu",
    "brand": "Intel",
@@ -15980,6 +17120,23 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-intel-core-ultra-7-265t",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 7 265T",
+   "releaseYear": 2025,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 20,
+    "threads": 20,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cpu-mobile-intel-core-ultra-9-275hx",
@@ -16053,6 +17210,23 @@
    },
    "source": "intel-ark",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cpu-intel-core-ultra-9-285t",
+   "category": "cpu",
+   "brand": "Intel",
+   "model": "Core Ultra 9 285T",
+   "releaseYear": 2025,
+   "tdp_w": 35,
+   "specs": {
+    "cores": 24,
+    "threads": 24,
+    "socket": "LGA1851",
+    "igpu": true,
+    "tdp_mode": "base"
+   },
+   "source": "intel-ark",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-amd-hd2400pro",
@@ -17624,6 +18798,48 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "gpu-amd-radeon-rx-7600m",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 7600M",
+   "releaseYear": 2023,
+   "tdp_w": 90,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-amd-radeon-rx-7600m-xt",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 7600M XT",
+   "releaseYear": 2023,
+   "tdp_w": 120,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-amd-radeon-rx-7600s",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 7600S",
+   "releaseYear": 2023,
+   "tdp_w": 75,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-amd-rx-7700xt",
    "category": "gpu",
    "brand": "AMD",
@@ -17637,6 +18853,20 @@
    },
    "source": "amd.com",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "gpu-amd-radeon-rx-7700s",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 7700S",
+   "releaseYear": 2023,
+   "tdp_w": 100,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-amd-rx-7800xt",
@@ -17696,6 +18926,34 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "gpu-amd-radeon-rx-7650-gre",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 7650 GRE",
+   "releaseYear": 2025,
+   "tdp_w": 170,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-amd-radeon-rx-9060",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 9060",
+   "releaseYear": 2025,
+   "tdp_w": 150,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-amd-rx-9060xt-16gb",
    "category": "gpu",
    "brand": "AMD",
@@ -17736,6 +18994,20 @@
    },
    "source": "amd.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-amd-radeon-rx-9070-gre",
+   "category": "gpu",
+   "brand": "AMD",
+   "model": "Radeon RX 9070 GRE",
+   "releaseYear": 2025,
+   "tdp_w": 220,
+   "specs": {
+    "vram_gb": 12,
+    "vram_type": "GDDR6"
+   },
+   "source": "amd.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-amd-rx-9070xt",
@@ -18704,6 +19976,20 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "gpu-intel-arc-a370m",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc A370M",
+   "releaseYear": 2022,
+   "tdp_w": 50,
+   "specs": {
+    "vram_gb": 4,
+    "vram_type": "GDDR6"
+   },
+   "source": "intel.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-intel-arc-a380",
    "category": "gpu",
    "brand": "Intel",
@@ -18716,6 +20002,34 @@
    },
    "source": "intel.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-intel-arc-a550m",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc A550M",
+   "releaseYear": 2022,
+   "tdp_w": 60,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR6"
+   },
+   "source": "intel.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-intel-arc-a730m",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc A730M",
+   "releaseYear": 2022,
+   "tdp_w": 80,
+   "specs": {
+    "vram_gb": 12,
+    "vram_type": "GDDR6"
+   },
+   "source": "intel.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-intel-arc-a750",
@@ -18761,6 +20075,20 @@
    },
    "source": "intel.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-intel-arc-a770m",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc A770M",
+   "releaseYear": 2022,
+   "tdp_w": 120,
+   "specs": {
+    "vram_gb": 16,
+    "vram_type": "GDDR6"
+   },
+   "source": "intel.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-intel-arc-pro-a40",
@@ -18848,6 +20176,20 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "gpu-intel-arc-graphics-130v",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc Graphics 130V",
+   "releaseYear": 2024,
+   "tdp_w": 30,
+   "specs": {
+    "vram_gb": 0,
+    "vram_type": "shared"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-intel-arc-graphics-140v",
    "category": "gpu",
    "brand": "Intel",
@@ -18874,6 +20216,34 @@
    },
    "source": "intel.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-intel-arc-pro-b50",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc Pro B50",
+   "releaseYear": 2025,
+   "tdp_w": 70,
+   "specs": {
+    "vram_gb": 16,
+    "vram_type": "GDDR6"
+   },
+   "source": "intel.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-intel-arc-pro-b60",
+   "category": "gpu",
+   "brand": "Intel",
+   "model": "Arc Pro B60",
+   "releaseYear": 2025,
+   "tdp_w": 200,
+   "specs": {
+    "vram_gb": 24,
+    "vram_type": "GDDR6"
+   },
+   "source": "intel.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-nvidia-geforce-2-gts",
@@ -21646,6 +23016,20 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "gpu-nvidia-a100-sxm-80gb",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "A100 SXM 80GB",
+   "releaseYear": 2020,
+   "tdp_w": 400,
+   "specs": {
+    "vram_gb": 80,
+    "vram_type": "HBM2e"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-nvidia-rtx-3060-ti",
    "category": "gpu",
    "brand": "NVIDIA",
@@ -21718,6 +23102,62 @@
    },
    "source": "nvidia.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-nvidia-a10",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "A10",
+   "releaseYear": 2021,
+   "tdp_w": 150,
+   "specs": {
+    "vram_gb": 24,
+    "vram_type": "GDDR6"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-nvidia-a100-pcie-80gb",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "A100 PCIe 80GB",
+   "releaseYear": 2021,
+   "tdp_w": 300,
+   "specs": {
+    "vram_gb": 80,
+    "vram_type": "HBM2e"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-nvidia-a30",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "A30",
+   "releaseYear": 2021,
+   "tdp_w": 165,
+   "specs": {
+    "vram_gb": 24,
+    "vram_type": "HBM2"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-nvidia-a40",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "A40",
+   "releaseYear": 2021,
+   "tdp_w": 300,
+   "specs": {
+    "vram_gb": 48,
+    "vram_type": "GDDR6"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-nvidia-gt-1010",
@@ -21988,6 +23428,34 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "gpu-nvidia-h100-pcie",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "H100 PCIe",
+   "releaseYear": 2022,
+   "tdp_w": 350,
+   "specs": {
+    "vram_gb": 80,
+    "vram_type": "HBM3"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-nvidia-h100-sxm",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "H100 SXM",
+   "releaseYear": 2022,
+   "tdp_w": 700,
+   "specs": {
+    "vram_gb": 80,
+    "vram_type": "HBM3"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-nvidia-rtx-5000-ada",
    "category": "gpu",
    "brand": "NVIDIA",
@@ -22160,6 +23628,34 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "gpu-nvidia-l4",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "L4",
+   "releaseYear": 2023,
+   "tdp_w": 72,
+   "specs": {
+    "vram_gb": 24,
+    "vram_type": "GDDR6"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-nvidia-l40s",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "L40S",
+   "releaseYear": 2023,
+   "tdp_w": 350,
+   "specs": {
+    "vram_gb": 48,
+    "vram_type": "GDDR6"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-nvidia-rtx-2000-ada",
    "category": "gpu",
    "brand": "NVIDIA",
@@ -22200,6 +23696,20 @@
    },
    "source": "nvidia.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-nvidia-b200-sxm",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "B200 SXM",
+   "releaseYear": 2024,
+   "tdp_w": 1000,
+   "specs": {
+    "vram_gb": 192,
+    "vram_type": "HBM3e"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-nvidia-geforce-rtx-3050-6gb",
@@ -22261,6 +23771,20 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "gpu-nvidia-h200-sxm",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "H200 SXM",
+   "releaseYear": 2024,
+   "tdp_w": 700,
+   "specs": {
+    "vram_gb": 141,
+    "vram_type": "HBM3e"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-nvidia-geforce-rtx-5050",
    "category": "gpu",
    "brand": "NVIDIA",
@@ -22273,6 +23797,20 @@
    },
    "source": "nvidia.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-nvidia-geforce-rtx-5050-laptop-gpu",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "GeForce RTX 5050 Laptop GPU",
+   "releaseYear": 2025,
+   "tdp_w": 100,
+   "specs": {
+    "vram_gb": 8,
+    "vram_type": "GDDR7"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-nvidia-geforce-rtx-5060",
@@ -22443,6 +23981,20 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "gpu-nvidia-rtx-pro-2000-blackwell",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX PRO 2000 Blackwell",
+   "releaseYear": 2025,
+   "tdp_w": 70,
+   "specs": {
+    "vram_gb": 16,
+    "vram_type": "GDDR7"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "gpu-nvidia-rtx-pro-4000-blackwell",
    "category": "gpu",
    "brand": "NVIDIA",
@@ -22455,6 +24007,34 @@
    },
    "source": "nvidia.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-nvidia-rtx-pro-4500-blackwell",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX PRO 4500 Blackwell",
+   "releaseYear": 2025,
+   "tdp_w": 200,
+   "specs": {
+    "vram_gb": 32,
+    "vram_type": "GDDR7"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "gpu-nvidia-rtx-pro-5000-blackwell",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX PRO 5000 Blackwell",
+   "releaseYear": 2025,
+   "tdp_w": 300,
+   "specs": {
+    "vram_gb": 48,
+    "vram_type": "GDDR7"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "gpu-nvidia-rtx-pro-6000-blackwell",
@@ -22470,6 +24050,20 @@
    },
    "source": "nvidia.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "gpu-nvidia-rtx-pro-6000-blackwell-max-q",
+   "category": "gpu",
+   "brand": "NVIDIA",
+   "model": "RTX PRO 6000 Blackwell Max-Q",
+   "releaseYear": 2025,
+   "tdp_w": 300,
+   "specs": {
+    "vram_gb": 96,
+    "vram_type": "GDDR7"
+   },
+   "source": "nvidia.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "mb-abit-ic7-g",
@@ -22799,6 +24393,22 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "mb-asrock-b650m-pro-rs",
+   "category": "motherboard",
+   "brand": "ASRock",
+   "model": "B650M Pro RS",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "chipset": "B650",
+    "socket": "AM5",
+    "form_factor": "mATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-asrock-b760m-pro-rs",
    "category": "motherboard",
    "brand": "ASRock",
@@ -22820,6 +24430,38 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "mb-asrock-b760m-steel-legend-wifi",
+   "category": "motherboard",
+   "brand": "ASRock",
+   "model": "B760M Steel Legend WiFi",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "chipset": "B760",
+    "socket": "LGA1700",
+    "form_factor": "mATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "mb-asrock-x870e-nova-wifi",
+   "category": "motherboard",
+   "brand": "ASRock",
+   "model": "X870E Nova WiFi",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "chipset": "X870E",
+    "socket": "AM5",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-asrock-x870e-taichi",
    "category": "motherboard",
    "brand": "ASRock",
@@ -22839,6 +24481,22 @@
    },
    "source": "asrock.com",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "mb-asrock-z890-taichi",
+   "category": "motherboard",
+   "brand": "ASRock",
+   "model": "Z890 Taichi",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "chipset": "Z890",
+    "socket": "LGA1851",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "mb-asrock-rack-e3c246d4u",
@@ -24686,6 +26344,22 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "mb-asus-tuf-gaming-z790-plus-wifi",
+   "category": "motherboard",
+   "brand": "ASUS",
+   "model": "TUF Gaming Z790-Plus WiFi",
+   "releaseYear": 2022,
+   "tdp_w": 9,
+   "specs": {
+    "chipset": "Z790",
+    "socket": "LGA1700",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-asus-prime-b650m-a",
    "category": "motherboard",
    "brand": "ASUS",
@@ -24770,6 +26444,22 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "mb-asus-rog-strix-b650-a-gaming-wifi",
+   "category": "motherboard",
+   "brand": "ASUS",
+   "model": "ROG Strix B650-A Gaming WiFi",
+   "releaseYear": 2023,
+   "tdp_w": 9,
+   "specs": {
+    "chipset": "B650",
+    "socket": "AM5",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-asus-rog-strix-b760-i-gaming-wifi",
    "category": "motherboard",
    "brand": "ASUS",
@@ -24821,6 +26511,22 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "mb-asus-rog-crosshair-x870e-hero",
+   "category": "motherboard",
+   "brand": "ASUS",
+   "model": "ROG Crosshair X870E Hero",
+   "releaseYear": 2024,
+   "tdp_w": 12,
+   "specs": {
+    "chipset": "X870E",
+    "socket": "AM5",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-asus-rog-strix-x870-i-gaming-wifi",
    "category": "motherboard",
    "brand": "ASUS",
@@ -24861,6 +26567,22 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "mb-asus-rog-strix-z890-a-gaming-wifi",
+   "category": "motherboard",
+   "brand": "ASUS",
+   "model": "ROG Strix Z890-A Gaming WiFi",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "chipset": "Z890",
+    "socket": "LGA1851",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "mb-asus-rog-strix-z890-e",
@@ -25949,6 +27671,22 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "mb-gigabyte-b650-eagle-ax",
+   "category": "motherboard",
+   "brand": "Gigabyte",
+   "model": "B650 Eagle AX",
+   "releaseYear": 2023,
+   "tdp_w": 9,
+   "specs": {
+    "chipset": "B650",
+    "socket": "AM5",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-gigabyte-b650i-aorus-ultra",
    "category": "motherboard",
    "brand": "Gigabyte",
@@ -26063,6 +27801,22 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "mb-gigabyte-x870e-aorus-master",
+   "category": "motherboard",
+   "brand": "Gigabyte",
+   "model": "X870E Aorus Master",
+   "releaseYear": 2024,
+   "tdp_w": 12,
+   "specs": {
+    "chipset": "X870E",
+    "socket": "AM5",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-gigabyte-x870e-aorus-pro",
    "category": "motherboard",
    "brand": "Gigabyte",
@@ -26082,6 +27836,22 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "mb-gigabyte-z890-aorus-elite-wifi7",
+   "category": "motherboard",
+   "brand": "Gigabyte",
+   "model": "Z890 AORUS Elite WiFi7",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "chipset": "Z890",
+    "socket": "LGA1851",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "mb-gigabyte-b850-aorus-elite-wifi7",
@@ -27005,6 +28775,22 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "mb-msi-pro-b760-p-wifi",
+   "category": "motherboard",
+   "brand": "MSI",
+   "model": "PRO B760-P WiFi",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "chipset": "B760",
+    "socket": "LGA1700",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "mb-msi-pro-b760m-a-wifi",
    "category": "motherboard",
    "brand": "MSI",
@@ -27024,6 +28810,38 @@
    },
    "source": "msi.com",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "mb-msi-mag-z890-tomahawk-wifi",
+   "category": "motherboard",
+   "brand": "MSI",
+   "model": "MAG Z890 Tomahawk WiFi",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "chipset": "Z890",
+    "socket": "LGA1851",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "mb-msi-mpg-x870e-carbon-wifi",
+   "category": "motherboard",
+   "brand": "MSI",
+   "model": "MPG X870E Carbon WiFi",
+   "releaseYear": 2024,
+   "tdp_w": 12,
+   "specs": {
+    "chipset": "X870E",
+    "socket": "AM5",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "mb-msi-x870-gaming-plus-wifi",
@@ -27087,6 +28905,22 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "mb-msi-mag-b860-tomahawk-wifi",
+   "category": "motherboard",
+   "brand": "MSI",
+   "model": "MAG B860 Tomahawk WiFi",
+   "releaseYear": 2025,
+   "tdp_w": 9,
+   "specs": {
+    "chipset": "B860",
+    "socket": "LGA1851",
+    "form_factor": "ATX",
+    "ram_type": "DDR5"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "mb-msi-mag-b860m-mortar-wifi",
@@ -27191,6 +29025,23 @@
    },
    "source": "estimate",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "ram-adata-xpg-lancer-blade-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "ADATA",
+   "model": "XPG Lancer Blade 32GB DDR5-6000",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "ram-corsair-xms-ddr400-512mb",
@@ -27440,6 +29291,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "ram-corsair-dominator-titanium-64gb-ddr5-6000",
+   "category": "ram",
+   "brand": "Corsair",
+   "model": "Dominator Titanium 64GB DDR5-6000",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "capacity_gb": 64,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-corsair-vengeance-32gb-ddr5-6000",
    "category": "ram",
    "brand": "Corsair",
@@ -27456,6 +29324,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ram-corsair-vengeance-32gb-ddr5-6000-cl30",
+   "category": "ram",
+   "brand": "Corsair",
+   "model": "Vengeance 32GB DDR5-6000 CL30",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-corsair-vengeance-64gb-ddr5-5600",
    "category": "ram",
    "brand": "Corsair",
@@ -27470,6 +29355,57 @@
    },
    "source": "corsair-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "ram-corsair-vengeance-96gb-ddr5-5600",
+   "category": "ram",
+   "brand": "Corsair",
+   "model": "Vengeance 96GB DDR5-5600",
+   "releaseYear": 2023,
+   "tdp_w": 10,
+   "specs": {
+    "capacity_gb": 96,
+    "generation": "DDR5",
+    "speed_mt_s": 5600,
+    "sticks": 2,
+    "voltage": 1.25
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ram-corsair-vengeance-rgb-32gb-ddr5-6400",
+   "category": "ram",
+   "brand": "Corsair",
+   "model": "Vengeance RGB 32GB DDR5-6400",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6400,
+    "sticks": 2,
+    "voltage": 1.4
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ram-corsair-vengeance-48gb-ddr5-7200",
+   "category": "ram",
+   "brand": "Corsair",
+   "model": "Vengeance 48GB DDR5-7200",
+   "releaseYear": 2024,
+   "tdp_w": 8,
+   "specs": {
+    "capacity_gb": 48,
+    "generation": "DDR5",
+    "speed_mt_s": 7200,
+    "sticks": 2,
+    "voltage": 1.45
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "ram-crucial-ddr400-512mb",
@@ -27636,6 +29572,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ram-crucial-pro-overclocking-32gb-ddr5-6400",
+   "category": "ram",
+   "brand": "Crucial",
+   "model": "Pro Overclocking 32GB DDR5-6400",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6400,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-gskill-ddr2-800-4gb",
    "category": "ram",
    "brand": "G.Skill",
@@ -27785,6 +29738,40 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ram-g-skill-ripjaws-s5-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "G.Skill",
+   "model": "Ripjaws S5 32GB DDR5-6000",
+   "releaseYear": 2022,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ram-g-skill-trident-z5-neo-rgb-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "G.Skill",
+   "model": "Trident Z5 Neo RGB 32GB DDR5-6000",
+   "releaseYear": 2022,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-gskill-trident-z5-32gb-ddr5-6000",
    "category": "ram",
    "brand": "G.Skill",
@@ -27799,6 +29786,23 @@
    },
    "source": "gskill-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "ram-g-skill-flare-x5-16gb-ddr5-6000",
+   "category": "ram",
+   "brand": "G.Skill",
+   "model": "Flare X5 16GB DDR5-6000",
+   "releaseYear": 2023,
+   "tdp_w": 5,
+   "specs": {
+    "capacity_gb": 16,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "ram-gskill-flare-x5-32gb-ddr5-6000",
@@ -27818,6 +29822,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "ram-g-skill-flare-x5-64gb-ddr5-6000",
+   "category": "ram",
+   "brand": "G.Skill",
+   "model": "Flare X5 64GB DDR5-6000",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "capacity_gb": 64,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-gskill-trident-z5-32gb-ddr5-6400",
    "category": "ram",
    "brand": "G.Skill",
@@ -27833,6 +29854,23 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "ram-g-skill-trident-z5-neo-rgb-64gb-ddr5-6000",
+   "category": "ram",
+   "brand": "G.Skill",
+   "model": "Trident Z5 Neo RGB 64GB DDR5-6000",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "capacity_gb": 64,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "ram-gskill-trident-z5-64gb-ddr5-6000",
@@ -27865,6 +29903,23 @@
    },
    "source": "gskill-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "ram-g-skill-trident-z5-royal-neo-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "G.Skill",
+   "model": "Trident Z5 Royal Neo 32GB DDR5-6000",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.4
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "ram-generic-ddr-400-1gb",
@@ -28404,6 +30459,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ram-kingston-fury-renegade-32gb-ddr5-6400",
+   "category": "ram",
+   "brand": "Kingston",
+   "model": "FURY Renegade 32GB DDR5-6400",
+   "releaseYear": 2022,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6400,
+    "sticks": 2,
+    "voltage": 1.4
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-kingston-fury-beast-32gb-ddr5-6000",
    "category": "ram",
    "brand": "Kingston",
@@ -28436,6 +30508,40 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ram-kingston-fury-beast-rgb-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "Kingston",
+   "model": "FURY Beast RGB 32GB DDR5-6000",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ram-kingston-fury-impact-32gb-ddr5-5600",
+   "category": "ram",
+   "brand": "Kingston",
+   "model": "FURY Impact 32GB DDR5-5600",
+   "releaseYear": 2023,
+   "tdp_w": 4,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 5600,
+    "sticks": 2,
+    "voltage": 1.1
+   },
+   "source": "kingston-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ram-ocz-reaper-2gb-ddr2-1066",
    "category": "ram",
    "brand": "OCZ",
@@ -28451,6 +30557,74 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "ram-teamgroup-t-force-delta-rgb-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "TeamGroup",
+   "model": "T-Force Delta RGB 32GB DDR5-6000",
+   "releaseYear": 2022,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ram-teamgroup-t-force-vulcan-32gb-ddr5-6000",
+   "category": "ram",
+   "brand": "TeamGroup",
+   "model": "T-Force Vulcan 32GB DDR5-6000",
+   "releaseYear": 2022,
+   "tdp_w": 6,
+   "specs": {
+    "capacity_gb": 32,
+    "generation": "DDR5",
+    "speed_mt_s": 6000,
+    "sticks": 2,
+    "voltage": 1.35
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-adata-xpg-gammix-s70-blade-1tb",
+   "category": "storage",
+   "brand": "ADATA",
+   "model": "XPG Gammix S70 Blade 1TB",
+   "releaseYear": 2021,
+   "tdp_w": 7,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 5500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-adata-xpg-gammix-s70-blade-2tb",
+   "category": "storage",
+   "brand": "ADATA",
+   "model": "XPG Gammix S70 Blade 2TB",
+   "releaseYear": 2021,
+   "tdp_w": 8,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 6800
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-corsair-force-mp600-2tb",
@@ -28502,6 +30676,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-corsair-mp600-mini-1tb",
+   "category": "storage",
+   "brand": "Corsair",
+   "model": "MP600 Mini 1TB",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2230",
+    "read_mbps": 4800,
+    "write_mbps": 4800
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-corsair-mp700-2tb",
    "category": "storage",
    "brand": "Corsair",
@@ -28517,6 +30708,23 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "storage-corsair-mp700-pro-2tb",
+   "category": "storage",
+   "brand": "Corsair",
+   "model": "MP700 Pro 2TB",
+   "releaseYear": 2023,
+   "tdp_w": 10,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 12400,
+    "write_mbps": 11800
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-crucial-bx500-500gb",
@@ -28717,6 +30925,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-crucial-t500-1tb",
+   "category": "storage",
+   "brand": "Crucial",
+   "model": "T500 1TB",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7300,
+    "write_mbps": 6800
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-crucial-t700-1tb",
    "category": "storage",
    "brand": "Crucial",
@@ -28749,6 +30974,57 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-crucial-t700-4tb",
+   "category": "storage",
+   "brand": "Crucial",
+   "model": "T700 4TB",
+   "releaseYear": 2023,
+   "tdp_w": 11,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 4000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 12400,
+    "write_mbps": 11800
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-crucial-p310-1tb",
+   "category": "storage",
+   "brand": "Crucial",
+   "model": "P310 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 4,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2230",
+    "read_mbps": 7100,
+    "write_mbps": 6000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-crucial-p310-2tb",
+   "category": "storage",
+   "brand": "Crucial",
+   "model": "P310 2TB",
+   "releaseYear": 2024,
+   "tdp_w": 5,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7100,
+    "write_mbps": 6000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-crucial-t500-2tb",
    "category": "storage",
    "brand": "Crucial",
@@ -28766,6 +31042,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "storage-crucial-t705-1tb",
+   "category": "storage",
+   "brand": "Crucial",
+   "model": "T705 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 14500,
+    "write_mbps": 12700
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-crucial-t705-2tb",
    "category": "storage",
    "brand": "Crucial",
@@ -28781,6 +31074,23 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "storage-crucial-t705-4tb",
+   "category": "storage",
+   "brand": "Crucial",
+   "model": "T705 4TB",
+   "releaseYear": 2024,
+   "tdp_w": 11,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 4000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 14100,
+    "write_mbps": 12600
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-generic-hdd-2-5-1tb",
@@ -29244,6 +31554,40 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-kingston-fury-renegade-1tb",
+   "category": "storage",
+   "brand": "Kingston",
+   "model": "FURY Renegade 1TB",
+   "releaseYear": 2022,
+   "tdp_w": 7,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7300,
+    "write_mbps": 6000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-kingston-fury-renegade-2tb",
+   "category": "storage",
+   "brand": "Kingston",
+   "model": "FURY Renegade 2TB",
+   "releaseYear": 2022,
+   "tdp_w": 8,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7300,
+    "write_mbps": 7000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-kingston-kc3000-1tb",
    "category": "storage",
    "brand": "Kingston",
@@ -29294,6 +31638,91 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "storage-kingston-nv3-1tb",
+   "category": "storage",
+   "brand": "Kingston",
+   "model": "NV3 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 5,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 6000,
+    "write_mbps": 4000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-kingston-nv3-2tb",
+   "category": "storage",
+   "brand": "Kingston",
+   "model": "NV3 2TB",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 6000,
+    "write_mbps": 5000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-lexar-nm790-1tb",
+   "category": "storage",
+   "brand": "Lexar",
+   "model": "NM790 1TB",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-lexar-nm790-2tb",
+   "category": "storage",
+   "brand": "Lexar",
+   "model": "NM790 2TB",
+   "releaseYear": 2023,
+   "tdp_w": 7,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-lexar-nm790-4tb",
+   "category": "storage",
+   "brand": "Lexar",
+   "model": "NM790 4TB",
+   "releaseYear": 2023,
+   "tdp_w": 8,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 4000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-maxtor-diamondmax-plus-9-160gb",
    "category": "storage",
    "brand": "Maxtor",
@@ -29342,6 +31771,23 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "storage-sabrent-rocket-4-plus-1tb",
+   "category": "storage",
+   "brand": "Sabrent",
+   "model": "Rocket 4 Plus 1TB",
+   "releaseYear": 2021,
+   "tdp_w": 8,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7000,
+    "write_mbps": 5300
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-sabrent-rocket-4-plus-2tb",
    "category": "storage",
    "brand": "Sabrent",
@@ -29357,6 +31803,40 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "storage-sabrent-rocket-5-1tb",
+   "category": "storage",
+   "brand": "Sabrent",
+   "model": "Rocket 5 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 10,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 14000,
+    "write_mbps": 9500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-sabrent-rocket-5-2tb",
+   "category": "storage",
+   "brand": "Sabrent",
+   "model": "Rocket 5 2TB",
+   "releaseYear": 2024,
+   "tdp_w": 11,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 14000,
+    "write_mbps": 12000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-samsung-spinpoint-p120-250gb",
@@ -29707,6 +32187,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-samsung-990-evo-1tb",
+   "category": "storage",
+   "brand": "Samsung",
+   "model": "990 EVO 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 5000,
+    "write_mbps": 4200
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-samsung-990-evo-2tb",
    "category": "storage",
    "brand": "Samsung",
@@ -29754,6 +32251,40 @@
    },
    "source": "samsung-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "storage-samsung-9100-pro-1tb",
+   "category": "storage",
+   "brand": "Samsung",
+   "model": "9100 PRO 1TB",
+   "releaseYear": 2025,
+   "tdp_w": 9,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 14700,
+    "write_mbps": 13300
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-samsung-9100-pro-2tb",
+   "category": "storage",
+   "brand": "Samsung",
+   "model": "9100 PRO 2TB",
+   "releaseYear": 2025,
+   "tdp_w": 10,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 14800,
+    "write_mbps": 13400
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-samsung-9100-pro-4tb",
@@ -29998,6 +32529,106 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-seagate-firecuda-530-1tb",
+   "category": "storage",
+   "brand": "Seagate",
+   "model": "FireCuda 530 1TB",
+   "releaseYear": 2021,
+   "tdp_w": 7,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7300,
+    "write_mbps": 6000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-seagate-firecuda-530-2tb",
+   "category": "storage",
+   "brand": "Seagate",
+   "model": "FireCuda 530 2TB",
+   "releaseYear": 2021,
+   "tdp_w": 8,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7300,
+    "write_mbps": 6900
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-seagate-ironwolf-12tb-nas",
+   "category": "storage",
+   "brand": "Seagate",
+   "model": "IronWolf 12TB NAS",
+   "releaseYear": 2021,
+   "tdp_w": 8,
+   "specs": {
+    "type": "HDD",
+    "capacity_gb": 12000,
+    "form_factor": "3.5-inch",
+    "rpm": 7200
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-seagate-ironwolf-pro-16tb-nas",
+   "category": "storage",
+   "brand": "Seagate",
+   "model": "IronWolf Pro 16TB NAS",
+   "releaseYear": 2022,
+   "tdp_w": 9,
+   "specs": {
+    "type": "HDD",
+    "capacity_gb": 16000,
+    "form_factor": "3.5-inch",
+    "rpm": 7200
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-seagate-firecuda-540-1tb",
+   "category": "storage",
+   "brand": "Seagate",
+   "model": "FireCuda 540 1TB",
+   "releaseYear": 2023,
+   "tdp_w": 9,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 9500,
+    "write_mbps": 9500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-seagate-firecuda-540-2tb",
+   "category": "storage",
+   "brand": "Seagate",
+   "model": "FireCuda 540 2TB",
+   "releaseYear": 2023,
+   "tdp_w": 10,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 10000,
+    "write_mbps": 10000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-sk-hynix-gold-p31-1tb",
    "category": "storage",
    "brand": "SK Hynix",
@@ -30045,6 +32676,91 @@
    },
    "source": "sk-hynix-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "storage-solidigm-p41-plus-1tb",
+   "category": "storage",
+   "brand": "Solidigm",
+   "model": "P41 Plus 1TB",
+   "releaseYear": 2022,
+   "tdp_w": 5,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 4125,
+    "write_mbps": 3325
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-solidigm-p44-pro-1tb",
+   "category": "storage",
+   "brand": "Solidigm",
+   "model": "P44 Pro 1TB",
+   "releaseYear": 2022,
+   "tdp_w": 7,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7000,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-solidigm-p44-pro-2tb",
+   "category": "storage",
+   "brand": "Solidigm",
+   "model": "P44 Pro 2TB",
+   "releaseYear": 2022,
+   "tdp_w": 8,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7000,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-teamgroup-mp44-1tb",
+   "category": "storage",
+   "brand": "TeamGroup",
+   "model": "MP44 1TB",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-teamgroup-mp44-2tb",
+   "category": "storage",
+   "brand": "TeamGroup",
+   "model": "MP44 2TB",
+   "releaseYear": 2023,
+   "tdp_w": 7,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7400,
+    "write_mbps": 6500
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-toshiba-p300-3tb",
@@ -30146,6 +32862,54 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "storage-wd-red-plus-12tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Red Plus 12TB",
+   "releaseYear": 2021,
+   "tdp_w": 8,
+   "specs": {
+    "type": "HDD",
+    "capacity_gb": 12000,
+    "form_factor": "3.5-inch",
+    "rpm": 7200
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-wd-red-plus-4tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Red Plus 4TB",
+   "releaseYear": 2021,
+   "tdp_w": 7,
+   "specs": {
+    "type": "HDD",
+    "capacity_gb": 4000,
+    "form_factor": "3.5-inch",
+    "rpm": 5400
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-wd-red-plus-8tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Red Plus 8TB",
+   "releaseYear": 2021,
+   "tdp_w": 8,
+   "specs": {
+    "type": "HDD",
+    "capacity_gb": 8000,
+    "form_factor": "3.5-inch",
+    "rpm": 7200
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "storage-wd-black-4tb-hdd",
    "category": "storage",
    "brand": "WD",
@@ -30195,6 +32959,91 @@
    },
    "source": "westerndigital.com",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "storage-wd-blue-sn580-1tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Blue SN580 1TB",
+   "releaseYear": 2023,
+   "tdp_w": 5,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 4150,
+    "write_mbps": 4150
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-wd-blue-sn580-2tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Blue SN580 2TB",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 4150,
+    "write_mbps": 4150
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-wd-black-sn7100-1tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Black SN7100 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 7250,
+    "write_mbps": 6900
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-wd-blue-sn5000-1tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Blue SN5000 1TB",
+   "releaseYear": 2024,
+   "tdp_w": 5,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 1000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 5000,
+    "write_mbps": 4000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "storage-wd-blue-sn5000-2tb",
+   "category": "storage",
+   "brand": "WD",
+   "model": "Blue SN5000 2TB",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "type": "NVMe",
+    "capacity_gb": 2000,
+    "form_factor": "M.2-2280",
+    "read_mbps": 5000,
+    "write_mbps": 4000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "storage-wd-black-sn7100-2tb",
@@ -30565,6 +33414,114 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "psu-asus-rog-loki-sfx-l-1000w",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "ROG Loki SFX-L 1000W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Platinum",
+    "modular": "full",
+    "form_factor": "SFX-L"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-asus-rog-loki-sfx-l-750w",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "ROG Loki SFX-L 750W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Platinum",
+    "modular": "full",
+    "form_factor": "SFX-L"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-asus-rog-loki-sfx-l-850w",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "ROG Loki SFX-L 850W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Platinum",
+    "modular": "full",
+    "form_factor": "SFX-L"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-asus-rog-strix-1000w-gold",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "ROG Strix 1000W Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-asus-rog-strix-850w-gold",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "ROG Strix 850W Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-asus-tuf-gaming-750w-gold",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "TUF Gaming 750W Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-asus-tuf-gaming-850w-gold",
+   "category": "psu",
+   "brand": "ASUS",
+   "model": "TUF Gaming 850W Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-bequiet-pure-power-11-600w",
    "category": "psu",
    "brand": "be quiet!",
@@ -30595,6 +33552,21 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "psu-be-quiet-dark-power-13-1000w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Dark Power 13 1000W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Titanium",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-bequiet-dark-power-pro-13-1300w",
    "category": "psu",
    "brand": "be quiet!",
@@ -30608,6 +33580,81 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-be-quiet-pure-power-12-m-1000w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Pure Power 12 M 1000W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-be-quiet-pure-power-12-m-550w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Pure Power 12 M 550W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 550,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-be-quiet-pure-power-12-m-650w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Pure Power 12 M 650W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-be-quiet-pure-power-12-m-750w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Pure Power 12 M 750W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-be-quiet-pure-power-12-m-850w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Pure Power 12 M 850W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-bequiet-straight-power-12-1000w",
@@ -30625,6 +33672,21 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "psu-be-quiet-straight-power-12-1200w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Straight Power 12 1200W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-bequiet-straight-power-12-1500w",
    "category": "psu",
    "brand": "be quiet!",
@@ -30638,6 +33700,36 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-be-quiet-straight-power-12-750w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Straight Power 12 750W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-be-quiet-straight-power-12-850w",
+   "category": "psu",
+   "brand": "be quiet!",
+   "model": "Straight Power 12 850W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-coolermaster-mwe-650-white-v2",
@@ -30655,6 +33747,51 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "psu-cooler-master-mwe-650-bronze-v2",
+   "category": "psu",
+   "brand": "Cooler Master",
+   "model": "MWE 650 Bronze V2",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Bronze",
+    "modular": "non-modular"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-cooler-master-mwe-gold-750-v2",
+   "category": "psu",
+   "brand": "Cooler Master",
+   "model": "MWE Gold 750 V2",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-cooler-master-mwe-gold-850-v2",
+   "category": "psu",
+   "brand": "Cooler Master",
+   "model": "MWE Gold 850 V2",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-coolermaster-v850-sfx",
    "category": "psu",
    "brand": "Cooler Master",
@@ -30668,6 +33805,37 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-cooler-master-v750-sfx-gold",
+   "category": "psu",
+   "brand": "Cooler Master",
+   "model": "V750 SFX Gold",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full",
+    "form_factor": "SFX"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-cooler-master-gx-iii-850-gold",
+   "category": "psu",
+   "brand": "Cooler Master",
+   "model": "GX III 850 Gold",
+   "releaseYear": 2024,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-corsair-tx650-2008",
@@ -30955,6 +34123,81 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "psu-corsair-hx1200i",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "HX1200i",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-corsair-hx1500i",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "HX1500i",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1500,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-corsair-rm1000e",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "RM1000e",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-corsair-rm750e",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "RM750e",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-corsair-rm850e",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "RM850e",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-corsair-rm1000x-shift-2024",
    "category": "psu",
    "brand": "Corsair",
@@ -30968,6 +34211,36 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-corsair-rm1200x-shift",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "RM1200x SHIFT",
+   "releaseYear": 2024,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-corsair-rm750x-shift",
+   "category": "psu",
+   "brand": "Corsair",
+   "model": "RM750x SHIFT",
+   "releaseYear": 2024,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-corsair-rm850x-shift-2024",
@@ -31103,6 +34376,141 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-evga-supernova-1000-g6",
+   "category": "psu",
+   "brand": "EVGA",
+   "model": "SuperNOVA 1000 G6",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-evga-supernova-650-gt",
+   "category": "psu",
+   "brand": "EVGA",
+   "model": "SuperNOVA 650 GT",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-evga-supernova-750-gt",
+   "category": "psu",
+   "brand": "EVGA",
+   "model": "SuperNOVA 750 GT",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-evga-supernova-850-g6",
+   "category": "psu",
+   "brand": "EVGA",
+   "model": "SuperNOVA 850 G6",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-evga-supernova-850-gt",
+   "category": "psu",
+   "brand": "EVGA",
+   "model": "SuperNOVA 850 GT",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-fractal-design-ion-plus-2-platinum-760w",
+   "category": "psu",
+   "brand": "Fractal Design",
+   "model": "Ion+ 2 Platinum 760W",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 760,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-fractal-design-ion-plus-2-platinum-860w",
+   "category": "psu",
+   "brand": "Fractal Design",
+   "model": "Ion+ 2 Platinum 860W",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 860,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-fractal-design-anode-650w-gold",
+   "category": "psu",
+   "brand": "Fractal Design",
+   "model": "Anode 650W Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Gold",
+    "modular": "non-modular"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-fractal-design-anode-750w-gold",
+   "category": "psu",
+   "brand": "Fractal Design",
+   "model": "Anode 750W Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "non-modular"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-fsp-dagger-pro-650w-sfx",
@@ -31489,6 +34897,112 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "psu-lian-li-sp850",
+   "category": "psu",
+   "brand": "Lian Li",
+   "model": "SP850",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full",
+    "form_factor": "SFX"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-lian-li-edge-1000w",
+   "category": "psu",
+   "brand": "Lian Li",
+   "model": "Edge 1000W",
+   "releaseYear": 2024,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-lian-li-edge-1200w",
+   "category": "psu",
+   "brand": "Lian Li",
+   "model": "Edge 1200W",
+   "releaseYear": 2024,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-lian-li-edge-850w",
+   "category": "psu",
+   "brand": "Lian Li",
+   "model": "Edge 850W",
+   "releaseYear": 2024,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-msi-mag-a650bn",
+   "category": "psu",
+   "brand": "MSI",
+   "model": "MAG A650BN",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Bronze",
+    "modular": "non-modular"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-msi-mpg-a1000g-pcie5",
+   "category": "psu",
+   "brand": "MSI",
+   "model": "MPG A1000G PCIE5",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-msi-mpg-a850g-pcie5",
+   "category": "psu",
+   "brand": "MSI",
+   "model": "MPG A850G PCIE5",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-msi-mag-a1000gl",
    "category": "psu",
    "brand": "MSI",
@@ -31504,6 +35018,21 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "psu-msi-mag-a750gl-pcie5",
+   "category": "psu",
+   "brand": "MSI",
+   "model": "MAG A750GL PCIE5",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-msi-mag-a850gl",
    "category": "psu",
    "brand": "MSI",
@@ -31517,6 +35046,66 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-nzxt-c1000-gold",
+   "category": "psu",
+   "brand": "NZXT",
+   "model": "C1000 Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-nzxt-c1200-gold",
+   "category": "psu",
+   "brand": "NZXT",
+   "model": "C1200 Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-nzxt-c750-gold",
+   "category": "psu",
+   "brand": "NZXT",
+   "model": "C750 Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 750,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-nzxt-c850-gold",
+   "category": "psu",
+   "brand": "NZXT",
+   "model": "C850 Gold",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-seasonic-s12-500w",
@@ -31624,6 +35213,157 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "psu-seasonic-focus-gx-1000",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "Focus GX-1000",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-focus-gx-650",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "Focus GX-650",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-focus-gx-850",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "Focus GX-850",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-focus-sgx-650",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "Focus SGX-650",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 650,
+    "efficiency": "Gold",
+    "modular": "full",
+    "form_factor": "SFX"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-focus-gx-1200",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "Focus GX-1200",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-prime-tx-1300",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "Prime TX-1300",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1300,
+    "efficiency": "Titanium",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-vertex-gx-1000",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "VERTEX GX-1000",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-vertex-gx-1200",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "VERTEX GX-1200",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-vertex-gx-850",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "VERTEX GX-850",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-seasonic-vertex-px-1200",
+   "category": "psu",
+   "brand": "Seasonic",
+   "model": "VERTEX PX-1200",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Platinum",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "psu-superflower-leadex-iii-850w",
    "category": "psu",
    "brand": "Super Flower",
@@ -31637,6 +35377,66 @@
    },
    "source": "estimate",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "psu-super-flower-leadex-vii-xg-1000w",
+   "category": "psu",
+   "brand": "Super Flower",
+   "model": "Leadex VII XG 1000W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-super-flower-leadex-vii-xg-1300w",
+   "category": "psu",
+   "brand": "Super Flower",
+   "model": "Leadex VII XG 1300W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1300,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-super-flower-leadex-vii-xg-850w",
+   "category": "psu",
+   "brand": "Super Flower",
+   "model": "Leadex VII XG 850W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-thermaltake-toughpower-gf3-1000w",
+   "category": "psu",
+   "brand": "Thermaltake",
+   "model": "Toughpower GF3 1000W",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1000,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "psu-thermaltake-toughpower-gf3-1200",
@@ -31667,6 +35467,51 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "psu-thermaltake-toughpower-gf3-850w",
+   "category": "psu",
+   "brand": "Thermaltake",
+   "model": "Toughpower GF3 850W",
+   "releaseYear": 2022,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 850,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-thermaltake-toughpower-gf-a3-1050w",
+   "category": "psu",
+   "brand": "Thermaltake",
+   "model": "Toughpower GF A3 1050W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1050,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "psu-thermaltake-toughpower-gf-a3-1200w",
+   "category": "psu",
+   "brand": "Thermaltake",
+   "model": "Toughpower GF A3 1200W",
+   "releaseYear": 2023,
+   "tdp_w": 0,
+   "specs": {
+    "wattage_w": 1200,
+    "efficiency": "Gold",
+    "modular": "full"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-amd-wraith-spire",
@@ -31877,6 +35722,21 @@
    },
    "source": "arctic.de",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cooler-arctic-freezer-36",
+   "category": "cooler",
+   "brand": "Arctic",
+   "model": "Freezer 36",
+   "releaseYear": 2024,
+   "tdp_w": 4,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 200
+   },
+   "source": "arctic.de",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-arctic-liquid-freezer-iii-120",
@@ -32209,6 +36069,21 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-be-quiet-dark-rock-pro-5",
+   "category": "cooler",
+   "brand": "be quiet!",
+   "model": "Dark Rock Pro 5",
+   "releaseYear": 2023,
+   "tdp_w": 6,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 270
+   },
+   "source": "bequiet.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-bequiet-light-loop-360",
    "category": "cooler",
    "brand": "be quiet!",
@@ -32222,6 +36097,21 @@
    },
    "source": "bequiet.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cooler-be-quiet-dark-rock-elite",
+   "category": "cooler",
+   "brand": "be quiet!",
+   "model": "Dark Rock Elite",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 270
+   },
+   "source": "bequiet.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-coolermaster-hyper-212",
@@ -32314,6 +36204,36 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-cooler-master-hyper-212-black",
+   "category": "cooler",
+   "brand": "Cooler Master",
+   "model": "Hyper 212 Black",
+   "releaseYear": 2022,
+   "tdp_w": 3,
+   "specs": {
+    "type": "air",
+    "fan_count": 1,
+    "tdp_rating_w": 150
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-cooler-master-hyper-212-halo",
+   "category": "cooler",
+   "brand": "Cooler Master",
+   "model": "Hyper 212 Halo",
+   "releaseYear": 2023,
+   "tdp_w": 3,
+   "specs": {
+    "type": "air",
+    "fan_count": 1,
+    "tdp_rating_w": 150
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-coolermaster-masterliquid-240-atmos",
    "category": "cooler",
    "brand": "Cooler Master",
@@ -32342,6 +36262,21 @@
    },
    "source": "coolermaster.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cooler-cooler-master-masterliquid-360l-core",
+   "category": "cooler",
+   "brand": "Cooler Master",
+   "model": "MasterLiquid 360L Core",
+   "releaseYear": 2024,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 280
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-corsair-h60",
@@ -32554,6 +36489,21 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-corsair-icue-h150i-elite-capellix-xt",
+   "category": "cooler",
+   "brand": "Corsair",
+   "model": "iCUE H150i Elite CAPELLIX XT",
+   "releaseYear": 2022,
+   "tdp_w": 16,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 350
+   },
+   "source": "corsair.com",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-corsair-h150i-elite-lcd-xt",
    "category": "cooler",
    "brand": "Corsair",
@@ -32567,6 +36517,36 @@
    },
    "source": "corsair.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cooler-corsair-a115",
+   "category": "cooler",
+   "brand": "Corsair",
+   "model": "A115",
+   "releaseYear": 2024,
+   "tdp_w": 5,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 250
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-corsair-icue-link-titan-360-rx-rgb",
+   "category": "cooler",
+   "brand": "Corsair",
+   "model": "iCUE LINK TITAN 360 RX RGB",
+   "releaseYear": 2024,
+   "tdp_w": 14,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 300
+   },
+   "source": "corsair.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-corsair-nautilus-rs-360",
@@ -32689,6 +36669,21 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-deepcool-assassin-iv",
+   "category": "cooler",
+   "brand": "Deepcool",
+   "model": "Assassin IV",
+   "releaseYear": 2023,
+   "tdp_w": 5,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 250
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-deepcool-le520",
    "category": "cooler",
    "brand": "Deepcool",
@@ -32717,6 +36712,36 @@
    },
    "source": "deepcool.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cooler-deepcool-ls720-se",
+   "category": "cooler",
+   "brand": "Deepcool",
+   "model": "LS720 SE",
+   "releaseYear": 2023,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 300
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-deepcool-ak620-digital",
+   "category": "cooler",
+   "brand": "Deepcool",
+   "model": "AK620 Digital",
+   "releaseYear": 2024,
+   "tdp_w": 5,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 260
+   },
+   "source": "deepcool.com",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-ek-aio-240-d-rgb",
@@ -33079,6 +37104,36 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-id-cooling-se-224-xt",
+   "category": "cooler",
+   "brand": "ID-Cooling",
+   "model": "SE-224-XT",
+   "releaseYear": 2020,
+   "tdp_w": 3,
+   "specs": {
+    "type": "air",
+    "fan_count": 1,
+    "tdp_rating_w": 180
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-id-cooling-fx360-pro",
+   "category": "cooler",
+   "brand": "ID-Cooling",
+   "model": "FX360 PRO",
+   "releaseYear": 2024,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 350
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-lianli-galahad-240",
    "category": "cooler",
    "brand": "Lian Li",
@@ -33109,6 +37164,21 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-lian-li-galahad-ii-lcd-360",
+   "category": "cooler",
+   "brand": "Lian Li",
+   "model": "Galahad II LCD 360",
+   "releaseYear": 2023,
+   "tdp_w": 16,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 350
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-lianli-galahad-ii-trinity-240",
    "category": "cooler",
    "brand": "Lian Li",
@@ -33137,6 +37207,21 @@
    },
    "source": "lian-li.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "cooler-lian-li-hydroshift-lcd-360r",
+   "category": "cooler",
+   "brand": "Lian Li",
+   "model": "HydroShift LCD 360R",
+   "releaseYear": 2024,
+   "tdp_w": 16,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 350
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-msi-mag-coreliquid-240r",
@@ -33304,6 +37389,21 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "cooler-noctua-nh-d15-chromax-black",
+   "category": "cooler",
+   "brand": "Noctua",
+   "model": "NH-D15 chromax.black",
+   "releaseYear": 2022,
+   "tdp_w": 6,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 220
+   },
+   "source": "noctua-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-noctua-nh-p1",
    "category": "cooler",
    "brand": "Noctua",
@@ -33317,6 +37417,36 @@
    },
    "source": "noctua-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "cooler-noctua-nh-u12a-chromax-black",
+   "category": "cooler",
+   "brand": "Noctua",
+   "model": "NH-U12A chromax.black",
+   "releaseYear": 2022,
+   "tdp_w": 4,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 200
+   },
+   "source": "noctua-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-noctua-nh-d15-g2",
+   "category": "cooler",
+   "brand": "Noctua",
+   "model": "NH-D15 G2",
+   "releaseYear": 2024,
+   "tdp_w": 6,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 250
+   },
+   "source": "noctua-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "cooler-nzxt-kraken-x52",
@@ -33484,6 +37614,36 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-nzxt-kraken-elite-240-rgb",
+   "category": "cooler",
+   "brand": "NZXT",
+   "model": "Kraken Elite 240 RGB",
+   "releaseYear": 2023,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 2,
+    "tdp_rating_w": 280
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-nzxt-kraken-elite-280-rgb",
+   "category": "cooler",
+   "brand": "NZXT",
+   "model": "Kraken Elite 280 RGB",
+   "releaseYear": 2023,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 2,
+    "tdp_rating_w": 300
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-nzxt-kraken-elite-360-rgb",
    "category": "cooler",
    "brand": "NZXT",
@@ -33559,6 +37719,111 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "cooler-thermalright-assassin-king-120-se",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Assassin King 120 SE",
+   "releaseYear": 2023,
+   "tdp_w": 3,
+   "specs": {
+    "type": "air",
+    "fan_count": 1,
+    "tdp_rating_w": 180
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-thermalright-frozen-notte-360-argb",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Frozen Notte 360 ARGB",
+   "releaseYear": 2023,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 300
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-thermalright-frozen-prism-360-argb",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Frozen Prism 360 ARGB",
+   "releaseYear": 2023,
+   "tdp_w": 12,
+   "specs": {
+    "type": "aio",
+    "fan_count": 3,
+    "tdp_rating_w": 300
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-thermalright-phantom-spirit-120-se",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Phantom Spirit 120 SE",
+   "releaseYear": 2023,
+   "tdp_w": 4,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 245
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-thermalright-burst-assassin-120",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Burst Assassin 120",
+   "releaseYear": 2024,
+   "tdp_w": 3,
+   "specs": {
+    "type": "air",
+    "fan_count": 1,
+    "tdp_rating_w": 200
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-thermalright-peerless-assassin-140",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Peerless Assassin 140",
+   "releaseYear": 2024,
+   "tdp_w": 4,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 240
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "cooler-thermalright-phantom-spirit-120-evo",
+   "category": "cooler",
+   "brand": "Thermalright",
+   "model": "Phantom Spirit 120 EVO",
+   "releaseYear": 2024,
+   "tdp_w": 5,
+   "specs": {
+    "type": "air",
+    "fan_count": 2,
+    "tdp_rating_w": 260
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "cooler-thermaltake-water-30-extreme-s",
    "category": "cooler",
    "brand": "Thermaltake",
@@ -33602,6 +37867,118 @@
    },
    "source": "thermaltake.com",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "fan-arctic-p12-pwm-pst",
+   "category": "fan",
+   "brand": "Arctic",
+   "model": "P12 PWM PST",
+   "releaseYear": 2020,
+   "tdp_w": 1,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-arctic-p14-pwm-pst",
+   "category": "fan",
+   "brand": "Arctic",
+   "model": "P14 PWM PST",
+   "releaseYear": 2020,
+   "tdp_w": 1.5,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 140,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-arctic-p12-max",
+   "category": "fan",
+   "brand": "Arctic",
+   "model": "P12 Max",
+   "releaseYear": 2023,
+   "tdp_w": 3.6,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-be-quiet-silent-wings-4-120mm-pwm",
+   "category": "fan",
+   "brand": "be quiet!",
+   "model": "Silent Wings 4 120mm PWM",
+   "releaseYear": 2022,
+   "tdp_w": 1.4,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-cooler-master-sickleflow-120-argb",
+   "category": "fan",
+   "brand": "Cooler Master",
+   "model": "SickleFlow 120 ARGB",
+   "releaseYear": 2021,
+   "tdp_w": 2.5,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "argb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-corsair-ll120-rgb",
+   "category": "fan",
+   "brand": "Corsair",
+   "model": "LL120 RGB",
+   "releaseYear": 2017,
+   "tdp_w": 2,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "rgb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-corsair-ql120-rgb",
+   "category": "fan",
+   "brand": "Corsair",
+   "model": "QL120 RGB",
+   "releaseYear": 2019,
+   "tdp_w": 2,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "rgb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "fan-generic-120mm-rgb",
@@ -33781,6 +38158,150 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "fan-lian-li-uni-fan-sl-inf-120",
+   "category": "fan",
+   "brand": "Lian Li",
+   "model": "UNI FAN SL-INF 120",
+   "releaseYear": 2022,
+   "tdp_w": 3,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "argb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-lian-li-uni-fan-p28",
+   "category": "fan",
+   "brand": "Lian Li",
+   "model": "UNI FAN P28",
+   "releaseYear": 2023,
+   "tdp_w": 2.5,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-lian-li-uni-fan-tl-120",
+   "category": "fan",
+   "brand": "Lian Li",
+   "model": "UNI FAN TL 120",
+   "releaseYear": 2023,
+   "tdp_w": 3.5,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "argb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-noctua-nf-a12x25-pwm",
+   "category": "fan",
+   "brand": "Noctua",
+   "model": "NF-A12x25 PWM",
+   "releaseYear": 2018,
+   "tdp_w": 1.7,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "noctua-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-noctua-nf-a12x25-g2-pwm",
+   "category": "fan",
+   "brand": "Noctua",
+   "model": "NF-A12x25 G2 PWM",
+   "releaseYear": 2024,
+   "tdp_w": 1.8,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-noctua-nf-a14x25-g2-pwm",
+   "category": "fan",
+   "brand": "Noctua",
+   "model": "NF-A14x25 G2 PWM",
+   "releaseYear": 2024,
+   "tdp_w": 2.4,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 140,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-phanteks-d30-120",
+   "category": "fan",
+   "brand": "Phanteks",
+   "model": "D30-120",
+   "releaseYear": 2023,
+   "tdp_w": 3,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "argb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-thermalright-tl-b12",
+   "category": "fan",
+   "brand": "Thermalright",
+   "model": "TL-B12",
+   "releaseYear": 2022,
+   "tdp_w": 2.5,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "none"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "fan-thermalright-tl-c12c-s-argb",
+   "category": "fan",
+   "brand": "Thermalright",
+   "model": "TL-C12C-S ARGB",
+   "releaseYear": 2022,
+   "tdp_w": 2.5,
+   "specs": {
+    "type": "case-fan",
+    "size_mm": 120,
+    "control": "pwm",
+    "lighting": "argb"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "monitor-alienware-aw3423dwf",
    "category": "monitor",
    "brand": "Alienware",
@@ -33797,6 +38318,23 @@
    },
    "source": "estimate",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "monitor-aoc-24g2",
+   "category": "monitor",
+   "brand": "AOC",
+   "model": "24G2",
+   "releaseYear": 2020,
+   "tdp_w": 22,
+   "specs": {
+    "size_in": 24,
+    "resolution": "1920x1080",
+    "refresh_hz": 144,
+    "panel_w": 22,
+    "panel_type": "IPS"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "monitor-asus-pb278q",
@@ -33887,6 +38425,23 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "monitor-asus-rog-swift-pg27aqn",
+   "category": "monitor",
+   "brand": "ASUS",
+   "model": "ROG Swift PG27AQN",
+   "releaseYear": 2022,
+   "tdp_w": 45,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 360,
+    "panel_w": 45,
+    "panel_type": "IPS"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "monitor-asus-pg42uq",
    "category": "monitor",
    "brand": "ASUS",
@@ -33902,6 +38457,91 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "monitor-asus-proart-pa279crv",
+   "category": "monitor",
+   "brand": "ASUS",
+   "model": "ProArt PA279CRV",
+   "releaseYear": 2023,
+   "tdp_w": 30,
+   "specs": {
+    "size_in": 27,
+    "resolution": "3840x2160",
+    "refresh_hz": 60,
+    "panel_w": 30,
+    "panel_type": "IPS"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-asus-rog-swift-pg27aqdm",
+   "category": "monitor",
+   "brand": "ASUS",
+   "model": "ROG Swift PG27AQDM",
+   "releaseYear": 2023,
+   "tdp_w": 40,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 240,
+    "panel_w": 40,
+    "panel_type": "OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-asus-rog-swift-pg32ucdm",
+   "category": "monitor",
+   "brand": "ASUS",
+   "model": "ROG Swift PG32UCDM",
+   "releaseYear": 2024,
+   "tdp_w": 45,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 240,
+    "panel_w": 45,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-benq-zowie-xl2546k",
+   "category": "monitor",
+   "brand": "BenQ",
+   "model": "ZOWIE XL2546K",
+   "releaseYear": 2020,
+   "tdp_w": 30,
+   "specs": {
+    "size_in": 24.5,
+    "resolution": "1920x1080",
+    "refresh_hz": 240,
+    "panel_w": 30,
+    "panel_type": "TN"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-benq-mobiuz-ex2710q",
+   "category": "monitor",
+   "brand": "BenQ",
+   "model": "MOBIUZ EX2710Q",
+   "releaseYear": 2021,
+   "tdp_w": 35,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 165,
+    "panel_w": 35,
+    "panel_type": "IPS"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "monitor-benq-pd2725u",
@@ -34111,6 +38751,74 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "monitor-dell-u2724de",
+   "category": "monitor",
+   "brand": "Dell",
+   "model": "U2724DE",
+   "releaseYear": 2023,
+   "tdp_w": 25,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 120,
+    "panel_w": 25,
+    "panel_type": "IPS"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-dell-alienware-aw2725df",
+   "category": "monitor",
+   "brand": "Dell",
+   "model": "Alienware AW2725DF",
+   "releaseYear": 2024,
+   "tdp_w": 45,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 360,
+    "panel_w": 45,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-dell-alienware-aw3225qf",
+   "category": "monitor",
+   "brand": "Dell",
+   "model": "Alienware AW3225QF",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 240,
+    "panel_w": 55,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-gigabyte-m27q",
+   "category": "monitor",
+   "brand": "Gigabyte",
+   "model": "M27Q",
+   "releaseYear": 2020,
+   "tdp_w": 30,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 170,
+    "panel_w": 30,
+    "panel_type": "IPS"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "monitor-gigabyte-m28u",
    "category": "monitor",
    "brand": "Gigabyte",
@@ -34129,6 +38837,57 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "monitor-gigabyte-m32u",
+   "category": "monitor",
+   "brand": "Gigabyte",
+   "model": "M32U",
+   "releaseYear": 2021,
+   "tdp_w": 40,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 144,
+    "panel_w": 40,
+    "panel_type": "IPS"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-gigabyte-aorus-fo27q3",
+   "category": "monitor",
+   "brand": "Gigabyte",
+   "model": "AORUS FO27Q3",
+   "releaseYear": 2024,
+   "tdp_w": 45,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 360,
+    "panel_w": 45,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-gigabyte-aorus-fo32u2p",
+   "category": "monitor",
+   "brand": "Gigabyte",
+   "model": "AORUS FO32U2P",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 240,
+    "panel_w": 55,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "monitor-hp-w2207",
    "category": "monitor",
    "brand": "HP",
@@ -34145,6 +38904,23 @@
    },
    "source": "estimate",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "monitor-hp-omen-27qs",
+   "category": "monitor",
+   "brand": "HP",
+   "model": "OMEN 27qs",
+   "releaseYear": 2023,
+   "tdp_w": 35,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 240,
+    "panel_w": 35,
+    "panel_type": "IPS"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "monitor-lg-flatron-795ft-plus",
@@ -34388,6 +39164,108 @@
    "addedAt": "2026-10-29"
   },
   {
+   "id": "monitor-lg-27gr93u-b-ultragear",
+   "category": "monitor",
+   "brand": "LG",
+   "model": "27GR93U-B UltraGear",
+   "releaseYear": 2023,
+   "tdp_w": 32,
+   "specs": {
+    "size_in": 27,
+    "resolution": "3840x2160",
+    "refresh_hz": 144,
+    "panel_w": 32,
+    "panel_type": "IPS"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-lg-27gr95qe-b-ultragear-oled",
+   "category": "monitor",
+   "brand": "LG",
+   "model": "27GR95QE-B UltraGear OLED",
+   "releaseYear": 2023,
+   "tdp_w": 42,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 240,
+    "panel_w": 42,
+    "panel_type": "OLED"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-lg-24gs60f-b-ultragear",
+   "category": "monitor",
+   "brand": "LG",
+   "model": "24GS60F-B UltraGear",
+   "releaseYear": 2024,
+   "tdp_w": 20,
+   "specs": {
+    "size_in": 24,
+    "resolution": "1920x1080",
+    "refresh_hz": 180,
+    "panel_w": 20,
+    "panel_type": "IPS"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-lg-32gs95ue-b-ultragear-oled",
+   "category": "monitor",
+   "brand": "LG",
+   "model": "32GS95UE-B UltraGear OLED",
+   "releaseYear": 2024,
+   "tdp_w": 55,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 240,
+    "panel_w": 55,
+    "panel_type": "OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-msi-mpg-271qrx-qd-oled",
+   "category": "monitor",
+   "brand": "MSI",
+   "model": "MPG 271QRX QD-OLED",
+   "releaseYear": 2024,
+   "tdp_w": 45,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 360,
+    "panel_w": 45,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-msi-mpg-321urx-qd-oled",
+   "category": "monitor",
+   "brand": "MSI",
+   "model": "MPG 321URX QD-OLED",
+   "releaseYear": 2024,
+   "tdp_w": 50,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 240,
+    "panel_w": 50,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "monitor-samsung-syncmaster-793df",
    "category": "monitor",
    "brand": "Samsung",
@@ -34458,6 +39336,74 @@
    },
    "source": "estimate",
    "addedAt": "2026-10-29"
+  },
+  {
+   "id": "monitor-samsung-odyssey-g65b",
+   "category": "monitor",
+   "brand": "Samsung",
+   "model": "Odyssey G65B",
+   "releaseYear": 2022,
+   "tdp_w": 35,
+   "specs": {
+    "size_in": 27,
+    "resolution": "2560x1440",
+    "refresh_hz": 240,
+    "panel_w": 35,
+    "panel_type": "VA"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-samsung-odyssey-g70b",
+   "category": "monitor",
+   "brand": "Samsung",
+   "model": "Odyssey G70B",
+   "releaseYear": 2022,
+   "tdp_w": 40,
+   "specs": {
+    "size_in": 28,
+    "resolution": "3840x2160",
+    "refresh_hz": 144,
+    "panel_w": 40,
+    "panel_type": "IPS"
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-samsung-odyssey-neo-g8",
+   "category": "monitor",
+   "brand": "Samsung",
+   "model": "Odyssey Neo G8",
+   "releaseYear": 2022,
+   "tdp_w": 60,
+   "specs": {
+    "size_in": 32,
+    "resolution": "3840x2160",
+    "refresh_hz": 240,
+    "panel_w": 60,
+    "panel_type": "VA Mini-LED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "monitor-samsung-odyssey-oled-g8-g85sb",
+   "category": "monitor",
+   "brand": "Samsung",
+   "model": "Odyssey OLED G8 G85SB",
+   "releaseYear": 2022,
+   "tdp_w": 60,
+   "specs": {
+    "size_in": 34,
+    "resolution": "3440x1440",
+    "refresh_hz": 175,
+    "panel_w": 60,
+    "panel_type": "QD-OLED"
+   },
+   "source": "estimate",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "monitor-samsung-odyssey-oled-g9",
@@ -36310,6 +41256,76 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ups-apc-back-ups-pro-br1500ms2",
+   "category": "ups",
+   "brand": "APC",
+   "model": "Back-UPS Pro BR1500MS2",
+   "releaseYear": 2020,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1500,
+    "capacity_w": 900
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ups-apc-smart-ups-smt1500rm2uc",
+   "category": "ups",
+   "brand": "APC",
+   "model": "Smart-UPS SMT1500RM2UC",
+   "releaseYear": 2020,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1500,
+    "capacity_w": 1000
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ups-apc-smart-ups-smt2200rm2uc",
+   "category": "ups",
+   "brand": "APC",
+   "model": "Smart-UPS SMT2200RM2UC",
+   "releaseYear": 2020,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 2200,
+    "capacity_w": 1980
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ups-apc-smart-ups-smt3000rm2uc",
+   "category": "ups",
+   "brand": "APC",
+   "model": "Smart-UPS SMT3000RM2UC",
+   "releaseYear": 2020,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 3000,
+    "capacity_w": 2700
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ups-apc-back-ups-pro-br1350ms",
+   "category": "ups",
+   "brand": "APC",
+   "model": "Back-UPS Pro BR1350MS",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1350,
+    "capacity_w": 810
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ups-cyberpower-cp685avr",
    "category": "ups",
    "brand": "CyberPower",
@@ -36350,6 +41366,34 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "ups-cyberpower-cp1000pfclcd",
+   "category": "ups",
+   "brand": "CyberPower",
+   "model": "CP1000PFCLCD",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1000,
+    "capacity_w": 600
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ups-cyberpower-cp1350pfclcd",
+   "category": "ups",
+   "brand": "CyberPower",
+   "model": "CP1350PFCLCD",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1350,
+    "capacity_w": 810
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "ups-cyberpower-pr3000rt2u",
@@ -36394,6 +41438,34 @@
    "addedAt": "2026-09-21"
   },
   {
+   "id": "ups-eaton-9sx-1500i-rt2u",
+   "category": "ups",
+   "brand": "Eaton",
+   "model": "9SX 1500i RT2U",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1500,
+    "capacity_w": 1350
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
+   "id": "ups-eaton-9sx-3000i-rt2u",
+   "category": "ups",
+   "brand": "Eaton",
+   "model": "9SX 3000i RT2U",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 3000,
+    "capacity_w": 2700
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
+  },
+  {
    "id": "ups-tripp-lite-su1000rtxlcd2u",
    "category": "ups",
    "brand": "Tripp Lite",
@@ -36406,6 +41478,20 @@
    },
    "source": "vendor-spec",
    "addedAt": "2026-09-21"
+  },
+  {
+   "id": "ups-tripp-lite-smart1500lcd",
+   "category": "ups",
+   "brand": "Tripp Lite",
+   "model": "SMART1500LCD",
+   "releaseYear": 2021,
+   "tdp_w": 0,
+   "specs": {
+    "capacity_va": 1500,
+    "capacity_w": 900
+   },
+   "source": "vendor-spec",
+   "addedAt": "2026-12-17"
   },
   {
    "id": "peripheral-canon-canoscan-lide-300",

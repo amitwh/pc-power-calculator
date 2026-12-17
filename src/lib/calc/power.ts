@@ -33,8 +33,28 @@ export function componentPowerW(component: Component, utilPct: number): number {
     return idleW + ((r.active_w ?? 5) - idleW) * u;
   }
   if (component.category === 'storage') {
-    const t = String(component.specs.type ?? 'nvme');
-    const key = t === 'HDD' ? 'hdd_7200' : t === 'IDE-HDD' ? 'ide_hdd' : t === 'SATA-SSD' ? 'sata_ssd' : 'nvme_ssd';
+    // Prefer the explicit idle profile (same keys as idleRatios). Older
+    // catalog rows only carry `type` or `interface`; map those too so a SATA
+    // SSD or spinning HDD is never modelled as an NVMe drive.
+    const profile = String(component.specs.idle_profile ?? '');
+    const profileKey =
+      profile === 'nvme_ssd' || profile === 'sata_ssd' || profile === 'hdd_7200' || profile === 'ide_hdd'
+        ? profile
+        : null;
+    let key: 'nvme_ssd' | 'sata_ssd' | 'hdd_7200' | 'ide_hdd';
+    if (profileKey) {
+      key = profileKey;
+    } else {
+      const raw = String(component.specs.type ?? component.specs.interface ?? 'nvme').toLowerCase();
+      const rpm = Number(component.specs.rpm ?? NaN);
+      key = raw.includes('ide')
+        ? 'ide_hdd'
+        : raw.includes('hdd') || (Number.isFinite(rpm) && rpm > 0)
+          ? 'hdd_7200'
+          : raw.includes('sata')
+            ? 'sata_ssd'
+            : 'nvme_ssd';
+    }
     const r = idleRatios[key];
     return (r.idle_w ?? 0) + ((r.active_w ?? 0) - (r.idle_w ?? 0)) * u;
   }

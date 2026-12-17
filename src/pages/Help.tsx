@@ -85,7 +85,7 @@ interface Step {
 const STEPS: Step[] = [
   {
     title: 'Add your parts',
-    body: 'Search 2,200+ CPUs, GPUs, PSUs and other parts. Start with the CPU and the GPU — between them they set most of your draw.',
+    body: 'Search 2,500+ CPUs, GPUs, PSUs and other parts. Start with the CPU and the GPU — between them they set most of your draw.',
     icon: Cpu,
   },
   {

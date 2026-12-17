@@ -1,0 +1,807 @@
+[
+  {
+    "id": "monitor-lg-27gr95qe-b-ultragear-oled",
+    "category": "monitor",
+    "brand": "LG",
+    "model": "27GR95QE-B UltraGear OLED",
+    "releaseYear": 2023,
+    "tdp_w": 42,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 240,
+      "panel_w": 42,
+      "panel_type": "OLED"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-lg-27gr93u-b-ultragear",
+    "category": "monitor",
+    "brand": "LG",
+    "model": "27GR93U-B UltraGear",
+    "releaseYear": 2023,
+    "tdp_w": 32,
+    "specs": {
+      "size_in": 27,
+      "resolution": "3840x2160",
+      "refresh_hz": 144,
+      "panel_w": 32,
+      "panel_type": "IPS"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-lg-32gs95ue-b-ultragear-oled",
+    "category": "monitor",
+    "brand": "LG",
+    "model": "32GS95UE-B UltraGear OLED",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 240,
+      "panel_w": 55,
+      "panel_type": "OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-lg-24gs60f-b-ultragear",
+    "category": "monitor",
+    "brand": "LG",
+    "model": "24GS60F-B UltraGear",
+    "releaseYear": 2024,
+    "tdp_w": 20,
+    "specs": {
+      "size_in": 24,
+      "resolution": "1920x1080",
+      "refresh_hz": 180,
+      "panel_w": 20,
+      "panel_type": "IPS"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-samsung-odyssey-g70b",
+    "category": "monitor",
+    "brand": "Samsung",
+    "model": "Odyssey G70B",
+    "releaseYear": 2022,
+    "tdp_w": 40,
+    "specs": {
+      "size_in": 28,
+      "resolution": "3840x2160",
+      "refresh_hz": 144,
+      "panel_w": 40,
+      "panel_type": "IPS"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-samsung-odyssey-g65b",
+    "category": "monitor",
+    "brand": "Samsung",
+    "model": "Odyssey G65B",
+    "releaseYear": 2022,
+    "tdp_w": 35,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 240,
+      "panel_w": 35,
+      "panel_type": "VA"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-samsung-odyssey-neo-g8",
+    "category": "monitor",
+    "brand": "Samsung",
+    "model": "Odyssey Neo G8",
+    "releaseYear": 2022,
+    "tdp_w": 60,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 240,
+      "panel_w": 60,
+      "panel_type": "VA Mini-LED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-samsung-odyssey-oled-g8-g85sb",
+    "category": "monitor",
+    "brand": "Samsung",
+    "model": "Odyssey OLED G8 G85SB",
+    "releaseYear": 2022,
+    "tdp_w": 60,
+    "specs": {
+      "size_in": 34,
+      "resolution": "3440x1440",
+      "refresh_hz": 175,
+      "panel_w": 60,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-dell-alienware-aw2725df",
+    "category": "monitor",
+    "brand": "Dell",
+    "model": "Alienware AW2725DF",
+    "releaseYear": 2024,
+    "tdp_w": 45,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 360,
+      "panel_w": 45,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-dell-alienware-aw3225qf",
+    "category": "monitor",
+    "brand": "Dell",
+    "model": "Alienware AW3225QF",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 240,
+      "panel_w": 55,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-dell-u2724de",
+    "category": "monitor",
+    "brand": "Dell",
+    "model": "U2724DE",
+    "releaseYear": 2023,
+    "tdp_w": 25,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 120,
+      "panel_w": 25,
+      "panel_type": "IPS"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-asus-rog-swift-pg27aqdm",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "ROG Swift PG27AQDM",
+    "releaseYear": 2023,
+    "tdp_w": 40,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 240,
+      "panel_w": 40,
+      "panel_type": "OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-asus-rog-swift-pg32ucdm",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "ROG Swift PG32UCDM",
+    "releaseYear": 2024,
+    "tdp_w": 45,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 240,
+      "panel_w": 45,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-asus-rog-swift-pg27aqn",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "ROG Swift PG27AQN",
+    "releaseYear": 2022,
+    "tdp_w": 45,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 360,
+      "panel_w": 45,
+      "panel_type": "IPS"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-asus-proart-pa279crv",
+    "category": "monitor",
+    "brand": "ASUS",
+    "model": "ProArt PA279CRV",
+    "releaseYear": 2023,
+    "tdp_w": 30,
+    "specs": {
+      "size_in": 27,
+      "resolution": "3840x2160",
+      "refresh_hz": 60,
+      "panel_w": 30,
+      "panel_type": "IPS"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-gigabyte-m27q",
+    "category": "monitor",
+    "brand": "Gigabyte",
+    "model": "M27Q",
+    "releaseYear": 2020,
+    "tdp_w": 30,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 170,
+      "panel_w": 30,
+      "panel_type": "IPS"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-gigabyte-m32u",
+    "category": "monitor",
+    "brand": "Gigabyte",
+    "model": "M32U",
+    "releaseYear": 2021,
+    "tdp_w": 40,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 144,
+      "panel_w": 40,
+      "panel_type": "IPS"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-gigabyte-aorus-fo27q3",
+    "category": "monitor",
+    "brand": "Gigabyte",
+    "model": "AORUS FO27Q3",
+    "releaseYear": 2024,
+    "tdp_w": 45,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 360,
+      "panel_w": 45,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-gigabyte-aorus-fo32u2p",
+    "category": "monitor",
+    "brand": "Gigabyte",
+    "model": "AORUS FO32U2P",
+    "releaseYear": 2024,
+    "tdp_w": 55,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 240,
+      "panel_w": 55,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-msi-mpg-271qrx-qd-oled",
+    "category": "monitor",
+    "brand": "MSI",
+    "model": "MPG 271QRX QD-OLED",
+    "releaseYear": 2024,
+    "tdp_w": 45,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 360,
+      "panel_w": 45,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-msi-mpg-321urx-qd-oled",
+    "category": "monitor",
+    "brand": "MSI",
+    "model": "MPG 321URX QD-OLED",
+    "releaseYear": 2024,
+    "tdp_w": 50,
+    "specs": {
+      "size_in": 32,
+      "resolution": "3840x2160",
+      "refresh_hz": 240,
+      "panel_w": 50,
+      "panel_type": "QD-OLED"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-aoc-24g2",
+    "category": "monitor",
+    "brand": "AOC",
+    "model": "24G2",
+    "releaseYear": 2020,
+    "tdp_w": 22,
+    "specs": {
+      "size_in": 24,
+      "resolution": "1920x1080",
+      "refresh_hz": 144,
+      "panel_w": 22,
+      "panel_type": "IPS"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-benq-mobiuz-ex2710q",
+    "category": "monitor",
+    "brand": "BenQ",
+    "model": "MOBIUZ EX2710Q",
+    "releaseYear": 2021,
+    "tdp_w": 35,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 165,
+      "panel_w": 35,
+      "panel_type": "IPS"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-benq-zowie-xl2546k",
+    "category": "monitor",
+    "brand": "BenQ",
+    "model": "ZOWIE XL2546K",
+    "releaseYear": 2020,
+    "tdp_w": 30,
+    "specs": {
+      "size_in": 24.5,
+      "resolution": "1920x1080",
+      "refresh_hz": 240,
+      "panel_w": 30,
+      "panel_type": "TN"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "monitor-hp-omen-27qs",
+    "category": "monitor",
+    "brand": "HP",
+    "model": "OMEN 27qs",
+    "releaseYear": 2023,
+    "tdp_w": 35,
+    "specs": {
+      "size_in": 27,
+      "resolution": "2560x1440",
+      "refresh_hz": 240,
+      "panel_w": 35,
+      "panel_type": "IPS"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-apc-back-ups-pro-br1500ms2",
+    "category": "ups",
+    "brand": "APC",
+    "model": "Back-UPS Pro BR1500MS2",
+    "releaseYear": 2020,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1500,
+      "capacity_w": 900
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-apc-back-ups-pro-br1350ms",
+    "category": "ups",
+    "brand": "APC",
+    "model": "Back-UPS Pro BR1350MS",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1350,
+      "capacity_w": 810
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-apc-smart-ups-smt1500rm2uc",
+    "category": "ups",
+    "brand": "APC",
+    "model": "Smart-UPS SMT1500RM2UC",
+    "releaseYear": 2020,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1500,
+      "capacity_w": 1000
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-apc-smart-ups-smt2200rm2uc",
+    "category": "ups",
+    "brand": "APC",
+    "model": "Smart-UPS SMT2200RM2UC",
+    "releaseYear": 2020,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 2200,
+      "capacity_w": 1980
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-apc-smart-ups-smt3000rm2uc",
+    "category": "ups",
+    "brand": "APC",
+    "model": "Smart-UPS SMT3000RM2UC",
+    "releaseYear": 2020,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 3000,
+      "capacity_w": 2700
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-cyberpower-cp1350pfclcd",
+    "category": "ups",
+    "brand": "CyberPower",
+    "model": "CP1350PFCLCD",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1350,
+      "capacity_w": 810
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-cyberpower-cp1000pfclcd",
+    "category": "ups",
+    "brand": "CyberPower",
+    "model": "CP1000PFCLCD",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1000,
+      "capacity_w": 600
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-eaton-9sx-1500i-rt2u",
+    "category": "ups",
+    "brand": "Eaton",
+    "model": "9SX 1500i RT2U",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1500,
+      "capacity_w": 1350
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-eaton-9sx-3000i-rt2u",
+    "category": "ups",
+    "brand": "Eaton",
+    "model": "9SX 3000i RT2U",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 3000,
+      "capacity_w": 2700
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "ups-tripp-lite-smart1500lcd",
+    "category": "ups",
+    "brand": "Tripp Lite",
+    "model": "SMART1500LCD",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "capacity_va": 1500,
+      "capacity_w": 900
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asrock-b650m-pro-rs",
+    "category": "motherboard",
+    "brand": "ASRock",
+    "model": "B650M Pro RS",
+    "releaseYear": 2023,
+    "tdp_w": 8,
+    "specs": {
+      "chipset": "B650",
+      "socket": "AM5",
+      "form_factor": "mATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asrock-b760m-steel-legend-wifi",
+    "category": "motherboard",
+    "brand": "ASRock",
+    "model": "B760M Steel Legend WiFi",
+    "releaseYear": 2023,
+    "tdp_w": 8,
+    "specs": {
+      "chipset": "B760",
+      "socket": "LGA1700",
+      "form_factor": "mATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asrock-z890-taichi",
+    "category": "motherboard",
+    "brand": "ASRock",
+    "model": "Z890 Taichi",
+    "releaseYear": 2024,
+    "tdp_w": 10,
+    "specs": {
+      "chipset": "Z890",
+      "socket": "LGA1851",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asrock-x870e-nova-wifi",
+    "category": "motherboard",
+    "brand": "ASRock",
+    "model": "X870E Nova WiFi",
+    "releaseYear": 2024,
+    "tdp_w": 10,
+    "specs": {
+      "chipset": "X870E",
+      "socket": "AM5",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asus-rog-strix-b650-a-gaming-wifi",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "model": "ROG Strix B650-A Gaming WiFi",
+    "releaseYear": 2023,
+    "tdp_w": 9,
+    "specs": {
+      "chipset": "B650",
+      "socket": "AM5",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asus-rog-crosshair-x870e-hero",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "model": "ROG Crosshair X870E Hero",
+    "releaseYear": 2024,
+    "tdp_w": 12,
+    "specs": {
+      "chipset": "X870E",
+      "socket": "AM5",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asus-tuf-gaming-z790-plus-wifi",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "model": "TUF Gaming Z790-Plus WiFi",
+    "releaseYear": 2022,
+    "tdp_w": 9,
+    "specs": {
+      "chipset": "Z790",
+      "socket": "LGA1700",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-asus-rog-strix-z890-a-gaming-wifi",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "model": "ROG Strix Z890-A Gaming WiFi",
+    "releaseYear": 2024,
+    "tdp_w": 10,
+    "specs": {
+      "chipset": "Z890",
+      "socket": "LGA1851",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-gigabyte-b650-eagle-ax",
+    "category": "motherboard",
+    "brand": "Gigabyte",
+    "model": "B650 Eagle AX",
+    "releaseYear": 2023,
+    "tdp_w": 9,
+    "specs": {
+      "chipset": "B650",
+      "socket": "AM5",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-gigabyte-z890-aorus-elite-wifi7",
+    "category": "motherboard",
+    "brand": "Gigabyte",
+    "model": "Z890 AORUS Elite WiFi7",
+    "releaseYear": 2024,
+    "tdp_w": 10,
+    "specs": {
+      "chipset": "Z890",
+      "socket": "LGA1851",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-gigabyte-x870e-aorus-master",
+    "category": "motherboard",
+    "brand": "Gigabyte",
+    "model": "X870E Aorus Master",
+    "releaseYear": 2024,
+    "tdp_w": 12,
+    "specs": {
+      "chipset": "X870E",
+      "socket": "AM5",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-msi-mag-z890-tomahawk-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "MAG Z890 Tomahawk WiFi",
+    "releaseYear": 2024,
+    "tdp_w": 10,
+    "specs": {
+      "chipset": "Z890",
+      "socket": "LGA1851",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-msi-mpg-x870e-carbon-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "MPG X870E Carbon WiFi",
+    "releaseYear": 2024,
+    "tdp_w": 12,
+    "specs": {
+      "chipset": "X870E",
+      "socket": "AM5",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-msi-pro-b760-p-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "PRO B760-P WiFi",
+    "releaseYear": 2023,
+    "tdp_w": 8,
+    "specs": {
+      "chipset": "B760",
+      "socket": "LGA1700",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "mb-msi-mag-b860-tomahawk-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "MAG B860 Tomahawk WiFi",
+    "releaseYear": 2025,
+    "tdp_w": 9,
+    "specs": {
+      "chipset": "B860",
+      "socket": "LGA1851",
+      "form_factor": "ATX",
+      "ram_type": "DDR5"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  }
+]

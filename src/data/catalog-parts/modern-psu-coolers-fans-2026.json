@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "psu-corsair-rm750e",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "RM750e",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-corsair-rm850e",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "RM850e",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-corsair-rm1000e",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "RM1000e",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-corsair-rm750x-shift",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "RM750x SHIFT",
+    "releaseYear": 2024,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-corsair-rm1200x-shift",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "RM1200x SHIFT",
+    "releaseYear": 2024,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-corsair-hx1200i",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "HX1200i",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-corsair-hx1500i",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "HX1500i",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1500,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-focus-gx-650",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Focus GX-650",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-focus-gx-850",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Focus GX-850",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-focus-gx-1000",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Focus GX-1000",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-focus-gx-1200",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Focus GX-1200",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-vertex-gx-850",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "VERTEX GX-850",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-vertex-gx-1000",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "VERTEX GX-1000",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-vertex-gx-1200",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "VERTEX GX-1200",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-vertex-px-1200",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "VERTEX PX-1200",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-prime-tx-1300",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Prime TX-1300",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1300,
+      "efficiency": "Titanium",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-seasonic-focus-sgx-650",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Focus SGX-650",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-pure-power-12-m-550w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Pure Power 12 M 550W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 550,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-pure-power-12-m-650w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Pure Power 12 M 650W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-pure-power-12-m-750w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Pure Power 12 M 750W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-pure-power-12-m-850w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Pure Power 12 M 850W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-pure-power-12-m-1000w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Pure Power 12 M 1000W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-straight-power-12-750w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Straight Power 12 750W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-straight-power-12-850w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Straight Power 12 850W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-straight-power-12-1200w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Straight Power 12 1200W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-be-quiet-dark-power-13-1000w",
+    "category": "psu",
+    "brand": "be quiet!",
+    "model": "Dark Power 13 1000W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Titanium",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-msi-mag-a650bn",
+    "category": "psu",
+    "brand": "MSI",
+    "model": "MAG A650BN",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Bronze",
+      "modular": "non-modular"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-msi-mag-a750gl-pcie5",
+    "category": "psu",
+    "brand": "MSI",
+    "model": "MAG A750GL PCIE5",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-msi-mpg-a850g-pcie5",
+    "category": "psu",
+    "brand": "MSI",
+    "model": "MPG A850G PCIE5",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-msi-mpg-a1000g-pcie5",
+    "category": "psu",
+    "brand": "MSI",
+    "model": "MPG A1000G PCIE5",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-thermaltake-toughpower-gf3-850w",
+    "category": "psu",
+    "brand": "Thermaltake",
+    "model": "Toughpower GF3 850W",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-thermaltake-toughpower-gf3-1000w",
+    "category": "psu",
+    "brand": "Thermaltake",
+    "model": "Toughpower GF3 1000W",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-thermaltake-toughpower-gf-a3-1050w",
+    "category": "psu",
+    "brand": "Thermaltake",
+    "model": "Toughpower GF A3 1050W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1050,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-thermaltake-toughpower-gf-a3-1200w",
+    "category": "psu",
+    "brand": "Thermaltake",
+    "model": "Toughpower GF A3 1200W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-super-flower-leadex-vii-xg-850w",
+    "category": "psu",
+    "brand": "Super Flower",
+    "model": "Leadex VII XG 850W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-super-flower-leadex-vii-xg-1000w",
+    "category": "psu",
+    "brand": "Super Flower",
+    "model": "Leadex VII XG 1000W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-super-flower-leadex-vii-xg-1300w",
+    "category": "psu",
+    "brand": "Super Flower",
+    "model": "Leadex VII XG 1300W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1300,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-evga-supernova-650-gt",
+    "category": "psu",
+    "brand": "EVGA",
+    "model": "SuperNOVA 650 GT",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-evga-supernova-750-gt",
+    "category": "psu",
+    "brand": "EVGA",
+    "model": "SuperNOVA 750 GT",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-evga-supernova-850-gt",
+    "category": "psu",
+    "brand": "EVGA",
+    "model": "SuperNOVA 850 GT",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-evga-supernova-850-g6",
+    "category": "psu",
+    "brand": "EVGA",
+    "model": "SuperNOVA 850 G6",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-evga-supernova-1000-g6",
+    "category": "psu",
+    "brand": "EVGA",
+    "model": "SuperNOVA 1000 G6",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-cooler-master-mwe-gold-750-v2",
+    "category": "psu",
+    "brand": "Cooler Master",
+    "model": "MWE Gold 750 V2",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-cooler-master-mwe-gold-850-v2",
+    "category": "psu",
+    "brand": "Cooler Master",
+    "model": "MWE Gold 850 V2",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-cooler-master-mwe-650-bronze-v2",
+    "category": "psu",
+    "brand": "Cooler Master",
+    "model": "MWE 650 Bronze V2",
+    "releaseYear": 2021,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Bronze",
+      "modular": "non-modular"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-cooler-master-gx-iii-850-gold",
+    "category": "psu",
+    "brand": "Cooler Master",
+    "model": "GX III 850 Gold",
+    "releaseYear": 2024,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-cooler-master-v750-sfx-gold",
+    "category": "psu",
+    "brand": "Cooler Master",
+    "model": "V750 SFX Gold",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-lian-li-edge-850w",
+    "category": "psu",
+    "brand": "Lian Li",
+    "model": "Edge 850W",
+    "releaseYear": 2024,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-lian-li-edge-1000w",
+    "category": "psu",
+    "brand": "Lian Li",
+    "model": "Edge 1000W",
+    "releaseYear": 2024,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-lian-li-edge-1200w",
+    "category": "psu",
+    "brand": "Lian Li",
+    "model": "Edge 1200W",
+    "releaseYear": 2024,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-lian-li-sp850",
+    "category": "psu",
+    "brand": "Lian Li",
+    "model": "SP850",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full",
+      "form_factor": "SFX"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-nzxt-c750-gold",
+    "category": "psu",
+    "brand": "NZXT",
+    "model": "C750 Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-nzxt-c850-gold",
+    "category": "psu",
+    "brand": "NZXT",
+    "model": "C850 Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-nzxt-c1000-gold",
+    "category": "psu",
+    "brand": "NZXT",
+    "model": "C1000 Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-nzxt-c1200-gold",
+    "category": "psu",
+    "brand": "NZXT",
+    "model": "C1200 Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1200,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-rog-loki-sfx-l-750w",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "ROG Loki SFX-L 750W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Platinum",
+      "modular": "full",
+      "form_factor": "SFX-L"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-rog-loki-sfx-l-850w",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "ROG Loki SFX-L 850W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Platinum",
+      "modular": "full",
+      "form_factor": "SFX-L"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-rog-loki-sfx-l-1000w",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "ROG Loki SFX-L 1000W",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Platinum",
+      "modular": "full",
+      "form_factor": "SFX-L"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-tuf-gaming-750w-gold",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "TUF Gaming 750W Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-tuf-gaming-850w-gold",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "TUF Gaming 850W Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-rog-strix-850w-gold",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "ROG Strix 850W Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 850,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-asus-rog-strix-1000w-gold",
+    "category": "psu",
+    "brand": "ASUS",
+    "model": "ROG Strix 1000W Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 1000,
+      "efficiency": "Gold",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-fractal-design-ion-plus-2-platinum-760w",
+    "category": "psu",
+    "brand": "Fractal Design",
+    "model": "Ion+ 2 Platinum 760W",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 760,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-fractal-design-ion-plus-2-platinum-860w",
+    "category": "psu",
+    "brand": "Fractal Design",
+    "model": "Ion+ 2 Platinum 860W",
+    "releaseYear": 2022,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 860,
+      "efficiency": "Platinum",
+      "modular": "full"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-fractal-design-anode-650w-gold",
+    "category": "psu",
+    "brand": "Fractal Design",
+    "model": "Anode 650W Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 650,
+      "efficiency": "Gold",
+      "modular": "non-modular"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "psu-fractal-design-anode-750w-gold",
+    "category": "psu",
+    "brand": "Fractal Design",
+    "model": "Anode 750W Gold",
+    "releaseYear": 2023,
+    "tdp_w": 0,
+    "specs": {
+      "wattage_w": 750,
+      "efficiency": "Gold",
+      "modular": "non-modular"
+    },
+    "source": "vendor-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-noctua-nh-d15-g2",
+    "category": "cooler",
+    "brand": "Noctua",
+    "model": "NH-D15 G2",
+    "releaseYear": 2024,
+    "tdp_w": 6,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 250
+    },
+    "source": "noctua-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-noctua-nh-d15-chromax-black",
+    "category": "cooler",
+    "brand": "Noctua",
+    "model": "NH-D15 chromax.black",
+    "releaseYear": 2022,
+    "tdp_w": 6,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 220
+    },
+    "source": "noctua-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-noctua-nh-u12a-chromax-black",
+    "category": "cooler",
+    "brand": "Noctua",
+    "model": "NH-U12A chromax.black",
+    "releaseYear": 2022,
+    "tdp_w": 4,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 200
+    },
+    "source": "noctua-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-phantom-spirit-120-se",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Phantom Spirit 120 SE",
+    "releaseYear": 2023,
+    "tdp_w": 4,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 245
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-phantom-spirit-120-evo",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Phantom Spirit 120 EVO",
+    "releaseYear": 2024,
+    "tdp_w": 5,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 260
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-peerless-assassin-140",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Peerless Assassin 140",
+    "releaseYear": 2024,
+    "tdp_w": 4,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 240
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-assassin-king-120-se",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Assassin King 120 SE",
+    "releaseYear": 2023,
+    "tdp_w": 3,
+    "specs": {
+      "type": "air",
+      "fan_count": 1,
+      "tdp_rating_w": 180
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-burst-assassin-120",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Burst Assassin 120",
+    "releaseYear": 2024,
+    "tdp_w": 3,
+    "specs": {
+      "type": "air",
+      "fan_count": 1,
+      "tdp_rating_w": 200
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-frozen-prism-360-argb",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Frozen Prism 360 ARGB",
+    "releaseYear": 2023,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 300
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-thermalright-frozen-notte-360-argb",
+    "category": "cooler",
+    "brand": "Thermalright",
+    "model": "Frozen Notte 360 ARGB",
+    "releaseYear": 2023,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 300
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-arctic-freezer-36",
+    "category": "cooler",
+    "brand": "Arctic",
+    "model": "Freezer 36",
+    "releaseYear": 2024,
+    "tdp_w": 4,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 200
+    },
+    "source": "arctic.de",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-deepcool-assassin-iv",
+    "category": "cooler",
+    "brand": "Deepcool",
+    "model": "Assassin IV",
+    "releaseYear": 2023,
+    "tdp_w": 5,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 250
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-deepcool-ak620-digital",
+    "category": "cooler",
+    "brand": "Deepcool",
+    "model": "AK620 Digital",
+    "releaseYear": 2024,
+    "tdp_w": 5,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 260
+    },
+    "source": "deepcool.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-deepcool-ls720-se",
+    "category": "cooler",
+    "brand": "Deepcool",
+    "model": "LS720 SE",
+    "releaseYear": 2023,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 300
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-cooler-master-hyper-212-black",
+    "category": "cooler",
+    "brand": "Cooler Master",
+    "model": "Hyper 212 Black",
+    "releaseYear": 2022,
+    "tdp_w": 3,
+    "specs": {
+      "type": "air",
+      "fan_count": 1,
+      "tdp_rating_w": 150
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-cooler-master-hyper-212-halo",
+    "category": "cooler",
+    "brand": "Cooler Master",
+    "model": "Hyper 212 Halo",
+    "releaseYear": 2023,
+    "tdp_w": 3,
+    "specs": {
+      "type": "air",
+      "fan_count": 1,
+      "tdp_rating_w": 150
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-cooler-master-masterliquid-360l-core",
+    "category": "cooler",
+    "brand": "Cooler Master",
+    "model": "MasterLiquid 360L Core",
+    "releaseYear": 2024,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 280
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-corsair-icue-link-titan-360-rx-rgb",
+    "category": "cooler",
+    "brand": "Corsair",
+    "model": "iCUE LINK TITAN 360 RX RGB",
+    "releaseYear": 2024,
+    "tdp_w": 14,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 300
+    },
+    "source": "corsair.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-corsair-a115",
+    "category": "cooler",
+    "brand": "Corsair",
+    "model": "A115",
+    "releaseYear": 2024,
+    "tdp_w": 5,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 250
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-corsair-icue-h150i-elite-capellix-xt",
+    "category": "cooler",
+    "brand": "Corsair",
+    "model": "iCUE H150i Elite CAPELLIX XT",
+    "releaseYear": 2022,
+    "tdp_w": 16,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 350
+    },
+    "source": "corsair.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-lian-li-galahad-ii-lcd-360",
+    "category": "cooler",
+    "brand": "Lian Li",
+    "model": "Galahad II LCD 360",
+    "releaseYear": 2023,
+    "tdp_w": 16,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 350
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-lian-li-hydroshift-lcd-360r",
+    "category": "cooler",
+    "brand": "Lian Li",
+    "model": "HydroShift LCD 360R",
+    "releaseYear": 2024,
+    "tdp_w": 16,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 350
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-nzxt-kraken-elite-240-rgb",
+    "category": "cooler",
+    "brand": "NZXT",
+    "model": "Kraken Elite 240 RGB",
+    "releaseYear": 2023,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 2,
+      "tdp_rating_w": 280
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-nzxt-kraken-elite-280-rgb",
+    "category": "cooler",
+    "brand": "NZXT",
+    "model": "Kraken Elite 280 RGB",
+    "releaseYear": 2023,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 2,
+      "tdp_rating_w": 300
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-be-quiet-dark-rock-elite",
+    "category": "cooler",
+    "brand": "be quiet!",
+    "model": "Dark Rock Elite",
+    "releaseYear": 2024,
+    "tdp_w": 6,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 270
+    },
+    "source": "bequiet.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-be-quiet-dark-rock-pro-5",
+    "category": "cooler",
+    "brand": "be quiet!",
+    "model": "Dark Rock Pro 5",
+    "releaseYear": 2023,
+    "tdp_w": 6,
+    "specs": {
+      "type": "air",
+      "fan_count": 2,
+      "tdp_rating_w": 270
+    },
+    "source": "bequiet.com",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-id-cooling-fx360-pro",
+    "category": "cooler",
+    "brand": "ID-Cooling",
+    "model": "FX360 PRO",
+    "releaseYear": 2024,
+    "tdp_w": 12,
+    "specs": {
+      "type": "aio",
+      "fan_count": 3,
+      "tdp_rating_w": 350
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "cooler-id-cooling-se-224-xt",
+    "category": "cooler",
+    "brand": "ID-Cooling",
+    "model": "SE-224-XT",
+    "releaseYear": 2020,
+    "tdp_w": 3,
+    "specs": {
+      "type": "air",
+      "fan_count": 1,
+      "tdp_rating_w": 180
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-noctua-nf-a12x25-pwm",
+    "category": "fan",
+    "brand": "Noctua",
+    "model": "NF-A12x25 PWM",
+    "releaseYear": 2018,
+    "tdp_w": 1.7,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "noctua-spec",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-noctua-nf-a12x25-g2-pwm",
+    "category": "fan",
+    "brand": "Noctua",
+    "model": "NF-A12x25 G2 PWM",
+    "releaseYear": 2024,
+    "tdp_w": 1.8,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-noctua-nf-a14x25-g2-pwm",
+    "category": "fan",
+    "brand": "Noctua",
+    "model": "NF-A14x25 G2 PWM",
+    "releaseYear": 2024,
+    "tdp_w": 2.4,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 140,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-arctic-p12-pwm-pst",
+    "category": "fan",
+    "brand": "Arctic",
+    "model": "P12 PWM PST",
+    "releaseYear": 2020,
+    "tdp_w": 1.0,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-arctic-p14-pwm-pst",
+    "category": "fan",
+    "brand": "Arctic",
+    "model": "P14 PWM PST",
+    "releaseYear": 2020,
+    "tdp_w": 1.5,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 140,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-arctic-p12-max",
+    "category": "fan",
+    "brand": "Arctic",
+    "model": "P12 Max",
+    "releaseYear": 2023,
+    "tdp_w": 3.6,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-lian-li-uni-fan-sl-inf-120",
+    "category": "fan",
+    "brand": "Lian Li",
+    "model": "UNI FAN SL-INF 120",
+    "releaseYear": 2022,
+    "tdp_w": 3.0,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "argb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-lian-li-uni-fan-tl-120",
+    "category": "fan",
+    "brand": "Lian Li",
+    "model": "UNI FAN TL 120",
+    "releaseYear": 2023,
+    "tdp_w": 3.5,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "argb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-lian-li-uni-fan-p28",
+    "category": "fan",
+    "brand": "Lian Li",
+    "model": "UNI FAN P28",
+    "releaseYear": 2023,
+    "tdp_w": 2.5,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-corsair-ql120-rgb",
+    "category": "fan",
+    "brand": "Corsair",
+    "model": "QL120 RGB",
+    "releaseYear": 2019,
+    "tdp_w": 2.0,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "rgb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-corsair-ll120-rgb",
+    "category": "fan",
+    "brand": "Corsair",
+    "model": "LL120 RGB",
+    "releaseYear": 2017,
+    "tdp_w": 2.0,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "rgb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-be-quiet-silent-wings-4-120mm-pwm",
+    "category": "fan",
+    "brand": "be quiet!",
+    "model": "Silent Wings 4 120mm PWM",
+    "releaseYear": 2022,
+    "tdp_w": 1.4,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-thermalright-tl-c12c-s-argb",
+    "category": "fan",
+    "brand": "Thermalright",
+    "model": "TL-C12C-S ARGB",
+    "releaseYear": 2022,
+    "tdp_w": 2.5,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "argb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-thermalright-tl-b12",
+    "category": "fan",
+    "brand": "Thermalright",
+    "model": "TL-B12",
+    "releaseYear": 2022,
+    "tdp_w": 2.5,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "none"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-cooler-master-sickleflow-120-argb",
+    "category": "fan",
+    "brand": "Cooler Master",
+    "model": "SickleFlow 120 ARGB",
+    "releaseYear": 2021,
+    "tdp_w": 2.5,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "argb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  },
+  {
+    "id": "fan-phanteks-d30-120",
+    "category": "fan",
+    "brand": "Phanteks",
+    "model": "D30-120",
+    "releaseYear": 2023,
+    "tdp_w": 3.0,
+    "specs": {
+      "type": "case-fan",
+      "size_mm": 120,
+      "control": "pwm",
+      "lighting": "argb"
+    },
+    "source": "estimate",
+    "addedAt": "2026-12-17"
+  }
+]

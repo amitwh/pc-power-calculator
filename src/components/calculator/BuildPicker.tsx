@@ -332,7 +332,7 @@ export function BuildPicker() {
       <div className="mt-2" title="Add another part from the catalog" ref={pickerAnchor}>
         <SearchableSelect
           ariaLabel="Add a part"
-          placeholder="+ Add a part — search 2,200+ parts"
+          placeholder="+ Add a part — search 2,500+ parts"
           value=""
           options={options}
           onChange={(v) => {

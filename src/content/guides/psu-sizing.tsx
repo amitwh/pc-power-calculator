@@ -75,7 +75,7 @@ export const psuSizing: Guide = {
         (80-Plus Bronze minimum, Gold preferred) at or above that number</strong>. If you're
         unsure what your peak is, let the{' '}
         <Link to="/" className="text-brand-text underline underline-offset-2">calculator</Link>{' '}
-        add it up — it knows the ratings of 2,200+ parts, including the exact GPU on your
+        add it up — it knows the ratings of 2,500+ parts, including the exact GPU on your
         shortlist.
       </p>
     </>

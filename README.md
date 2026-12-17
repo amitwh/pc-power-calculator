@@ -7,13 +7,13 @@
 
 Pick your components, set the workload, and see how much power your PC draws and what it costs to run. Compare configurations side by side and get suggestions on power-vs-performance trade-offs.
 
-**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.1.0) — calculator, comparison, suggestions, 26 hardware guides, 2,241-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export and an offline-capable PWA.
+**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.1.0) — calculator, comparison, suggestions, 26 hardware guides, 2,559-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export and an offline-capable PWA.
 
 ---
 
 ## ✨ Features
 
-- 🧩 **Component selection** — CPU, GPU, RAM, storage, motherboard, PSU, coolers, fans, monitors, add-in cards, optical drives, UPS, peripherals and custom devices. 2,241 parts across 13 categories (2000–2026).
+- 🧩 **Component selection** — CPU, GPU, RAM, storage, motherboard, PSU, coolers, fans, monitors, add-in cards, optical drives, UPS, peripherals and custom devices. 2,559 parts across 13 categories (2000–2026).
 - ⚡ **Power calculation** — per-workload utilisation with load-dependent 80 PLUS efficiency curves, idle/active split, overclock and per-part TDP overrides, and measured smart-plug readings (manual or CSV import).
 - 🌍 **Localised cost** — bundled electricity tariffs for 35 countries / 54 subdivisions (including India's slab tariffs and regional taxes), 43 currencies with a bundled FX snapshot, and a manual rate override.
 - ⏱️ **Time horizon** — daily, monthly and yearly energy/cost projections from a workload schedule, plus carbon and equivalences.
@@ -50,7 +50,7 @@ Pick your components, set the workload, and see how much power your PC draws and
 
 ## 📦 Data sources
 
-- **Component TDPs / specs:** curated JSON bundled with the app — 2,241 parts across 13 categories (2000–2026). Source fragments live in `src/data/catalog-parts/` and merge into `src/data/components.json`. Last-updated date shown in `DataFreshness`.
+- **Component TDPs / specs:** curated JSON bundled with the app — 2,559 parts across 13 categories (2000–2026). Source fragments live in `src/data/catalog-parts/` and merge into `src/data/components.json`. Last-updated date shown in `DataFreshness`.
 - **Electricity tariffs:** bundled JSON for 35 countries / 54 subdivisions, with slab rates and regional taxes where applicable. Source and verification dates are recorded per country.
 - **FX rates:** bundled snapshot in `src/data/fx_rates.json` covering 43 currencies (source and date shown on the Data freshness page).
 - **Geolocation:** free public IP geolocation (`ipapi.co` / `ipwho.is` / `ip-api.com`) with a manual country + subdivision selector as fallback.
@@ -177,7 +177,7 @@ The original design (architecture, data model, calculation engine, UI, deploymen
 
 ## 🖥️ Hardware catalog
 
-`src/data/components.json` holds **2,241 parts spanning 2000–2026**: desktop / mobile / workstation / server CPUs (Pentium 4 through Core Ultra, Athlon XP through Ryzen 9000 / EPYC 9005), GPUs (GeForce 2 through RTX 50, Radeon 7000 through RX 9000, Intel Arc + iGPUs), motherboards, RAM (DDR–DDR5), storage (IDE→PCIe 5.0 NVMe), PSUs (incl. pre-80 PLUS generic units), coolers, monitors (CRT→OLED), UPS, optical drives, add-in cards and peripherals.
+`src/data/components.json` holds **2,559 parts spanning 2000–2026**: desktop / mobile / workstation / server CPUs (Pentium 4 through Core Ultra, Athlon XP through Ryzen 9000 / EPYC 9005), GPUs (GeForce 2 through RTX 50, Radeon 7000 through RX 9000, Intel Arc + iGPUs), motherboards, RAM (DDR–DDR5), storage (IDE→PCIe 5.0 NVMe), PSUs (incl. pre-80 PLUS generic units), coolers, monitors (CRT→OLED), UPS, optical drives, add-in cards and peripherals.
 
 - The catalog ships as its own code-split chunk loaded after first paint, and is precached by the service worker for offline use.
 - TDPs come from vendor spec sheets; estimates are marked `"source": "estimate"` in the entry.
