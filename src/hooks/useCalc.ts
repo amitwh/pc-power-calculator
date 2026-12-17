@@ -9,6 +9,8 @@ import { componentPowerW, systemPowerW } from '@/lib/calc/power';
 import { IDLE_UTILIZATION } from '@/lib/calc/power';
 import { coercePsuRating, psuWattageFromSpecs, recommendPsuW } from '@/lib/calc/psu';
 import { currencyForLocation } from '@/lib/data/tariffs';
+import { convertBuildAmount } from '@/lib/calc/displayCurrency';
+import { getBundledFxSnapshot } from '@/lib/data/fx';
 import { listWorkloads } from '@/lib/data/workloads';
 import type { CurrencyInfo } from '@/types/currency';
 
@@ -143,8 +145,32 @@ export function useCalc(): CalcResult {
       { includeMonitors: false },
     );
 
-    // Multi-system: sum energy across every build (each build auto-resolves
-    // its own tariff unless it has a manual rate override).
+    const currency = currencyForLocation(
+      activeBuild.location.country_iso2,
+      activeBuild.location.subdivision_code,
+      activeBuild.currency_override,
+    );
+    const snapshot = getBundledFxSnapshot();
+
+    // Convert the active build's tariff-currency amounts into the chosen
+    // display currency (a no-op unless currency_override differs from the
+    // tariff and no manual rate is set).
+    const toDisplay = (period: typeof daily) => ({
+      total: {
+        kwh: period.total.kwh,
+        cost: convertBuildAmount(activeBuild, currency, period.total.cost, snapshot),
+      },
+      perWorkload: period.perWorkload.map((row) => ({
+        ...row,
+        cost: convertBuildAmount(activeBuild, currency, row.cost, snapshot),
+      })),
+    });
+    const shownDaily = toDisplay(daily);
+    const shownMonthly = toDisplay(monthly);
+    const shownYearly = toDisplay(yearly);
+
+    // Multi-system: sum energy across every build, converting each build's
+    // cost into the active display currency before adding them up.
     let allDaily = { kwh: 0, cost: 0 };
     let allMonthly = { kwh: 0, cost: 0 };
     let allYearly = { kwh: 0, cost: 0 };
@@ -152,16 +178,19 @@ export function useCalc(): CalcResult {
       const d = computeEnergy(b, workloads, 'day', undefined, customPeripherals).total;
       const m = computeEnergy(b, workloads, 'month', undefined, customPeripherals).total;
       const y = computeEnergy(b, workloads, 'year', undefined, customPeripherals).total;
-      allDaily = { kwh: allDaily.kwh + d.kwh, cost: allDaily.cost + d.cost };
-      allMonthly = { kwh: allMonthly.kwh + m.kwh, cost: allMonthly.cost + m.cost };
-      allYearly = { kwh: allYearly.kwh + y.kwh, cost: allYearly.cost + y.cost };
+      allDaily = {
+        kwh: allDaily.kwh + d.kwh,
+        cost: allDaily.cost + convertBuildAmount(b, currency, d.cost, snapshot),
+      };
+      allMonthly = {
+        kwh: allMonthly.kwh + m.kwh,
+        cost: allMonthly.cost + convertBuildAmount(b, currency, m.cost, snapshot),
+      };
+      allYearly = {
+        kwh: allYearly.kwh + y.kwh,
+        cost: allYearly.cost + convertBuildAmount(b, currency, y.cost, snapshot),
+      };
     }
-
-    const currency = currencyForLocation(
-      activeBuild.location.country_iso2,
-      activeBuild.location.subdivision_code,
-      activeBuild.currency_override,
-    );
 
     return {
       build: activeBuild,
@@ -170,10 +199,10 @@ export function useCalc(): CalcResult {
       psuRating,
       psuWattage,
       totalEffectiveTdpW,
-      perWorkload: yearly.perWorkload,
-      daily: { ...daily.total, perWorkload: daily.perWorkload },
-      monthly: { ...monthly.total, perWorkload: monthly.perWorkload },
-      yearly: { ...yearly.total, perWorkload: yearly.perWorkload },
+      perWorkload: shownYearly.perWorkload,
+      daily: { ...shownDaily.total, perWorkload: shownDaily.perWorkload },
+      monthly: { ...shownMonthly.total, perWorkload: shownMonthly.perWorkload },
+      yearly: { ...shownYearly.total, perWorkload: shownYearly.perWorkload },
       componentsPowerW,
       peakWallDrawW,
       peakComponentDrawW,

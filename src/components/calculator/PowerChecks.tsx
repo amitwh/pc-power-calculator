@@ -61,8 +61,10 @@ export function PowerChecks() {
     <Card>
       <CardTitle className="text-base">Power supply &amp; UPS checks</CardTitle>
       <p className="text-xs text-gray-500 -mt-1 mb-2">
-        Headroom, connector and runtime advisories for the selected supply hardware. Always verify
-        against the PSU label and GPU spec sheet.
+        Headroom, connector and runtime advisories for the selected supply hardware. OK = within
+        80% of rated load; Check = guidance to verify; Fix = undersized or low headroom. Connector
+        lines are advice, not catalog-verified inventories — always check the PSU label and GPU
+        spec sheet.
       </p>
 
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">

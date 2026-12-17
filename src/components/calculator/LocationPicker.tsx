@@ -8,6 +8,7 @@ import { HelpTip } from '@/components/ui/HelpTip';
 import { Select } from '@/components/ui/Select';
 import { Button } from '@/components/ui/Button';
 import { computeCost } from '@/lib/calc/cost';
+import { convertBuildAmount } from '@/lib/calc/displayCurrency';
 
 const fieldLabel = 'mb-1 block text-xs font-semibold uppercase tracking-wide text-gray-500';
 
@@ -34,7 +35,12 @@ export function LocationPicker() {
   const { rate: tariffRate, taxes } = resolveLocationTariff(countryIso2, subdivisionCode);
   // Display the effective rate INCLUDING taxes at a typical 200 kWh month —
   // the same basis the engine charges with (manual overrides are tax-free).
-  const rate = manualOverride ?? computeCost(200, tariffRate, taxes).total / 200;
+  // When a display-currency override is active, convert the bundled tariff's
+  // rate into that currency at the bundled FX snapshot; a manual override is
+  // already entered in the displayed currency.
+  const baseRate = computeCost(200, tariffRate, taxes).total / 200;
+  const rate =
+    manualOverride ?? (build ? convertBuildAmount(build, currency, baseRate, snapshot) : baseRate);
   const isManual = manualOverride != null;
 
   // Where the rate came from. An estimated figure carries a visible '*', so
@@ -54,7 +60,7 @@ export function LocationPicker() {
           <HelpTip
             align="left"
             label="About the tariff"
-            text="Resolved from your location and tariff data; override the rate if your bill differs."
+            text="Country and state pick the bundled tariff (slabs + local taxes). Rate override replaces it with a flat, tax-free rate in the selected currency. Auto currency uses the tariff currency; another currency converts tariff amounts at the bundled FX snapshot. Detect fills country/state from IP once."
           />
         </span>
         <span className="text-xs text-gray-500">
@@ -134,6 +140,10 @@ export function LocationPicker() {
               disabled={subdivisions.length === 0}
             />
           </label>
+          <p className="text-[11px] leading-tight text-gray-500">
+            Country and state choose the bundled tariff — slab rates plus local taxes. Changing
+            country clears an explicit currency override.
+          </p>
           <div>
             <label htmlFor="manual-rate" className={fieldLabel}>
               Rate override
@@ -165,13 +175,18 @@ export function LocationPicker() {
                 variant="secondary"
                 onClick={detect}
                 disabled={loading}
-                title="Detect location from IP"
+                title="Detect country/state from IP once (skipped when Do Not Track or Global Privacy Control is on)"
                 className="shrink-0"
               >
                 {loading ? '…' : 'Detect'}
               </Button>
             </div>
           </div>
+          <p className="text-[11px] leading-tight text-gray-500">
+            Rate override sets one flat rate in the selected currency and replaces the bundled
+            slabs and taxes; leave it blank to go back to the bundle. Detect fills country and
+            state from your IP once.
+          </p>
           <label className="block">
             <span className={fieldLabel}>Currency</span>
             <Select
@@ -185,6 +200,11 @@ export function LocationPicker() {
               onChange={(e) => setCurrency(e.target.value)}
             />
           </label>
+          <p className="text-[11px] leading-tight text-gray-500">
+            Auto uses the tariff’s own currency. Choosing another currency converts the tariff and
+            all costs at the bundled FX snapshot below; a manual rate override is typed in the
+            chosen currency.
+          </p>
           <p className="text-[11px] leading-tight text-gray-500">
             FX {snapshot.date} · tariffs updated {tariffsLastUpdated()}
           </p>

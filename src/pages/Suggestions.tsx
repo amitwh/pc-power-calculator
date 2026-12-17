@@ -5,6 +5,7 @@ import { useCalc } from '@/hooks/useCalc';
 import { listComponents } from '@/lib/data/components';
 import { listWorkloads, workloadLabel } from '@/lib/data/workloads';
 import { computeEnergy, resolveRatePerKwh } from '@/lib/calc/energy';
+import { convertBuildAmount } from '@/lib/calc/displayCurrency';
 import { suggestAlternatives } from '@/lib/calc/suggest';
 import { SuggestionCard } from '@/components/suggestions/SuggestionCard';
 import { PageHeader } from '@/components/layout/PageHeader';
@@ -34,8 +35,9 @@ export default function Suggestions() {
       0,
     );
     const yearlyKwh = computeEnergy(build, listWorkloads(), 'year').total.kwh;
-    return { hoursPerDay: hours, ratePerKwh: resolveRatePerKwh(build, yearlyKwh, 'year') };
-  }, [build]);
+    const baseRate = resolveRatePerKwh(build, yearlyKwh, 'year');
+    return { hoursPerDay: hours, ratePerKwh: convertBuildAmount(build, currency, baseRate) };
+  }, [build, currency]);
 
   const suggestions = useMemo(
     () => suggestAlternatives(build, all, workloadId, hoursPerDay, 365, ratePerKwh),
@@ -70,8 +72,9 @@ export default function Suggestions() {
           onChange={(e) => setWorkloadId(e.target.value as WorkloadId)}
         />
         <span className="mt-1 block text-xs text-gray-500">
-          Retention is compared using measured benchmarks for {workloadLabel(workloadId)} where
-          available, otherwise the release-year estimate.
+          Retention uses measured benchmarks for {workloadLabel(workloadId)} where both parts have
+          them, otherwise the release-year estimate. Yearly savings use your scheduled hours/day
+          and tariff; “Apply” swaps the part in your active build.
         </span>
       </label>
       {suggestions.length === 0 ? (

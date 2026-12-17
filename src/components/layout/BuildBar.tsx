@@ -80,7 +80,7 @@ export function BuildBar() {
       <HelpTip
         align="left"
         label="About systems"
-        text="Switch between saved systems — each keeps its own parts, schedule and tariff."
+        text="Saved builds, stored only in this browser. Each keeps its own parts, schedule, location and currency; switching recalculates everything for the new build."
       />
       {active && (
         <>
@@ -94,7 +94,7 @@ export function BuildBar() {
           <HelpTip
             align="right"
             label="About system type"
-            text="What this machine is for: sets the suggested category, defaults and report labels."
+            text="Purpose label used in reports and summaries. It does not change the power or cost calculation — the parts and schedule do."
           />
         </>
       )}

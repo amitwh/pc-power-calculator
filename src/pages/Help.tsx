@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { listWorkloads, utilizationSummary, WORKLOAD_CATEGORIES } from '@/lib/data/workloads';
+import { SETTINGS_GUIDE } from '@/content/settingsGuide';
 
 /**
  * The brand's orange is too light to read on the gray-900 dark card, so the
@@ -91,7 +92,7 @@ const STEPS: Step[] = [
   },
   {
     title: 'Say how you use it',
-    body: "Set hours per day for gaming, office and browsing. The rest of the day counts as 'on, but idle'.",
+    body: "Set hours per day for each use case. Open 'What do these use cases mean?' to see exactly what each assumes and what it changes.",
     icon: Clock,
   },
   {
@@ -230,6 +231,17 @@ const FAQ: FaqItem[] = [
         <strong>Server (heavy)</strong> is continuous load — several transcodes, heavy VMs, game
         servers, CI runners or busy databases (CPU 80%, GPU 50%, RAM 70%, storage 30%). See the
         full reference below for every use case.
+      </>
+    ),
+  },
+  {
+    question: 'Does changing the currency convert the numbers?',
+    answer: (
+      <>
+        Yes. Choosing a currency other than the tariff’s own converts the tariff rate and every
+        cost at the bundled FX snapshot shown in the tariff card — no live rate is fetched. A
+        manual rate override is different: it is a flat rate typed in the chosen currency and is
+        used as-is, without conversion.
       </>
     ),
   },
@@ -484,6 +496,42 @@ export default function Help() {
           </strong>{' '}
           in the schedule card.
         </p>
+      </section>
+
+      {/* What every setting does, from the same reference the calculator's
+          controls summarise inline. */}
+      <section className={RULE}>
+        <h2 className={HEADING}>What the settings do</h2>
+        <p className={`mt-3 max-w-3xl ${BODY}`}>
+          Every control on the calculator, what it means and how it changes the estimate. If a
+          setting is not listed here it does not affect the calculation.
+        </p>
+        <div className="mt-5 space-y-6">
+          {SETTINGS_GUIDE.map((group) => (
+            <div key={group.id}>
+              <h3 className="text-sm font-bold text-gray-800 dark:text-gray-100">{group.title}</h3>
+              <ul className="mt-2 grid gap-3 sm:grid-cols-2">
+                {group.items.map((item) => (
+                  <li
+                    key={item.name}
+                    className="rounded-12 border border-gray-200 bg-white p-4 shadow-card dark:border-gray-800 dark:bg-gray-900"
+                  >
+                    <h4 className="font-display text-sm font-bold">{item.name}</h4>
+                    <p className="mt-1 text-xs leading-relaxed text-gray-600 dark:text-gray-300">
+                      {item.what}
+                    </p>
+                    <p className="mt-1.5 text-xs leading-relaxed text-gray-600 dark:text-gray-300">
+                      <strong className="font-semibold text-gray-700 dark:text-gray-200">
+                        What it changes:
+                      </strong>{' '}
+                      {item.effect}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </section>
 
       {/* The FAQ. Native <details> keeps it scannable and works without any

@@ -176,7 +176,7 @@ export function BuildPicker() {
           <HelpTip
             align="left"
             label="About your system"
-            text="The parts in this build. Override a part's rated watts if the catalog is wrong."
+            text="Each part adds its rated watts. Use +/− to count units and click a watt figure to override the catalog for this build. CPU/GPU overclock, case fans and custom devices are under Advanced."
           />
         </span>
         <span className="flex flex-wrap items-baseline gap-x-1.5 font-numeric text-xs tabular-nums text-gray-500">
@@ -311,6 +311,12 @@ export function BuildPicker() {
           Nothing added yet — pick a part below and the cost starts moving.
         </p>
       )}
+      {devices.length > 0 && (
+        <p className="mt-2 text-[11px] leading-snug text-gray-500 dark:text-gray-400">
+          Editing a part’s watt figure overrides the catalog value for every calculation and
+          export; + / − sets how many units count (each unit adds its own draw).
+        </p>
+      )}
 
       {/* One picker, at the foot of the card where the mockup puts it. */}
       <div className="mt-3 flex items-center gap-1.5">
@@ -412,8 +418,11 @@ export function BuildPicker() {
               );
             })()}
           </div>
-          <p className="text-xs text-gray-500">
-            Overclock adds extra heat on top of the rated TDP; each fan ≈ 2 W.
+          <p className="text-xs leading-relaxed text-gray-500 dark:text-gray-400">
+            CPU / GPU OC % scales that part’s rated draw by (1 + %/100), including its idle floor —
+            10% on a 125 W CPU raises full-load draw to 137.5 W. Case fans add a fixed 2 W each.
+            Custom device adds a constant draw (desk lamp, speakers, router) whenever the PC is
+            on.
           </p>
 
           {/* Custom device — anything not in the catalog */}

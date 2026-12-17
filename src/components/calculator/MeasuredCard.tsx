@@ -124,14 +124,15 @@ export function MeasuredCard() {
           <HelpTip
             align="center"
             label="About measured readings"
-            text="Enter smart-plug readings at the wall to compare the model with reality."
+            text="Enter wall (AC) readings from a smart plug to see how far the model is off. They are saved with the build and shown in exports, but they do not replace the model in the kWh/cost calculation."
           />
         </span>
         <span className="text-xs text-gray-500">your meter</span>
       </div>
       <p className="mt-1 text-xs text-gray-500">
         The estimate is a model of the machine. Enter a smart-plug reading (at the wall) to see how
-        far off it is — hours you have not booked count as powered off.
+        far off it is — hours you have not booked count as powered off. These readings are for
+        comparison only; the cost figures above still come from the model.
       </p>
 
       <div className="mt-3 grid grid-cols-3 gap-2">

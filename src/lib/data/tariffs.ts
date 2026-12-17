@@ -97,6 +97,11 @@ export function currencyForLocation(
 ): CurrencyInfo {
   const resolved = findCurrency(currencyOverride ?? '');
   if (resolved) return resolved;
+  return tariffCurrencyForLocation(iso2, subdivisionCode);
+}
+
+/** The currency the bundled tariff itself is denominated in. */
+export function tariffCurrencyForLocation(iso2: string, subdivisionCode?: string): CurrencyInfo {
   const { rate } = resolveLocationTariff(iso2, subdivisionCode);
   return findCurrency(rate.currency) ?? findCurrency('USD')!;
 }

@@ -6,6 +6,7 @@ import { useFx } from '@/hooks/useFx';
 import { computeEnergy } from '@/lib/calc/energy';
 import { currencyForLocation } from '@/lib/data/tariffs';
 import { convertCurrency } from '@/lib/data/fx';
+import { convertBuildAmount } from '@/lib/calc/displayCurrency';
 import { listWorkloads } from '@/lib/data/workloads';
 import { Card } from '@/components/ui/Card';
 import { formatCost, formatKwh } from '@/lib/calc/format';
@@ -51,17 +52,18 @@ export function AllSystemsSummary() {
     return builds.map((b) => {
       const yr = computeEnergy(b, workloads, 'year', b.location.manual_rate_override ?? undefined).total;
       const meta = buildMeta(b.schedule, workloads);
+      const rowCurrency = currencyForLocation(b.location.country_iso2, b.location.subdivision_code, b.currency_override);
       return {
         id: b.id,
         name: b.name,
         category: b.category,
         kwh: yr.kwh,
-        cost: yr.cost,
+        cost: convertBuildAmount(b, rowCurrency, yr.cost, snapshot),
         meta,
-        currency: currencyForLocation(b.location.country_iso2, b.location.subdivision_code, b.currency_override),
+        currency: rowCurrency,
       };
     });
-  }, [builds]);
+  }, [builds, snapshot]);
 
   // Systems billing in a different currency are FX-converted before summing,
   // so the combined total no longer adds rupees to dollars. (kWh is

@@ -1,8 +1,8 @@
 import { computeEnergy, resolveBuildComponents } from '@/lib/calc/energy';
 import { coercePsuRating, psuWattageFromSpecs, recommendPsuW } from '@/lib/calc/psu';
 import { systemPowerW } from '@/lib/calc/power';
-import { currencyForLocation } from '@/lib/data/tariffs';
 import { convertCurrency } from '@/lib/data/fx';
+import { buildAmountSourceCurrency } from './displayCurrency';
 import { listWorkloads } from '@/lib/data/workloads';
 import type { BuildConfig } from '@/types/build';
 import type { CurrencyInfo, FxSnapshot } from '@/types/currency';
@@ -39,10 +39,10 @@ export function buildStats(b: BuildConfig, displayCurrency: CurrencyInfo, fxSnap
     wattage,
   );
 
-  const own = currencyForLocation(b.location.country_iso2, b.location.subdivision_code, b.currency_override);
-  const converted = own.code !== displayCurrency.code;
+  const sourceCode = buildAmountSourceCurrency(b);
+  const converted = sourceCode !== displayCurrency.code;
   const convertedCost = converted
-    ? convertCurrency(total.cost, own.code, displayCurrency.code, fxSnapshot)
+    ? convertCurrency(total.cost, sourceCode, displayCurrency.code, fxSnapshot)
     : total.cost;
 
   return {

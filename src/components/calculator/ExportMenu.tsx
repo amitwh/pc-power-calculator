@@ -17,6 +17,8 @@ import { useBuildStore } from '@/store/buildStore';
 import { listCountries, listSubdivisions, resolveLocationTariff, tariffsLastUpdated, tariffProvenance } from '@/lib/data/tariffs';
 import { workloadLabel } from '@/lib/data/workloads';
 import { computeCost } from '@/lib/calc/cost';
+import { convertBuildAmount } from '@/lib/calc/displayCurrency';
+import { getBundledFxSnapshot } from '@/lib/data/fx';
 import { findComponent } from '@/lib/data/components';
 import { psuEfficiency } from '@/lib/calc/psu';
 import { suggestCategory } from '@/lib/calc/classify';
@@ -86,9 +88,11 @@ export function ExportMenu({
       build.location.country_iso2,
       build.location.subdivision_code,
     );
+    const bundledRate = computeCost(200, rate, taxes).total / 200;
+    const shownRate = manualRate ?? convertBuildAmount(build, currency, bundledRate, getBundledFxSnapshot());
     const tariffLabel = manualRate != null
       ? `Manual override — ${manualRate.toFixed(2)} ${currency.code}/kWh`
-      : `≈ ${(computeCost(200, rate, taxes).total / 200).toFixed(2)} ${currency.code}/kWh incl. ${taxes.map((t) => t.name).join(' + ') || 'no regional taxes'}`;
+      : `≈ ${shownRate.toFixed(2)} ${currency.code}/kWh incl. ${taxes.map((t) => t.name).join(' + ') || 'no regional taxes'}`;
 
     const psuName =
       components.find((c) => c.category === 'psu')?.model ?? null;

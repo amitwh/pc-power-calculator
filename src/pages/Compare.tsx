@@ -95,6 +95,11 @@ export default function Compare() {
           userSelected.current = true;
         }}
       />
+      <p className="px-1 text-xs leading-relaxed text-gray-500 dark:text-gray-400">
+        Each system is compared using its own parts, schedule and tariff. If the two bill in
+        different currencies, costs are converted to {currency.code} at the bundled FX snapshot;
+        energy (kWh) needs no conversion.
+      </p>
       {/* A compare page should not require a saved pair first: build one here,
           with the same pickers as the calculator, and it joins both slots. */}
       <Card>
