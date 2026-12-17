@@ -1,21 +1,245 @@
 {
-  "version": "2026-09-21",
+  "version": "2026-12-17",
   "workloads": [
-    { "id": "gaming_1080p",      "name": "Gaming (1080p)",    "category": "gaming",       "description": "AAA titles at 1080p, 60+ FPS target",  "utilization": { "cpu_pct": 0.40, "gpu_pct": 0.95, "ram_pct": 0.50, "storage_pct": 0.20, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "gaming_1440p",      "name": "Gaming (1440p)",    "category": "gaming",       "description": "AAA titles at 1440p, 60+ FPS target",  "utilization": { "cpu_pct": 0.35, "gpu_pct": 0.95, "ram_pct": 0.50, "storage_pct": 0.20, "monitor_w": 35 }, "benchmarks": [] },
-    { "id": "gaming_4k",         "name": "Gaming (4K)",       "category": "gaming",       "description": "AAA titles at 4K, 60+ FPS target",      "utilization": { "cpu_pct": 0.30, "gpu_pct": 0.95, "ram_pct": 0.50, "storage_pct": 0.20, "monitor_w": 50 }, "benchmarks": [] },
-    { "id": "render_blender",    "name": "Blender rendering","category": "content",      "description": "CPU/GPU 3D rendering",                 "utilization": { "cpu_pct": 0.95, "gpu_pct": 0.95, "ram_pct": 0.70, "storage_pct": 0.40, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "video_premiere",    "name": "Video editing",     "category": "content",      "description": "Premiere / DaVinci timeline scrubbing + export", "utilization": { "cpu_pct": 0.60, "gpu_pct": 0.70, "ram_pct": 0.70, "storage_pct": 0.50, "monitor_w": 35 }, "benchmarks": [] },
-    { "id": "photo_lightroom",   "name": "Photo editing",     "category": "content",      "description": "Lightroom batch exports",              "utilization": { "cpu_pct": 0.70, "gpu_pct": 0.40, "ram_pct": 0.60, "storage_pct": 0.30, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "compile",           "name": "Code compile",      "category": "productivity", "description": "make, cargo build, tsc",                "utilization": { "cpu_pct": 0.90, "gpu_pct": 0.05, "ram_pct": 0.50, "storage_pct": 0.30, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "office",            "name": "Office",            "category": "productivity", "description": "Docs, spreadsheets, email",            "utilization": { "cpu_pct": 0.20, "gpu_pct": 0.05, "ram_pct": 0.40, "storage_pct": 0.05, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "browser",           "name": "Web browsing",      "category": "productivity", "description": "Chrome / Firefox with tabs",            "utilization": { "cpu_pct": 0.25, "gpu_pct": 0.10, "ram_pct": 0.60, "storage_pct": 0.05, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "llm_inference",     "name": "LLM inference",     "category": "ai",           "description": "Local LLM token generation (GPU)",      "utilization": { "cpu_pct": 0.30, "gpu_pct": 0.95, "ram_pct": 0.80, "storage_pct": 0.10, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "training",          "name": "Model training",    "category": "ai",           "description": "GPU-bound training (full load)",       "utilization": { "cpu_pct": 0.40, "gpu_pct": 0.99, "ram_pct": 0.70, "storage_pct": 0.20, "monitor_w": 30 }, "benchmarks": [] },
-    { "id": "mining_etc",        "name": "Mining (Ethash)",   "category": "mining",       "description": "Legacy Ethash-class",                   "utilization": { "cpu_pct": 0.10, "gpu_pct": 0.99, "ram_pct": 0.40, "storage_pct": 0.05, "monitor_w": 0  }, "benchmarks": [] },
-    { "id": "mining_kawpow",     "name": "Mining (KawPow)",   "category": "mining",       "description": "RVN-style KawPow",                      "utilization": { "cpu_pct": 0.05, "gpu_pct": 0.99, "ram_pct": 0.40, "storage_pct": 0.05, "monitor_w": 0  }, "benchmarks": [] },
-    { "id": "server_idle",       "name": "Server (idle)",     "category": "server",       "description": "24/7 home server idle / NAS",           "utilization": { "cpu_pct": 0.05, "gpu_pct": 0.00, "ram_pct": 0.10, "storage_pct": 0.02, "monitor_w": 0  }, "benchmarks": [] },
-    { "id": "server_light",      "name": "Server (light)",    "category": "server",       "description": "Plex streaming, light VMs",             "utilization": { "cpu_pct": 0.25, "gpu_pct": 0.10, "ram_pct": 0.40, "storage_pct": 0.10, "monitor_w": 0  }, "benchmarks": [] },
-    { "id": "server_heavy",      "name": "Server (heavy)",    "category": "server",       "description": "Always-on transcode / heavy VMs",       "utilization": { "cpu_pct": 0.80, "gpu_pct": 0.50, "ram_pct": 0.70, "storage_pct": 0.30, "monitor_w": 0  }, "benchmarks": [] }
+    {
+      "id": "gaming_1080p",
+      "name": "Gaming (1080p)",
+      "category": "gaming",
+      "description": "AAA games at 1080p, 60+ fps \u2014 GPU near full load, CPU well below its limit.",
+      "utilization": {
+        "cpu_pct": 0.4,
+        "gpu_pct": 0.95,
+        "ram_pct": 0.5,
+        "storage_pct": 0.2,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when you play current AAA titles on a 1080p monitor. Esports and older games draw much less."
+    },
+    {
+      "id": "gaming_1440p",
+      "name": "Gaming (1440p)",
+      "category": "gaming",
+      "description": "AAA games at 1440p, 60+ fps \u2014 GPU still near full load, CPU slightly lower.",
+      "utilization": {
+        "cpu_pct": 0.35,
+        "gpu_pct": 0.95,
+        "ram_pct": 0.5,
+        "storage_pct": 0.2,
+        "monitor_w": 35
+      },
+      "benchmarks": [],
+      "when": "Pick this when you play at 1440p. The graphics card does more of the work and the larger display costs a little more to run."
+    },
+    {
+      "id": "gaming_4k",
+      "name": "Gaming (4K)",
+      "category": "gaming",
+      "description": "AAA games at 4K, 60+ fps \u2014 heaviest GPU load, lower CPU share, larger display draw.",
+      "utilization": {
+        "cpu_pct": 0.3,
+        "gpu_pct": 0.95,
+        "ram_pct": 0.5,
+        "storage_pct": 0.2,
+        "monitor_w": 50
+      },
+      "benchmarks": [],
+      "when": "Pick this when you play on a 4K monitor or TV. The GPU is the bottleneck and the screen adds the most monitor power."
+    },
+    {
+      "id": "render_blender",
+      "name": "Blender rendering",
+      "category": "content",
+      "description": "3D rendering \u2014 CPU and GPU sustained near full load, disks and memory busy.",
+      "utilization": {
+        "cpu_pct": 0.95,
+        "gpu_pct": 0.95,
+        "ram_pct": 0.7,
+        "storage_pct": 0.4,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when you render scenes or animations in Blender/Cycles or a similar 3D renderer, including GPU renders."
+    },
+    {
+      "id": "video_premiere",
+      "name": "Video editing",
+      "category": "content",
+      "description": "Video editing timeline work and exports \u2014 heavy CPU and GPU, lots of RAM, active disks.",
+      "utilization": {
+        "cpu_pct": 0.6,
+        "gpu_pct": 0.7,
+        "ram_pct": 0.7,
+        "storage_pct": 0.5,
+        "monitor_w": 35
+      },
+      "benchmarks": [],
+      "when": "Pick this when you edit or export video in Premiere, DaVinci Resolve or similar; covers both editing and export bursts."
+    },
+    {
+      "id": "photo_lightroom",
+      "name": "Photo editing",
+      "category": "content",
+      "description": "Photo editing and batch exports \u2014 CPU-heavy exports, moderate GPU, active disks.",
+      "utilization": {
+        "cpu_pct": 0.7,
+        "gpu_pct": 0.4,
+        "ram_pct": 0.6,
+        "storage_pct": 0.3,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when you edit photos or export large catalogues in Lightroom, Darktable or Capture One."
+    },
+    {
+      "id": "compile",
+      "name": "Code compile",
+      "category": "productivity",
+      "description": "Source builds (make, cargo, tsc) \u2014 CPU near full tilt, GPU practically idle.",
+      "utilization": {
+        "cpu_pct": 0.9,
+        "gpu_pct": 0.05,
+        "ram_pct": 0.5,
+        "storage_pct": 0.3,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when you compile code, run local CI jobs or run long test suites."
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "category": "productivity",
+      "description": "Documents, spreadsheets and email \u2014 light CPU, GPU nearly idle.",
+      "utilization": {
+        "cpu_pct": 0.2,
+        "gpu_pct": 0.05,
+        "ram_pct": 0.4,
+        "storage_pct": 0.05,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this for everyday office work on the machine: documents, spreadsheets, email and light multitasking."
+    },
+    {
+      "id": "browser",
+      "name": "Web browsing",
+      "category": "productivity",
+      "description": "Web browsing with many tabs \u2014 moderate CPU, more RAM, very little disk.",
+      "utilization": {
+        "cpu_pct": 0.25,
+        "gpu_pct": 0.1,
+        "ram_pct": 0.6,
+        "storage_pct": 0.05,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when the browser is the main activity \u2014 many tabs, web apps or video calls."
+    },
+    {
+      "id": "llm_inference",
+      "name": "LLM inference",
+      "category": "ai",
+      "description": "Local LLM token generation \u2014 GPU at full load, large RAM footprint, light CPU.",
+      "utilization": {
+        "cpu_pct": 0.3,
+        "gpu_pct": 0.95,
+        "ram_pct": 0.8,
+        "storage_pct": 0.1,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when you run local models (Ollama, llama.cpp, LM Studio) and wait for it to generate text."
+    },
+    {
+      "id": "training",
+      "name": "Model training",
+      "category": "ai",
+      "description": "Model training or fine-tuning \u2014 GPU at maximum, steady CPU and RAM load.",
+      "utilization": {
+        "cpu_pct": 0.4,
+        "gpu_pct": 0.99,
+        "ram_pct": 0.7,
+        "storage_pct": 0.2,
+        "monitor_w": 30
+      },
+      "benchmarks": [],
+      "when": "Pick this when you train or fine-tune models locally for long uninterrupted runs."
+    },
+    {
+      "id": "mining_etc",
+      "name": "Mining (Ethash)",
+      "category": "mining",
+      "description": "Legacy Ethash-style GPU mining \u2014 GPU near 100%, rest of the PC light, headless.",
+      "utilization": {
+        "cpu_pct": 0.1,
+        "gpu_pct": 0.99,
+        "ram_pct": 0.4,
+        "storage_pct": 0.05,
+        "monitor_w": 0
+      },
+      "benchmarks": [],
+      "when": "Pick this when running Ethash-class mining software. No monitor is assumed (headless rig)."
+    },
+    {
+      "id": "mining_kawpow",
+      "name": "Mining (KawPow)",
+      "category": "mining",
+      "description": "KawPow GPU mining (RVN-style) \u2014 GPU near 100%, minimal CPU and disk, headless.",
+      "utilization": {
+        "cpu_pct": 0.05,
+        "gpu_pct": 0.99,
+        "ram_pct": 0.4,
+        "storage_pct": 0.05,
+        "monitor_w": 0
+      },
+      "benchmarks": [],
+      "when": "Pick this when running KawPow mining software. No monitor is assumed (headless rig)."
+    },
+    {
+      "id": "server_idle",
+      "name": "Server (idle)",
+      "category": "server",
+      "description": "Always-on server sitting mostly idle \u2014 NAS shares, DNS/Pi-hole, Home Assistant, light containers; headless.",
+      "utilization": {
+        "cpu_pct": 0.05,
+        "gpu_pct": 0.0,
+        "ram_pct": 0.1,
+        "storage_pct": 0.02,
+        "monitor_w": 0
+      },
+      "benchmarks": [],
+      "when": "Pick this for a 24/7 home server or NAS that is on around the clock but does almost nothing most of the time: file shares, backups, DNS, a few idle containers. CPU ~5%, GPU idle, disks barely touched."
+    },
+    {
+      "id": "server_light",
+      "name": "Server (light)",
+      "category": "server",
+      "description": "Light always-on server work \u2014 occasional streaming or a few light VMs/containers; headless.",
+      "utilization": {
+        "cpu_pct": 0.25,
+        "gpu_pct": 0.1,
+        "ram_pct": 0.4,
+        "storage_pct": 0.1,
+        "monitor_w": 0
+      },
+      "benchmarks": [],
+      "when": "Pick this for an always-on box doing occasional work: one Plex/Jellyfin stream (direct play or light transcode), a few light containers or VMs, small web or database traffic. CPU ~25%, GPU ~10%, RAM ~40%, disks now and then."
+    },
+    {
+      "id": "server_heavy",
+      "name": "Server (heavy)",
+      "category": "server",
+      "description": "Sustained always-on server load \u2014 several transcodes, heavy VMs or busy services; headless.",
+      "utilization": {
+        "cpu_pct": 0.8,
+        "gpu_pct": 0.5,
+        "ram_pct": 0.7,
+        "storage_pct": 0.3,
+        "monitor_w": 0
+      },
+      "benchmarks": [],
+      "when": "Pick this for a server under continuous real load: several simultaneous transcodes, heavy VMs or containers, game servers, CI runners, busy databases or an inference server. CPU ~80%, GPU ~50%, RAM ~70%, disks active."
+    }
   ]
 }

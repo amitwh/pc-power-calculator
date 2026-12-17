@@ -1,5 +1,6 @@
 /// <reference types="vitest/globals" />
 import { describe, expect, test } from 'vitest';
+import { findComponent } from '@/lib/data/components';
 import { CASE_FANS_ID, CASE_FAN_WATTS, computeEnergy, resolveBuildComponents, resolveRatePerKwh } from '@/lib/calc/energy';
 import type { BuildConfig } from '@/types/build';
 import type { Workload } from '@/types/workload';
@@ -273,6 +274,36 @@ describe('tariff resolution', () => {
   test('explicit override parameter wins over everything', () => {
     const r = computeEnergy(build, workloads, 'day', 10);
     expect(r.total.cost).toBeCloseTo(r.total.kwh * 10, 5);
+  });
+
+  test('headless server workloads exclude a selected monitor; desktop workloads include it', () => {
+    const monitorId = 'monitor-lg-27gp850-b';
+    const monitor = findComponent(monitorId)!;
+    const withMonitor: BuildConfig = {
+      ...build,
+      components: { ...build.components, monitors: [monitorId] },
+    };
+    const baseUtil = { cpu_pct: 0.2, gpu_pct: 0.05, ram_pct: 0.4, storage_pct: 0.1 };
+    const mine: Workload[] = [
+      {
+        id: 'office', name: 'Desktop', category: 'productivity', description: '',
+        utilization: { ...baseUtil, monitor_w: 30 }, benchmarks: [],
+      },
+      {
+        id: 'server_idle', name: 'Headless', category: 'server', description: '',
+        utilization: { ...baseUtil, monitor_w: 0 }, benchmarks: [],
+      },
+    ];
+    const desktop = computeEnergy(
+      { ...withMonitor, schedule: [{ workload_id: 'office', hours_per_day: 4 }] },
+      mine, 'day',
+    ).perWorkload[0];
+    const headless = computeEnergy(
+      { ...withMonitor, schedule: [{ workload_id: 'server_idle', hours_per_day: 4 }] },
+      mine, 'day',
+    ).perWorkload[0];
+    const panelW = Number(monitor.specs.panel_w ?? monitor.tdp_w);
+    expect(desktop.draw_w - headless.draw_w).toBeCloseTo(panelW, 5);
   });
 
   test('resolveRatePerKwh returns the flat rate directly', () => {

@@ -190,6 +190,10 @@ export function computeEnergy(
       },
       rating,
       psuWattage,
+      // Server and mining use cases are headless (monitor_w: 0), so a selected
+      // monitor is not billed while they run. Gaming and desktop use cases add
+      // the build's actual monitor panel draw during their hours.
+      { includeMonitors: wl.utilization.monitor_w > 0 },
     );
 
     const dailyKwh = (wallDrawW * s.hours_per_day * (s.days_per_week ?? 7)) / (1000 * 7);

@@ -119,6 +119,37 @@ describe('ScheduleEditor — use case dropdown', () => {
   });
 });
 
+describe('ScheduleEditor — use case explanations', () => {
+  test('each scheduled row shows a short description of what the use case means', () => {
+    render(<ScheduleEditor />);
+    expect(screen.getAllByText(/Documents, spreadsheets and email/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Web browsing with many tabs/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Powered on with nothing running/i).length).toBeGreaterThan(0);
+  });
+
+  test('the reference panel explains what each scenario changes, including server tiers and current-build draw', async () => {
+    const user = userEvent.setup();
+    useBuildStore.getState().addComponent('cpu', 'cpu-amd-ryzen-7-7800x3d');
+    render(<ScheduleEditor />);
+
+    const summary = screen.getByText('What do these use cases mean?');
+    await user.click(summary);
+
+    // Headline explanation of what a selection does in the calculation.
+    expect(screen.getByText(/0% is idle, not switched off/i)).toBeInTheDocument();
+    // Server tiers are distinguishable: assumptions + guidance.
+    expect(
+      screen.getByText(/CPU 5% · GPU 0% · RAM 10% · Storage 2% · headless \(no display\)/i),
+    ).toBeInTheDocument();
+    expect(screen.getByText(/CPU 25% · GPU 10% · RAM 40% · Storage 10%/i)).toBeInTheDocument();
+    expect(screen.getByText(/CPU 80% · GPU 50% · RAM 70% · Storage 30%/i)).toBeInTheDocument();
+    expect(screen.getByText(/one Plex\/Jellyfin stream/i)).toBeInTheDocument();
+    expect(screen.getByText(/several simultaneous transcodes/i)).toBeInTheDocument();
+    // Current-build watt preview appears once components are selected.
+    expect(screen.getAllByText(/≈ \d+ W/).length).toBeGreaterThan(0);
+  });
+});
+
 describe('ScheduleEditor — idle baseline', () => {
   test('the idle slider updates the build and counts against the budget', () => {
     render(<ScheduleEditor />);

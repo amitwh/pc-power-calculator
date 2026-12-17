@@ -12,6 +12,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
+import { listWorkloads, utilizationSummary, WORKLOAD_CATEGORIES } from '@/lib/data/workloads';
 
 /**
  * The brand's orange is too light to read on the gray-900 dark card, so the
@@ -218,6 +219,21 @@ const FAQ: FaqItem[] = [
       'No. Builds live in your browser’s local storage and nothing is sent to a server. Clearing your browser data clears them too, so export a PDF or copy a share link if you want to keep one.',
   },
   {
+    question: 'What is the difference between Server (idle), Server (light) and Server (heavy)?',
+    answer: (
+      <>
+        They describe how much work an always-on machine does, and all three assume no monitor
+        (headless). <strong>Server (idle)</strong> is on 24/7 but almost unused — NAS shares,
+        DNS/Pi-hole, Home Assistant, idle containers (CPU 5%, GPU at idle, RAM 10%, storage 2%).{' '}
+        <strong>Server (light)</strong> adds occasional work — one Plex/Jellyfin stream or light
+        transcode, a few small VMs/containers (CPU 25%, GPU 10%, RAM 40%, storage 10%).{' '}
+        <strong>Server (heavy)</strong> is continuous load — several transcodes, heavy VMs, game
+        servers, CI runners or busy databases (CPU 80%, GPU 50%, RAM 70%, storage 30%). See the
+        full reference below for every use case.
+      </>
+    ),
+  },
+  {
     question: 'Why doesn’t this match my meter?',
     answer: (
       <>
@@ -404,6 +420,71 @@ export default function Help() {
           </p>
         </section>
       ))}
+
+      {/* What each use case assumes inside the calculation. Kept next to the
+          calculator's own reference panel by reading the same workloads.json. */}
+      <section className={RULE}>
+        <h2 className={HEADING}>What the use cases mean</h2>
+        <div className="mt-3 max-w-3xl space-y-3">
+          <p className={BODY}>
+            A use case tells the calculator how hard each part is working during those hours. Each
+            percentage scales that part between its idle draw (0%) and its rated full load (100%).
+            So 0% does not mean switched off — it means the part is sitting at its idle power.
+          </p>
+          <p className={BODY}>
+            CPU, GPU, RAM and storage are scaled this way; a selected monitor is added only while a
+            use case with a display runs (Server and Mining rows are headless and ignore monitors).
+            Hours × the resulting wall draw gives kWh, which is priced at your tariff — including
+            slab rates where they apply. The “On, but idle” row runs every part at 0% and assumes
+            monitors are asleep.
+          </p>
+        </div>
+        <div className="mt-5 space-y-6">
+          {WORKLOAD_CATEGORIES.map((category) => {
+            const items = listWorkloads().filter((w) => w.category === category.id);
+            if (items.length === 0) return null;
+            return (
+              <div key={category.id}>
+                <h3 className="text-sm font-bold text-gray-800 dark:text-gray-100">
+                  {category.label}
+                </h3>
+                <ul className="mt-2 grid gap-3 sm:grid-cols-2">
+                  {items.map((w) => (
+                    <li
+                      key={w.id}
+                      className="rounded-12 border border-gray-200 bg-white p-4 shadow-card dark:border-gray-800 dark:bg-gray-900"
+                    >
+                      <h4 className="font-display text-sm font-bold">{w.name}</h4>
+                      <p className="mt-1 text-xs leading-relaxed text-gray-600 dark:text-gray-300">
+                        {w.description}
+                      </p>
+                      {w.when && (
+                        <p className="mt-1.5 text-xs leading-relaxed text-gray-600 dark:text-gray-300">
+                          <strong className="font-semibold text-gray-700 dark:text-gray-200">
+                            Pick when:
+                          </strong>{' '}
+                          {w.when}
+                        </p>
+                      )}
+                      <p className="mt-2 text-[11px] leading-relaxed text-gray-500 dark:text-gray-400">
+                        {utilizationSummary(w)}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+        <p className={BODY + ' mt-4 max-w-3xl'}>
+          The same list — with the modelled wall draw for your current build — is available inside
+          the calculator under{' '}
+          <strong className="font-semibold text-gray-700 dark:text-gray-200">
+            “What do these use cases mean?”
+          </strong>{' '}
+          in the schedule card.
+        </p>
+      </section>
 
       {/* The FAQ. Native <details> keeps it scannable and works without any
           script — each answer is one paragraph. */}

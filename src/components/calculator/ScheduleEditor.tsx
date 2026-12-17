@@ -1,9 +1,11 @@
 import { useMemo } from 'react';
 import { useBuildStore } from '@/store/buildStore';
-import { listWorkloads } from '@/lib/data/workloads';
+import { listWorkloads, utilizationSummary, WORKLOAD_CATEGORIES } from '@/lib/data/workloads';
 import { Card } from '@/components/ui/Card';
 import { HelpTip } from '@/components/ui/HelpTip';
 import { workloadHex } from '@/lib/categoryColors';
+import { useCalc } from '@/hooks/useCalc';
+import { systemPowerW } from '@/lib/calc/power';
 import type { WorkloadSchedule, Workload } from '@/types/workload';
 
 /**
@@ -77,6 +79,8 @@ export function ScheduleEditor() {
   const workloads = useMemo(() => listWorkloads(), []);
   const workloadMap = useMemo(() => new Map(workloads.map((w) => [w.id, w])), [workloads]);
   const build = builds.find((b) => b.id === buildId);
+  const { rawComponents, psuRating, psuWattage } = useCalc();
+  const hasBuildParts = rawComponents.length > 0;
   const schedule = build?.schedule ?? [];
   const idleHours = build?.idle_hours_per_day ?? 0;
   const scheduledIds = new Set(schedule.map((s) => s.workload_id));
@@ -123,6 +127,26 @@ export function ScheduleEditor() {
 
   const unscheduled = workloads.filter((w) => !scheduledIds.has(w.id));
 
+  const workloadGroups = WORKLOAD_CATEGORIES.map((category) => ({
+    ...category,
+    items: workloads.filter((w) => w.category === category.id),
+  })).filter((group) => group.items.length > 0);
+
+  /** Modelled wall draw for the current build under one use case. */
+  const drawFor = (w: Workload): number =>
+    systemPowerW(
+      rawComponents,
+      {
+        cpu: w.utilization.cpu_pct,
+        gpu: w.utilization.gpu_pct,
+        ram: w.utilization.ram_pct,
+        storage: w.utilization.storage_pct,
+      },
+      psuRating,
+      psuWattage ?? 650,
+      { includeMonitors: w.utilization.monitor_w > 0 },
+    ).wallDrawW;
+
   const segments = [
     ...schedule.map((s) => ({
       key: s.workload_id,
@@ -140,7 +164,7 @@ export function ScheduleEditor() {
           <HelpTip
             align="left"
             label="About the schedule"
-            text="Hours per day at each workload; use 'On, but idle' for the rest of the time the PC is on."
+            text="Each row is a use case: hours per day at that workload. A use case sets how hard each part works (CPU, GPU, RAM, storage), which drives watts and cost. 'On, but idle' covers powered-on time with nothing running and monitors asleep. Open 'What do these use cases mean?' below for the full list."
           />
         </span>
         <span
@@ -206,6 +230,9 @@ export function ScheduleEditor() {
               >
                 ×
               </button>
+              <p className="basis-full pl-4 text-[11px] leading-snug text-gray-500 dark:text-gray-400">
+                {wl.description}
+              </p>
             </li>
           );
         })}
@@ -232,6 +259,10 @@ export function ScheduleEditor() {
             <span className="ml-0.5 text-xs font-normal text-gray-500">h</span>
           </span>
           <span className="w-6 shrink-0" aria-hidden />
+          <p className="basis-full pl-4 text-[11px] leading-snug text-gray-500 dark:text-gray-400">
+            Powered on with nothing running — each part sits at its idle draw and monitors are
+            asleep.
+          </p>
         </li>
       </ul>
 
@@ -257,6 +288,87 @@ export function ScheduleEditor() {
           </option>
         ))}
       </select>
+
+      <details className="group mt-3 rounded-8 border border-gray-200 bg-gray-50/60 px-3 py-2 dark:border-gray-800 dark:bg-gray-900/40">
+        <summary className="flex cursor-pointer list-none items-center gap-1.5 text-xs font-semibold text-gray-700 [&::-webkit-details-marker]:hidden dark:text-gray-200">
+          <span
+            aria-hidden
+            className="inline-block text-[10px] text-gray-400 transition-transform group-open:rotate-90"
+          >
+            ▸
+          </span>
+          What do these use cases mean?
+        </summary>
+        <div className="mt-2 space-y-4">
+          <p className="text-xs leading-relaxed text-gray-600 dark:text-gray-300">
+            A use case tells the calculator how hard each part is working. Each percentage scales
+            that part between its idle draw (0%) and its rated full load (100%) — 0% is idle, not
+            switched off. A display is added only while a use case runs and only if it uses one;
+            Server and Mining rows are headless and ignore monitors. Hours × draw gives kWh, which is
+            then priced at your tariff. “On, but idle” runs every part at 0% and assumes monitors
+            are asleep.
+          </p>
+          {workloadGroups.map((group) => (
+            <section key={group.id}>
+              <h3 className="text-[11px] font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">
+                {group.label}
+              </h3>
+              <ul className="mt-1.5 grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {group.items.map((w) => (
+                  <li
+                    key={w.id}
+                    className="rounded-8 border border-gray-200 bg-white p-2.5 text-xs dark:border-gray-800 dark:bg-gray-900"
+                  >
+                    <div className="flex items-baseline justify-between gap-2">
+                      <strong className="font-display text-[13px] font-bold text-gray-900 dark:text-gray-50">
+                        {w.name}
+                      </strong>
+                      {hasBuildParts && (
+                        <span
+                          className="shrink-0 font-numeric text-[11px] tabular-nums text-gray-500"
+                          title="Modelled wall draw for your current build"
+                        >
+                          ≈ {Math.round(drawFor(w))} W
+                        </span>
+                      )}
+                    </div>
+                    <p className="mt-1 leading-snug text-gray-600 dark:text-gray-400">
+                      {w.description}
+                    </p>
+                    {w.when && (
+                      <p className="mt-1 leading-snug text-gray-600 dark:text-gray-400">
+                        <span className="font-semibold text-gray-700 dark:text-gray-300">
+                          Pick when:
+                        </span>{' '}
+                        {w.when}
+                      </p>
+                    )}
+                    <p className="mt-1.5 text-[11px] leading-snug text-gray-500 dark:text-gray-400">
+                      {utilizationSummary(w)}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+          <p className="text-[11px] leading-relaxed text-gray-500 dark:text-gray-400">
+            <strong className="font-semibold text-gray-600 dark:text-gray-300">On, but idle:</strong>{' '}
+            0% on every part (each at its idle draw) and monitors asleep — use it for powered-on
+            time you are not actively using the machine.
+            {hasBuildParts && (
+              <>
+                {' '}With your build this is ≈{' '}
+                {Math.round(
+                  systemPowerW(rawComponents, { cpu: 0, gpu: 0, ram: 0, storage: 0 }, psuRating, psuWattage ?? 650, {
+                    includeMonitors: false,
+                  }).wallDrawW,
+                )}{' '}
+                W at the wall.
+              </>
+            )}
+          </p>
+        </div>
+      </details>
     </Card>
   );
 }

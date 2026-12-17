@@ -46,7 +46,10 @@ export interface Workload {
   id: WorkloadId;
   name: string;
   category: 'gaming' | 'content' | 'productivity' | 'ai' | 'mining' | 'server';
+  /** Short description shown next to the use case. */
   description: string;
+  /** Plain-language guidance on when to choose this use case. */
+  when?: string;
   utilization: WorkloadUtilization;
   benchmarks: BenchmarkEntry[];
 }
