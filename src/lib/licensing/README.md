@@ -6,7 +6,8 @@ pinned public key and call-home cadence.
 
 Runtime input is the serial key: the user enters it through your UI, or
 set `VITE_LICENSING_KEY` at build time. Never bundle an API key in the
-browser.
+browser. Set `VITE_LICENSING_CALL_HOME_ENFORCED=true` at build time to
+override `call_home.enforced`.
 
 ```ts
 import { checkState, activate, requireLicensed } from './lib/licensing'

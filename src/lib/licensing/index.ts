@@ -72,6 +72,7 @@ export interface ConfigureOptions {
   apiKey?: string
   deviceFingerprint?: string
   callHomeGraceSeconds?: number
+  callHomeEnforced?: boolean
 }
 
 export class LicensingError extends Error {
@@ -140,6 +141,14 @@ function viteEnv(): Record<string, string | undefined> {
   }
 }
 
+function parseEnvBool(value: string | undefined): boolean | undefined {
+  if (value === undefined) return undefined
+  const normalized = value.trim().toLowerCase()
+  if (['1', 'true', 'yes', 'on'].includes(normalized)) return true
+  if (['0', 'false', 'no', 'off'].includes(normalized)) return false
+  return undefined
+}
+
 let activeConfig: LicensingConfig = {
   app_slug: licensingConfig.app_slug,
   server_url: licensingConfig.server_url.replace(/\/+$/, ''),
@@ -147,6 +156,9 @@ let activeConfig: LicensingConfig = {
   call_home: { ...licensingConfig.call_home },
   endpoints: { ...(licensingConfig.endpoints ?? {}) },
 }
+
+const enforcedEnv = parseEnvBool(viteEnv().VITE_LICENSING_CALL_HOME_ENFORCED)
+if (enforcedEnv !== undefined) activeConfig.call_home.enforced = enforcedEnv
 let apiKey: string | undefined
 let licenseKey: string | undefined
 let deviceFingerprint: string | undefined
@@ -228,6 +240,7 @@ export function configure(options: ConfigureOptions): void {
   if (options.serverUrl) activeConfig.server_url = options.serverUrl.replace(/\/+$/, '')
   if (options.publicKeyPem) activeConfig.public_key = options.publicKeyPem
   if (options.callHomeGraceSeconds !== undefined) callHomeGraceSeconds = options.callHomeGraceSeconds
+  if (options.callHomeEnforced !== undefined) activeConfig.call_home.enforced = options.callHomeEnforced
   if (options.deviceFingerprint !== undefined) deviceFingerprint = options.deviceFingerprint
   if (options.apiKey !== undefined) apiKey = options.apiKey || undefined
   if (options.licenseKey !== undefined) licenseKey = options.licenseKey || undefined
