@@ -3,6 +3,7 @@ import { ChevronDown } from 'lucide-react';
 import { GUIDE_CATEGORIES, GUIDE_CATEGORY_STYLES, GUIDES } from '@/content/guides';
 import { OPEN_SOURCE_NAV_PROJECTS } from '@/content/openSource';
 import { useDropdownMenu } from '@/hooks/useDropdownMenu';
+import { ThemeToggle } from './ThemeToggle';
 
 // The nav order is Calculator · Compare · Guides · Open source · Help · About.
 // The two menus are rendered in that order, so the plain links are held in two
@@ -302,6 +303,8 @@ export default function TopNav() {
               {item.label}
             </NavLink>
           ))}
+
+          <ThemeToggle />
         </nav>
       </div>
     </header>

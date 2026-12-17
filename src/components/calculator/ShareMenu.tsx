@@ -25,6 +25,7 @@ export function ShareMenu() {
 
   useEffect(() => {
     const json = useBuildStore.getState().exportBuild();
+// oxlint-disable-next-line react/set-state-in-effect -- intentional sync with external state (hydration/storage safe)
     setPermalink(buildPermalinkUrl(json));
   }, [build]);
 

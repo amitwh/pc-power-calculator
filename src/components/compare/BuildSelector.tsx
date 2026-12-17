@@ -41,6 +41,7 @@ export function BuildSelector({ onCompare, initialBId, onUserSelect }: Props) {
   useEffect(() => {
     if (!initialBId || userSelected.current) return;
     if (!builds.some((x) => x.id === initialBId)) return;
+    // oxlint-disable-next-line react/set-state-in-effect -- pin imported build once it rehydrates
     setBuildBId((prev) => (prev === initialBId ? prev : initialBId));
   }, [initialBId, builds]);
 
@@ -48,11 +49,14 @@ export function BuildSelector({ onCompare, initialBId, onUserSelect }: Props) {
   // (e.g. a build was removed from the store).
   useEffect(() => {
     if (!builds.some((x) => x.id === buildAId) && builds[0]) {
+      // oxlint-disable-next-line react/set-state-in-effect -- repair stale selection after a build is removed
       setBuildAId(builds[0].id);
     }
     if ((!builds.some((x) => x.id === buildBId) || buildBId === buildAId) && builds[1]) {
+      // oxlint-disable-next-line react/set-state-in-effect -- repair stale selection after a build is removed
       setBuildBId(builds[1].id);
     } else if ((!builds.some((x) => x.id === buildBId) || buildBId === buildAId) && builds[0]) {
+      // oxlint-disable-next-line react/set-state-in-effect -- repair stale selection after a build is removed
       setBuildBId(builds[0].id);
     }
   }, [builds, buildAId, buildBId]);

@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Document, Page, View, Text, Link, Image, StyleSheet } from '@react-pdf/renderer';
 import type { ComponentCategory } from '@/types/component';
 import type { CurrencyInfo } from '@/types/currency';
@@ -582,7 +583,9 @@ export function ReportDocument({
   logoDataUrl,
   watermarkDataUrl,
 }: ReportDocumentProps) {
-  const now = generatedAt ?? new Date();
+  // Stable for the lifetime of this document instance: a re-render must not
+  // change the report timestamp.
+  const [now] = useState(() => generatedAt ?? new Date());
   const reportId = makeReportId(report.buildName, now);
   const generated = `${istTimestamp(now)} IST`;
   const reconciled = reconciledTotals(report);

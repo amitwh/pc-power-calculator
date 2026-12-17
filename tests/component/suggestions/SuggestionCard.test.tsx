@@ -28,6 +28,7 @@ const suggestion: Suggestion = {
     cost_saved_per_year: 1095,
     perf_retention_pct: 112.5,
   },
+  perf_basis: 'estimate',
 };
 
 describe('SuggestionCard', () => {
@@ -37,6 +38,18 @@ describe('SuggestionCard', () => {
     expect(screen.getByText(/AMD Ryzen 7 7800X3D/)).toBeInTheDocument();
     expect(screen.getByText(/120 W/)).toBeInTheDocument();
     expect(screen.getByText(/113% perf retained/i)).toBeInTheDocument();
+    expect(screen.getByText(/estimated/i)).toBeInTheDocument();
+  });
+
+  test('labels benchmark-backed performance retention', () => {
+    render(
+      <SuggestionCard
+        s={{ ...suggestion, perf_basis: 'benchmark' }}
+        currency={findCurrency('INR')!}
+        onApply={vi.fn()}
+      />,
+    );
+    expect(screen.getByText(/benchmark/i)).toBeInTheDocument();
   });
 
   test('renders Apply button', () => {

@@ -1,8 +1,10 @@
+import { useRef, useState } from 'react';
 import { useBuildStore } from '@/store/buildStore';
 import { useCalc } from '@/hooks/useCalc';
 import { Card } from '@/components/ui/Card';
 import { HelpTip } from '@/components/ui/HelpTip';
 import { psuEfficiency } from '@/lib/calc/psu';
+import { analyzeMeasuredCsv, type MeasuredCsvResult } from '@/lib/import/measuredCsv';
 
 /** −12% / +8% / "on the nose" */
 function deltaLabel(measured: number, predicted: number): string {
@@ -70,6 +72,38 @@ function Reading({
 export function MeasuredCard() {
   const { build, daily, idleDrawW, peakWallDrawW, psuRating, psuWattage, recommendedPsuW } = useCalc();
   const setMeasured = useBuildStore((s) => s.setMeasured);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [imported, setImported] = useState<MeasuredCsvResult | null>(null);
+  const [importError, setImportError] = useState<string | null>(null);
+
+  async function onCsvFile(file: File | undefined) {
+    if (!file) return;
+    setImportError(null);
+    setImported(null);
+    try {
+      const parsed = analyzeMeasuredCsv(await file.text());
+      if (!parsed.ok) {
+        setImportError(parsed.error);
+        return;
+      }
+      setImported(parsed);
+    } catch {
+      setImportError('Could not read that file. Please choose a CSV file.');
+    }
+  }
+
+  function applyImported() {
+    if (!imported) return;
+    setMeasured({ idle_w: imported.idle_w, load_w: imported.load_w, avg_w: imported.avg_w });
+    setImported(null);
+    if (fileRef.current) fileRef.current.value = '';
+  }
+
+  function cancelImport() {
+    setImported(null);
+    setImportError(null);
+    if (fileRef.current) fileRef.current.value = '';
+  }
 
   // Predicted wall figures for the three things a meter can actually measure.
   // Idle comes from the machine, not the schedule, so it reads the same even
@@ -125,6 +159,58 @@ export function MeasuredCard() {
           predicted={predictedAvg}
           onChange={(v) => setMeasured({ avg_w: v })}
         />
+      </div>
+
+      <div className="mt-3 border-t border-gray-100 pt-2 dark:border-gray-800">
+        <div className="flex flex-wrap items-center gap-2">
+          <label className="inline-flex cursor-pointer items-center rounded-8 border border-gray-300 px-2.5 py-1 text-xs font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800">
+            Import smart-plug CSV
+            <input
+              ref={fileRef}
+              type="file"
+              accept=".csv,text/csv,text/plain"
+              className="sr-only"
+              aria-label="Import smart-plug CSV"
+              onChange={(e) => void onCsvFile(e.target.files?.[0])}
+            />
+          </label>
+          <span className="text-[11px] text-gray-500">
+            One watt reading per row, optionally with a timestamp column.
+          </span>
+        </div>
+        {importError && (
+          <p role="alert" className="mt-2 text-xs font-semibold text-danger">
+            {importError}
+          </p>
+        )}
+        {imported && (
+          <div className="mt-2 rounded-8 border border-gray-200 p-2 text-xs dark:border-gray-800">
+            <p className="font-semibold text-gray-700 dark:text-gray-200">
+              {imported.samples} sample{imported.samples === 1 ? '' : 's'} — idle {imported.idle_w} W
+              · average {imported.avg_w} W · full load {imported.load_w} W
+              {imported.skipped > 0 ? ` · ${imported.skipped} row(s) skipped` : ''}
+            </p>
+            <p className="mt-1 text-[11px] text-gray-500">
+              Idle is the lowest sample, full load the highest, average the mean of all readings.
+            </p>
+            <div className="mt-2 flex gap-2">
+              <button
+                type="button"
+                onClick={applyImported}
+                className="rounded-8 bg-brand px-2.5 py-1 font-semibold text-white hover:bg-brand-dark"
+              >
+                Apply readings
+              </button>
+              <button
+                type="button"
+                onClick={cancelImport}
+                className="rounded-8 border border-gray-300 px-2.5 py-1 font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800"
+              >
+                Cancel
+              </button>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Where the loss between DC and AC comes from — the part most

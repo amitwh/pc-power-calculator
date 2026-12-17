@@ -203,7 +203,7 @@ function slugify(s: string): string {
  * The saved file name for a report. Shared by the PDF and HTML exports so the
  * two never disagree about slug, date or report ID.
  */
-export function reportFileName(report: PdfReport, ext: 'pdf' | 'html', now = new Date()): string {
+export function reportFileName(report: PdfReport, ext: 'pdf' | 'html' | 'csv' | 'json', now = new Date()): string {
   // IST, not UTC: between 00:00 and 05:30 IST the UTC date is still yesterday,
   // which would date the file differently from the report ID inside it.
   const ist = new Date(now.getTime() + 5.5 * 3600 * 1000);

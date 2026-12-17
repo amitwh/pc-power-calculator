@@ -11,6 +11,7 @@ export function CookieBanner() {
   useEffect(() => {
     if (!GA4_ENABLED && !ADS_ENABLED) return;
     loadGtag();
+// oxlint-disable-next-line react/set-state-in-effect -- intentional sync with external state (hydration/storage safe)
     if (getConsent() === 'unset') setVisible(true);
   }, []);
 

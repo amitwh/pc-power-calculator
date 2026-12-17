@@ -5,6 +5,7 @@
     <link rel="icon" href="/icons/favicon.ico" sizes="any" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#e5461f" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <meta name="description" content="Estimate your PC's power draw, yearly electricity use and running cost — 2,200+ CPUs, GPUs and parts, local tariffs in any currency, shareable comparison and a PDF report." />
     <!-- The prerenderer replaces this per page; it is the fallback for dev and
@@ -59,6 +60,9 @@
          the deployment sets VITE_ADSENSE_CLIENT at build time. -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8599682152885332"
          crossorigin="anonymous"></script>
+    <!-- Resolve the saved light/dark/system theme before first paint. External
+         same-origin file so the CSP script-src 'self' policy stays intact. -->
+    <script src="/theme-init.js"></script>
   </head>
   <body>
     <div id="root">

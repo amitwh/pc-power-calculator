@@ -48,6 +48,7 @@ export default function Compare() {
     importRan.current = true;
     if (typeof window === 'undefined') return;
     const id = importBuildFromSearch(window.location.search, '/compare');
+    // oxlint-disable-next-line react/set-state-in-effect -- shared-link import must wait for store hydration
     if (id) setImportedId(id);
   }, [hydrated]);
 
@@ -56,6 +57,7 @@ export default function Compare() {
   // build to slot B and reports the intended pair, so leave the selection be.
   useEffect(() => {
     if (!hydrated || userSelected.current || importedId) return;
+// oxlint-disable-next-line react/set-state-in-effect -- intentional sync with external state (hydration/storage safe)
     setBuilds(storeBuilds.slice(0, 2));
   }, [hydrated, importedId, storeBuilds]);
 

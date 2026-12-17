@@ -7,20 +7,22 @@
 
 Pick your components, set the workload, and see how much power your PC draws and what it costs to run. Compare configurations side by side and get suggestions on power-vs-performance trade-offs.
 
-**Status:** 🛠️ *Spec approved — implementation starts at M0 (skeleton deploy).* See the [release milestones](./docs/superpowers/specs/2026-09-21-pc-power-calculator-design.md#11-release-milestones) in the design doc.
+**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.1.0) — calculator, comparison, suggestions, 26 hardware guides, 2,241-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export and an offline-capable PWA.
 
 ---
 
-## ✨ Features (planned for v1)
+## ✨ Features
 
-- 🧩 **Component selection** — CPU, GPU, RAM, storage, **motherboard**, PSU, monitors, coolers, add-in cards, optical, UPS, peripherals.
-- ⚡ **Power calculation** — sum of component TDPs adjusted by per-workload utilization, with proper PSU efficiency curves and idle/active distinctions.
-- 🌍 **Localised cost** — country- and state/province-aware electricity tariff (including tiered slab tariffs for India and similar markets); result in local currency with manual override.
-- ⏱️ **Time horizon** — daily, monthly, yearly cost projections from a workload schedule.
-- 🔄 **Compare builds** — side-by-side 2–N builds with workload-specific performance and cost.
-- 💡 **Suggestions** — rule-based lower-power alternatives with ≥90 % perf retention.
-- 📤 **Export** — PDF (browser print) and self-contained HTML (re-importable).
-- 📱 **PWA, mobile-first, offline-capable** — installable to home screen, works on flaky networks.
+- 🧩 **Component selection** — CPU, GPU, RAM, storage, motherboard, PSU, coolers, fans, monitors, add-in cards, optical drives, UPS, peripherals and custom devices. 2,241 parts across 13 categories (2000–2026).
+- ⚡ **Power calculation** — per-workload utilisation with load-dependent 80 PLUS efficiency curves, idle/active split, overclock and per-part TDP overrides, and measured smart-plug readings (manual or CSV import).
+- 🌍 **Localised cost** — bundled electricity tariffs for 35 countries / 54 subdivisions (including India's slab tariffs and regional taxes), 43 currencies with a bundled FX snapshot, and a manual rate override.
+- ⏱️ **Time horizon** — daily, monthly and yearly energy/cost projections from a workload schedule, plus carbon and equivalences.
+- 🔄 **Compare builds** — side-by-side builds with workload-specific performance and cost.
+- 💡 **Suggestions** — lower-power alternatives retaining ≥90% performance, benchmark-aware per workload with a release-year estimate fallback.
+- 🔌 **Power supply & UPS checks** — PSU headroom/connector advisories, UPS load margin and battery-runtime estimate.
+- 📤 **Export** — PDF, self-contained HTML (re-importable), CSV and JSON.
+- 🌗 **Light / dark / system theme** with persisted preference.
+- 📱 **PWA, mobile-first, offline-capable** — installable to home screen, works on flaky networks; prerendered routes for SEO.
 
 **Workloads covered:** gaming (1080p / 1440p / 4K), content creation (Blender, Premiere, Lightroom), productivity + dev (office, compile, browser), AI/ML + mining, server (home server / NAS / always-on).
 
@@ -30,15 +32,17 @@ Pick your components, set the workload, and see how much power your PC draws and
 
 | Layer | Choice |
 |-------|--------|
-| Build tool | Vite 5 |
-| Framework | React 18 + TypeScript 5 |
-| UI library | ConcreteInfo design system (Plus Jakarta Sans body, Inter display + numeric, SF Mono / Fira Code mono) |
-| Charts | ApexCharts |
-| Data tables | TanStack Table v8 |
-| State | Zustand |
-| Forms | React Hook Form + Zod |
+| Build tool | Vite 8 |
+| Framework | React 19 + TypeScript 7 |
+| Styling | Tailwind CSS 4 + ConcreteInfo design tokens (Inter Variable body, JetBrains Mono numeric) |
+| Routing | React Router 7 (`BrowserRouter`, prerendered paths) |
+| Charts | ApexCharts 8 |
+| Data tables | TanStack Table 9 |
+| State | Zustand 5 |
 | PWA | `vite-plugin-pwa` (Workbox) |
-| Tests | Vitest + React Testing Library + `fast-check` + Playwright + `@axe-core/playwright` |
+| Export | `@react-pdf/renderer` + standalone HTML + CSV/JSON |
+| Tests | Vitest 5 + React Testing Library + `fast-check` + Playwright + `@axe-core/playwright` |
+| Lint | oxlint |
 
 **Deployment:** Coolify (ConcreteInfo) behind Cloudflare CDN. Live URL: https://pcpower.concreteinfo.net
 
@@ -46,10 +50,10 @@ Pick your components, set the workload, and see how much power your PC draws and
 
 ## 📦 Data sources
 
-- **Component TDPs / specs:** curated JSON bundled with the app, covering ~300 popular parts across 12 categories. Last-updated date shown in the UI.
-- **Electricity tariffs:** bundled JSON for major countries (India all states, US all states, UK, EU, +10 popular), with a free public API fallback when a user's country isn't bundled.
-- **FX rates:** bundled snapshot + daily refresh from a free public API.
-- **Geolocation:** free public IP geolocation, with manual country + subdivision selector as fallback.
+- **Component TDPs / specs:** curated JSON bundled with the app — 2,241 parts across 13 categories (2000–2026). Source fragments live in `src/data/catalog-parts/` and merge into `src/data/components.json`. Last-updated date shown in `DataFreshness`.
+- **Electricity tariffs:** bundled JSON for 35 countries / 54 subdivisions, with slab rates and regional taxes where applicable. Source and verification dates are recorded per country.
+- **FX rates:** bundled snapshot in `src/data/fx_rates.json` covering 43 currencies (source and date shown on the Data freshness page).
+- **Geolocation:** free public IP geolocation (`ipapi.co` / `ipwho.is` / `ip-api.com`) with a manual country + subdivision selector as fallback.
 - **Manual override:** the user can always type their own rate, currency, and subdivision — their actual bill is the ground truth.
 
 Numbers use `toLocaleString('en-IN')` formatting (`1,00,000`) and `Intl.NumberFormat` for per-currency display.
@@ -100,7 +104,7 @@ If you raise the production performance target, also bump the local smoke floor 
 
 The app is deployed to the **ConcreteInfo Coolify** instance (`coolify-hs`) behind **Cloudflare**, serving https://pcpower.concreteinfo.net.
 
-The build is a pure static SPA — no server-side runtime, just `dist/` served by the Coolify-built Nginx image. Because the app uses **hash-based routing** (`HashRouter`), every deep link (`/#/compare`, `/#/suggestions`, etc.) works on any static host with no rewrite rules.
+The build is a prerendered static SPA — `dist/` contains per-route `index.html` files for 407 routes plus the sitemap. `BrowserRouter` serves real paths (`/compare`, `/guides/:slug`, `/cost/:country/:state`); nginx (Coolify) and the Node host (`server/hostinger.mjs`) both apply an SPA fallback to `/index.html` for unknown client routes, while the prerenderer covers known routes for crawlers. The same-origin mail API (`/api/v1/messages`) is served by `server/mail.mjs`.
 
 ### Auto-deploy on push to `main`
 
@@ -134,20 +138,7 @@ The strict Content-Security-Policy from design spec §9.3, plus `X-Content-Type-
 2. **`index.html` `<meta http-equiv="Content-Security-Policy">`** — an HTML fallback for hosts that don't honour a Netlify `_headers` file (e.g. when previewing `vite preview` against a raw static server). Browser-supported directives only — `frame-ancestors` is intentionally omitted; see the comment above the meta tag.
 3. **`public/_headers`** — Netlify mirror, kept in lock-step with `nginx/default.conf` for anyone running the same build on Netlify or Cloudflare Pages. The same policy as (1) verbatim.
 
-If your hosting environment honours none of the above, paste the **exact** block below into the host's response-headers config (Coolify → Application → `pc-power-calculator` → "Headers" / "Custom Headers", or the equivalent in Traefik / Caddy / Nginx). Do not paste a stripped-down copy — keep the full CSP including Google Fonts, Google Analytics, and the hardening directives (`frame-ancestors 'none'`, `base-uri 'self'`).
-
-```
-/*
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://ipapi.co https://ip-api.com https://fonts.googleapis.com https://fonts.gstatic.com https://www.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-```
-
-If the host UI exposes only individual header fields, set:
-
-- `Content-Security-Policy` = `default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://ipapi.co https://ip-api.com https://fonts.googleapis.com https://fonts.gstatic.com https://www.google-analytics.com; img-src 'self' data: https://www.google-analytics.com; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'`
-- `X-Content-Type-Options` = `nosniff`
-- `Referrer-Policy` = `strict-origin-when-cross-origin`
+If your hosting environment honours none of the above, copy the exact `Content-Security-Policy` value from `nginx/snippets/security-headers.conf` (and the `<meta http-equiv="Content-Security-Policy">` tag in `index.html`) into the host's response-headers config, together with `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin` and `Strict-Transport-Security`. Fonts are self-hosted now, so no Google Fonts hosts are needed; the CSP does need `'wasm-unsafe-eval'` and `data:` font/connect sources for the client-side PDF renderer, and the listed AdSense/GA hosts if those build-time integrations are enabled. Do not strip hardening directives (`frame-ancestors 'none'`, `base-uri 'self'`).
 
 If a reverse proxy sits in front of the app host (Traefik, Caddy, Nginx), apply the same three headers there instead — never on both, or the proxy will overwrite the app host's set.
 
@@ -160,9 +151,12 @@ src/
 ├── components/        # React components (ui/, layout/, calculator/, compare/, suggestions/, charts/, data/)
 ├── lib/
 │   ├── calc/          # pure calculation engine (no React, no I/O)
-│   ├── data/          # data fetching + caching
-│   ├── api/           # external API clients (geolocation, FX)
-│   └── export/        # PDF + HTML export
+│   ├── data/          # bundled-data accessors (components, tariffs, FX, benchmarks)
+│   ├── api/           # external API clients (geolocation)
+│   ├── import/        # smart-plug CSV import
+│   ├── share/         # build permalinks
+│   ├── seo/           # route metadata
+│   └── export/        # PDF + HTML + CSV/JSON export
 ├── data/              # bundled JSON (components, tariffs, benchmarks, …)
 ├── pages/             # route components
 ├── store/             # Zustand store
@@ -177,15 +171,13 @@ Full structure in the [design spec](./docs/superpowers/specs/2026-09-21-pc-power
 
 ## 🧭 Design
 
-The complete design (architecture, data model, calculation engine, UI, deployment, security, testing, release milestones) lives in [`docs/superpowers/specs/2026-09-21-pc-power-calculator-design.md`](./docs/superpowers/specs/2026-09-21-pc-power-calculator-design.md).
-
-Open items tracked in the spec (license selection, server-workload scope refinement, etc.) will be resolved before each relevant milestone.
+The original design (architecture, data model, calculation engine, UI, deployment, security, testing, release milestones) lives in [`docs/superpowers/specs/2026-09-21-pc-power-calculator-design.md`](./docs/superpowers/specs/2026-09-21-pc-power-calculator-design.md). Later feature specs (monetization, trust core, PDF rewrite, UI workbench) are in `docs/superpowers/specs/`.
 
 ---
 
 ## 🖥️ Hardware catalog
 
-`src/data/components.json` holds **1,800+ parts spanning 2000–2026**: desktop / mobile / workstation / server CPUs (Pentium 4 through Core Ultra, Athlon XP through Ryzen 9000 / EPYC 9005), GPUs (GeForce 2 through RTX 50, Radeon 7000 through RX 9000, Intel Arc + iGPUs), motherboards, RAM (DDR–DDR5), storage (IDE→PCIe 5.0 NVMe), PSUs (incl. pre-80 PLUS generic units), coolers, monitors (CRT→OLED), UPS, optical drives, add-in cards and peripherals.
+`src/data/components.json` holds **2,241 parts spanning 2000–2026**: desktop / mobile / workstation / server CPUs (Pentium 4 through Core Ultra, Athlon XP through Ryzen 9000 / EPYC 9005), GPUs (GeForce 2 through RTX 50, Radeon 7000 through RX 9000, Intel Arc + iGPUs), motherboards, RAM (DDR–DDR5), storage (IDE→PCIe 5.0 NVMe), PSUs (incl. pre-80 PLUS generic units), coolers, monitors (CRT→OLED), UPS, optical drives, add-in cards and peripherals.
 
 - The catalog ships as its own code-split chunk loaded after first paint, and is precached by the service worker for offline use.
 - TDPs come from vendor spec sheets; estimates are marked `"source": "estimate"` in the entry.
@@ -195,19 +187,19 @@ Open items tracked in the spec (license selection, server-workload scope refinem
 
 ## 🤝 Contributing
 
-Once the implementation lands, contributions are welcome — especially for:
+Contributions are welcome — especially for:
 - New countries / states / provinces in `tariffs.json`
-- New components in `components.json`
-- New benchmarks in `benchmarks.json`
-- UI translations (post-launch)
+- New components in `components.json` (or `catalog-parts/` + `merge-catalog.mjs`)
+- New verified benchmarks in `benchmarks.json`
+- UI translations
 
-In the meantime, open an issue to discuss ideas before sending a PR.
+Open an issue to discuss ideas before sending a PR. CI runs typecheck, lint, unit/component tests, production build, Playwright e2e and accessibility checks on every push and pull request; Dependabot keeps npm and Actions dependencies current.
 
 ---
 
 ## 📄 License
 
-License TBD (default MIT — tracked as open item #1 in the design spec).
+MIT — see [`LICENSE`](./LICENSE). ConcreteInfo cloud licensing metadata (plans, call-home settings, env var names) is described in [`LICENSING.md`](./LICENSING.md) and [`licensing.json`](./licensing.json).
 
 ---
 
@@ -238,7 +230,7 @@ Google Analytics 4 (GA4) is integrated via **Consent Mode v2** with **default-de
 | Event            | When                                          | Params              |
 |------------------|-----------------------------------------------|---------------------|
 | `page_view`      | Every client-side route change                | `path` (string)     |
-| `export_format`  | User clicks Export PDF or Export HTML         | `format`: `pdf`/`html` |
+| `export_format`  | User clicks Export PDF, HTML, CSV or JSON     | `format`: `pdf`/`html`/`csv`/`json` |
 | `consent_update` | User clicks Allow analytics or Decline        | `state`: `granted`/`denied` (for self-monitoring opt-in vs decline ratio) |
 
 Denied users still get full export functionality and full route navigation — `export_format` and `page_view` events are simply not emitted when consent is not `granted`. There are no other tracked events.
@@ -249,6 +241,6 @@ Denied users still get full export functionality and full route navigation — `
 - **Default-deny consent** — `analytics_storage` and `ad_storage` are both `denied` until the user opts in.
 - **No PII** — no email addresses, no usernames, no build contents, no component selections are sent. Only aggregate event names + the public route path.
 - **No cross-site tracking** — only the GA4 property for this domain is loaded; no other ad networks, no Facebook Pixel, no third-party cookies beyond GA's own.
-- **No advertising features** — `ad_storage` stays `denied` regardless of consent, so ads-personalisation signals are never sent.
+- **No personalised advertising** — AdSense slots are consent-gated and only render when the deployment sets the ad client/slot env vars; ad requests are made non-personalised (`requestNonPersonalizedAds = 1`), and ad slots stay empty without consent.
 
 For the upstream spec on Consent Mode v2, see [Google's Consent Mode documentation](https://developers.google.com/tag-platform/security/guides/consent).

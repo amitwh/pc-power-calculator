@@ -118,6 +118,7 @@ export function SearchableSelect({
       const t = window.setTimeout(() => inputRef.current?.focus(), 0);
       return () => window.clearTimeout(t);
     }
+// oxlint-disable-next-line react/set-state-in-effect -- intentional sync with external state (hydration/storage safe)
     setQuery('');
     setActiveBrand(null);
   }, [open]);

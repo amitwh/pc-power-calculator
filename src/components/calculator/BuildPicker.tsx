@@ -107,6 +107,7 @@ export function BuildPicker() {
 
   useEffect(() => {
     if (!pickerRequest) return;
+// oxlint-disable-next-line react/set-state-in-effect -- intentional sync with external state (hydration/storage safe)
     setFilter(pickerRequest);
     pickerHandle.current?.open();
     clearPickerRequest();

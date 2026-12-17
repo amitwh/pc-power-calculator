@@ -1,18 +1,30 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useBuildStore } from '@/store/buildStore';
 import { useCalc } from '@/hooks/useCalc';
 import { listComponents } from '@/lib/data/components';
-import { listWorkloads } from '@/lib/data/workloads';
+import { listWorkloads, workloadLabel } from '@/lib/data/workloads';
 import { computeEnergy, resolveRatePerKwh } from '@/lib/calc/energy';
 import { suggestAlternatives } from '@/lib/calc/suggest';
 import { SuggestionCard } from '@/components/suggestions/SuggestionCard';
 import { PageHeader } from '@/components/layout/PageHeader';
+import { Select } from '@/components/ui/Select';
+import type { WorkloadId } from '@/types/workload';
 
 export default function Suggestions() {
   const { build, currency } = useCalc();
   const setComponent = useBuildStore((s) => s.setComponent);
   const all = useMemo(() => listComponents(), []);
+  const workloads = useMemo(() => listWorkloads(), []);
+
+  // Suggestions are workload-specific: a low-TDP swap that retains gaming
+  // performance may not retain compile or render performance. Default to the
+  // first scheduled use case with booked hours, falling back to the first
+  // workload in the catalog.
+  const [workloadId, setWorkloadId] = useState<WorkloadId>(() => {
+    const scheduled = build.schedule.find((s) => s.hours_per_day > 0);
+    return scheduled?.workload_id ?? workloads[0]?.id ?? 'office';
+  });
 
   // Impact estimates use the build's REAL usage (avg hours/day from its
   // schedule, days/week included) and its real tariff — not hardcoded values.
@@ -26,8 +38,8 @@ export default function Suggestions() {
   }, [build]);
 
   const suggestions = useMemo(
-    () => suggestAlternatives(build, all, 'office', hoursPerDay, 365, ratePerKwh),
-    [build, all, hoursPerDay, ratePerKwh],
+    () => suggestAlternatives(build, all, workloadId, hoursPerDay, 365, ratePerKwh),
+    [build, all, workloadId, hoursPerDay, ratePerKwh],
   );
 
   return (
@@ -47,6 +59,21 @@ export default function Suggestions() {
           </>
         }
       />
+      <label className="mb-4 block max-w-sm">
+        <span className="mb-1 block text-xs font-semibold uppercase tracking-wide text-gray-500">
+          Performance for use case
+        </span>
+        <Select
+          aria-label="Performance for use case"
+          value={workloadId}
+          options={workloads.map((w) => ({ value: w.id, label: w.name }))}
+          onChange={(e) => setWorkloadId(e.target.value as WorkloadId)}
+        />
+        <span className="mt-1 block text-xs text-gray-500">
+          Retention is compared using measured benchmarks for {workloadLabel(workloadId)} where
+          available, otherwise the release-year estimate.
+        </span>
+      </label>
       {suggestions.length === 0 ? (
         <div className="text-gray-500 italic">
           No suggestions found for the current build — pick some components on the Calculator page

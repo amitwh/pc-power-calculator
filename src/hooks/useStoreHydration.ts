@@ -35,10 +35,12 @@ export function useStoreHydrated(): boolean {
     const persist = useBuildStore.persist;
     // No persistence: there is nothing to wait for, so let page effects run.
     if (!persist) {
+      // oxlint-disable-next-line react/set-state-in-effect -- storage unavailable; nothing to wait for
       setHydrated(true);
       return;
     }
     if (persist.hasHydrated()) {
+      // oxlint-disable-next-line react/set-state-in-effect -- hydration finished between render and effect
       setHydrated(true);
       return;
     }

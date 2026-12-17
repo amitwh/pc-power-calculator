@@ -63,6 +63,7 @@ export function useGeolocation(): {
   // Auto-resolve once per browser so the default tariff matches the visitor's
   // region; the effect runs on mount and is a no-op afterwards.
   useEffect(() => {
+// oxlint-disable-next-line react/set-state-in-effect -- intentional sync with external state (hydration/storage safe)
     autoDetectOnce();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

@@ -47,7 +47,13 @@ async function seedSavedBuilds(page: Page): Promise<void> {
     customPeripherals: [],
   };
   await page.addInitScript(
-    ([key, value]) => window.localStorage.setItem(key, value),
+    ([key, value]) => {
+      // Ad frames can be same-origin about:blank documents, and Playwright runs
+      // init scripts in them too; seeding only the top document keeps the
+      // saved store from being overwritten mid-test.
+      if (window.top !== window) return;
+      window.localStorage.setItem(key, value);
+    },
     [STORAGE_KEY, JSON.stringify({ state, version: 1 })] as const,
   );
 }
@@ -120,7 +126,8 @@ test('the prerendered home page hydrates without a mismatch', async ({ page }) =
 test('a /build/ permalink keeps the sharer’s country and currency', async ({ page }) => {
   // Sharer: a US build at a California tariff.
   await page.addInitScript(({ key }) => {
-    sessionStorage.setItem('pc-power-geo-detected', '1');
+    if (window.top !== window) return;
+    localStorage.setItem('pc-power-geo-detected', '1');
     localStorage.setItem(
       key,
       JSON.stringify({

@@ -32,10 +32,45 @@ beforeEach(() => {
 });
 
 describe('ExportMenu', () => {
-  test('renders both Export PDF and Export HTML buttons', () => {
+  test('renders PDF, HTML, CSV and JSON export buttons', () => {
     render(<ExportMenu />);
     expect(screen.getByRole('button', { name: /Export PDF/i })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /Export HTML/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Export CSV/i })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /Export JSON/i })).toBeInTheDocument();
+  });
+
+  test('Export CSV downloads a CSV blob with BOM and report rows', async () => {
+    const user = userEvent.setup();
+    const createObjectURLSpy = vi.spyOn(URL, 'createObjectURL');
+    render(<ExportMenu />);
+    await user.click(screen.getByRole('button', { name: /Export CSV/i }));
+    expect(createObjectURLSpy).toHaveBeenCalledTimes(1);
+    const blob = createObjectURLSpy.mock.calls[0][0] as Blob;
+    expect(blob.type).toBe('text/csv;charset=utf-8');
+    const bytes = new Uint8Array(await blob.arrayBuffer());
+    expect(Array.from(bytes.slice(0, 3))).toEqual([0xef, 0xbb, 0xbf]);
+    const text = await blob.text();
+    expect(text.startsWith('Build,My build')).toBe(true);
+    expect(text).toContain('Device breakdown');
+    expect(text).toContain('Totals');
+    createObjectURLSpy.mockRestore();
+  });
+
+  test('Export JSON downloads parseable JSON with build + report', async () => {
+    const user = userEvent.setup();
+    const createObjectURLSpy = vi.spyOn(URL, 'createObjectURL');
+    render(<ExportMenu />);
+    await user.click(screen.getByRole('button', { name: /Export JSON/i }));
+    expect(createObjectURLSpy).toHaveBeenCalledTimes(1);
+    const blob = createObjectURLSpy.mock.calls[0][0] as Blob;
+    expect(blob.type).toBe('application/json;charset=utf-8');
+    const parsed = JSON.parse(await blob.text());
+    expect(parsed.schema).toBe(1);
+    expect(parsed.build.name).toBe('My build');
+    expect(parsed.report.buildName).toBe('My build');
+    expect(parsed.exportedAt).toMatch(/\+05:30$/);
+    createObjectURLSpy.mockRestore();
   });
 
   test('Export PDF generates a report with device quantities and totals', async () => {

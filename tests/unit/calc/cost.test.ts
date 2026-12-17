@@ -1,6 +1,6 @@
 /// <reference types="vitest/globals" />
 import { describe, expect, test } from 'vitest';
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { computeCost, effectiveRate } from '@/lib/calc/cost';
 import type { TariffRate, TaxRule } from '@/types/tariff';
 

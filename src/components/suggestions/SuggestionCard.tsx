@@ -20,7 +20,12 @@ export function SuggestionCard({
         <div className="min-w-0">
           <div className="text-sm line-through text-gray-500">{s.current.tdp_w} W → </div>
           <div className="font-display text-lg font-bold">{s.alternative.brand} {s.alternative.model}</div>
-          <div className="text-sm text-gray-600 dark:text-gray-400">{s.alt.tdp_w} W · {s.impact.perf_retention_pct.toFixed(0)}% perf retained</div>
+          <div className="text-sm text-gray-600 dark:text-gray-400">
+            {s.alt.tdp_w} W · {s.impact.perf_retention_pct.toFixed(0)}% perf retained
+            <span className="text-xs text-gray-500">
+              {' '}· {s.perf_basis === 'benchmark' ? 'benchmark' : 'estimated'}
+            </span>
+          </div>
         </div>
         <div className="text-right font-numeric tabular-nums shrink-0">
           <div className="text-success font-bold">-{formatKwh(s.impact.kwh_saved_per_year, 0)}/yr</div>

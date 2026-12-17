@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { useCalc } from '@/hooks/useCalc';
 import { buildExportHtml, downloadExportHtml } from '@/lib/export';
+import { buildExportCsv, buildExportJson, downloadExportCsv, downloadExportJson } from '@/lib/export';
 import {
   basisFor,
   certificationLabel,
@@ -44,7 +45,7 @@ export function ExportMenu({
 
   // GA4 export tracking — gated by Consent Mode v2 so denied users keep full
   // export functionality and only opted-in users contribute to the event count.
-  const trackExport = (format: 'pdf' | 'html') => {
+  const trackExport = (format: 'pdf' | 'html' | 'csv' | 'json') => {
     if (getConsent() === 'granted') event('export_format', { format });
   };
 
@@ -174,6 +175,18 @@ export function ExportMenu({
     trackExport('html');
   };
 
+  const onCsv = () => {
+    const report = makeReport();
+    downloadExportCsv(buildExportCsv(report), reportFileName(report, 'csv'));
+    trackExport('csv');
+  };
+
+  const onJson = () => {
+    const report = makeReport();
+    downloadExportJson(buildExportJson(report, build), reportFileName(report, 'json'));
+    trackExport('json');
+  };
+
   return (
     <div className={className}>
       <Button
@@ -196,6 +209,26 @@ export function ExportMenu({
         className="border border-gray-300 dark:border-gray-700"
       >
         HTML
+      </Button>
+      <Button
+        size="sm"
+        variant="ghost"
+        onClick={onCsv}
+        aria-label="Export CSV"
+        title="Download a spreadsheet (CSV)"
+        className="border border-gray-300 dark:border-gray-700"
+      >
+        CSV
+      </Button>
+      <Button
+        size="sm"
+        variant="ghost"
+        onClick={onJson}
+        aria-label="Export JSON"
+        title="Download the report data (JSON)"
+        className="border border-gray-300 dark:border-gray-700"
+      >
+        JSON
       </Button>
     </div>
   );

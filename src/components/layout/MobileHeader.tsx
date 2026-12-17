@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom';
+import { ThemeToggle } from './ThemeToggle';
 
 /**
  * Compact brand bar for viewports below `md`, where the main `TopNav` (and its
@@ -7,7 +8,7 @@ import { NavLink } from 'react-router-dom';
  */
 export default function MobileHeader() {
   return (
-    <header className="md:hidden flex h-[52px] items-center border-b border-gray-200 dark:border-gray-800 px-4 bg-white dark:bg-gray-950">
+    <header className="md:hidden flex h-[52px] items-center justify-between border-b border-gray-200 dark:border-gray-800 px-4 bg-white dark:bg-gray-950">
       <NavLink
         to="/"
         aria-label="PC Power Calculator"
@@ -19,6 +20,7 @@ export default function MobileHeader() {
           className="h-9 w-auto"
         />
       </NavLink>
+      <ThemeToggle />
     </header>
   );
 }

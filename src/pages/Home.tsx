@@ -3,6 +3,7 @@ import { BuildPicker } from '@/components/calculator/BuildPicker';
 import { ScheduleEditor } from '@/components/calculator/ScheduleEditor';
 import { AnswerHero } from '@/components/calculator/AnswerHero';
 import { MeasuredCard } from '@/components/calculator/MeasuredCard';
+import { PowerChecks } from '@/components/calculator/PowerChecks';
 import { ConsumptionGauge } from '@/components/calculator/ConsumptionGauge';
 import { ResultsBreakdown } from '@/components/calculator/ResultsBreakdown';
 import { AllSystemsSummary } from '@/components/calculator/AllSystemsSummary';
@@ -107,6 +108,10 @@ export default function Home() {
 
       <div className="mt-4">
         <MeasuredCard />
+      </div>
+
+      <div className="mt-4">
+        <PowerChecks />
       </div>
 
       <div className="mt-4">

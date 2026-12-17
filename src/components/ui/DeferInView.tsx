@@ -17,16 +17,13 @@ interface DeferInViewProps {
  */
 export function DeferInView({ children, placeholder, className }: DeferInViewProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
+  const [visible, setVisible] = useState(
+    () => typeof IntersectionObserver === 'undefined',
+  );
 
   useEffect(() => {
     const el = ref.current;
     if (!el || visible) return;
-    // No IntersectionObserver (very old browsers): render immediately.
-    if (typeof IntersectionObserver === 'undefined') {
-      setVisible(true);
-      return;
-    }
     const io = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
