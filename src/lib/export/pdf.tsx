@@ -52,6 +52,8 @@ interface ReportDocumentProps extends ExportPdfOptions {
 const A4_WIDTH = 595.28;
 const A4_HEIGHT = 841.89;
 const PAGE_MARGIN = 36;
+/** Bottom band reserved for the repeating footer (rule + 2 rows + disclaimer). */
+const FOOTER_SPACE = 46;
 const CONTENT_WIDTH = A4_WIDTH - PAGE_MARGIN * 2;
 /** Rows per table block; each block repeats the header when it paginates. */
 const TABLE_CHUNK_ROWS = 18;
@@ -73,7 +75,7 @@ const PDF_SOURCE_URL = SITE;
  */
 const NUMERIC_FONT_STACK = [REPORT_FONT_FAMILIES.numeric, REPORT_FONT_FAMILIES.body];
 const SHORT_DISCLAIMER =
-  'Estimates only: a calculator for understanding possible budget impact — not a legal document and not legal, electrical or financial advice. Power is modelled from rated specs (or the basis shown), not measured unless labelled, and carbon uses an editable grid factor.';
+  'Estimates only: a planning aid for possible running costs, not a legal document and not legal, electrical or financial advice. Power is modelled from rated specs (or the basis shown), not measured unless labelled; carbon uses an editable grid factor.';
 
 const styles = StyleSheet.create({
   page: {
@@ -81,7 +83,7 @@ const styles = StyleSheet.create({
     // the orange rule at 46, and the first flow element at 60.
     paddingTop: 60,
     paddingHorizontal: PAGE_MARGIN,
-    paddingBottom: PAGE_MARGIN,
+    paddingBottom: FOOTER_SPACE,
     fontFamily: REPORT_FONT_FAMILIES.body,
     fontSize: 9,
     color: INK,
@@ -101,13 +103,13 @@ const styles = StyleSheet.create({
     height: A4_HEIGHT,
     opacity: 1,
   },
-  /** The logo's own 2.985:1 ratio, set at a 20 pt print height. */
+  /** The logo's own 2.985:1 ratio, set at a 24 pt print height. */
   headerLogo: {
     position: 'absolute',
-    top: 14,
+    top: 12,
     left: PAGE_MARGIN,
-    height: 20,
-    width: 60,
+    height: 24,
+    width: 72,
   },
   headerWordmark: {
     position: 'absolute',
@@ -467,7 +469,7 @@ const styles = StyleSheet.create({
   },
   footerRule: {
     position: 'absolute',
-    top: A4_HEIGHT - PAGE_MARGIN,
+    top: A4_HEIGHT - FOOTER_SPACE,
     left: PAGE_MARGIN,
     right: PAGE_MARGIN,
     height: 0.7,
@@ -475,30 +477,30 @@ const styles = StyleSheet.create({
   },
   footerAttribution: {
     position: 'absolute',
-    top: A4_HEIGHT - PAGE_MARGIN + 1,
+    top: A4_HEIGHT - FOOTER_SPACE + 1,
     left: PAGE_MARGIN,
   },
   footerPageNumber: {
     fontFamily: NUMERIC_FONT_STACK,
     position: 'absolute',
-    top: A4_HEIGHT - PAGE_MARGIN + 1,
+    top: A4_HEIGHT - FOOTER_SPACE + 1,
     right: PAGE_MARGIN,
     textAlign: 'right',
   },
   footerSite: {
     position: 'absolute',
-    top: A4_HEIGHT - PAGE_MARGIN + 11,
+    top: A4_HEIGHT - FOOTER_SPACE + 10,
     left: PAGE_MARGIN,
   },
   footerReportId: {
     position: 'absolute',
-    top: A4_HEIGHT - PAGE_MARGIN + 11,
+    top: A4_HEIGHT - FOOTER_SPACE + 10,
     right: PAGE_MARGIN,
     textAlign: 'right',
   },
   footerDisclaimer: {
     position: 'absolute',
-    top: A4_HEIGHT - PAGE_MARGIN + 21,
+    top: A4_HEIGHT - FOOTER_SPACE + 19,
     left: PAGE_MARGIN,
     right: PAGE_MARGIN,
     fontSize: 6,
@@ -561,11 +563,11 @@ function gaugeColor(index: number): string {
 }
 
 const METHOD_STEPS = [
-  'Component draw: each part contributes its rated wattage, or the basis shown in the component table. Overclocking adds a percentage on top of the CPU and GPU figures.',
-  'Workload draw: each use case applies a utilisation factor to those components — office and browsing run a fraction of full load, gaming and rendering run close to it.',
+  'Component draw: each part contributes its rated wattage, or the basis shown in the table. Overclock adds a percentage to the CPU or GPU; AMD PBO or Intel PL1/PL2 sets the CPU active-power ceiling.',
+  'Workload draw: each use case applies a utilisation factor to those components. Office and browsing run a fraction of full load; gaming and rendering run close to it.',
   'Idle draw: a small fixed share of each component for the hours the machine is on but not working.',
   "PSU conversion: component draw is divided by the supply's efficiency at that load, giving the wall figure the meter sees.",
-  'Energy: wall watts × hours per day × days per week, summed across use cases and idle, then annualised.',
+  'Energy: wall watts × hours per day × days per week, summed across use cases and idle, then multiplied out for the year.',
   'Cost: energy is priced through the regional tariff, including slab tiers and taxes where the tariff data provides them.',
 ];
 
@@ -883,9 +885,9 @@ export function ReportDocument({
           </View>
           <Text style={[styles.paragraph, { marginTop: 4 }]}>{tier.blurb}</Text>
           <Text style={[styles.paragraph, { marginTop: 5 }]}>
-            Idle is the figure that decides a 24×7 NAS or server bill: it runs every hour the
-            machine is on. A machine that idles 100 W for 20 hours costs more than one that peaks
-            at 400 W for two.
+            Idle draw runs every hour the machine is on, so for a 24×7 server it matters more
+            than peak draw. A machine idling at 100 W for 20 hours uses more energy than one
+            peaking at 400 W for two.
           </Text>
         </View>
 
@@ -1079,9 +1081,9 @@ export function ReportDocument({
           </View>
           <Text style={[styles.paragraph, { marginTop: 6 }]}>
             The recommendation is a practical PSU size: peak component draw plus 35% headroom for
-            transient spikes and capacitor ageing, rounded up to the nearest standard rating — not
-            peak draw multiplied by 1.35 exactly. Wall draw is component draw divided by the
-            supply&apos;s conversion efficiency at this load (P_wall = P_components / efficiency).
+            transient spikes and capacitor ageing, rounded up to the nearest standard rating (not
+            simply peak draw × 1.35). Wall draw is component draw divided by the supply&apos;s
+            conversion efficiency at this load (P_wall = P_components / efficiency).
           </Text>
           {psu.ratedW != null && psu.ratedW < psu.recommendedW ? (
             <View style={styles.warningBox}>
@@ -1125,9 +1127,9 @@ export function ReportDocument({
             </View>
           </View>
           <Text style={[styles.paragraph, { marginTop: 6 }]}>
-            A grid factor is an average, not a promise: it varies by state, season and time of
-            day, and a supplier&apos;s published fuel mix will differ from it. Change the factor to
-            your own supplier or state figure before quoting this number.
+            A grid factor varies by state, season and time of day, and a supplier&apos;s
+            published fuel mix will differ from this figure. Change it to your own supplier or
+            state figure before quoting this number.
           </Text>
         </View>
 
@@ -1180,10 +1182,10 @@ export function ReportDocument({
             </View>
           ) : null}
           <Text style={[styles.footnote, { marginTop: 6 }]}>
-            These are unit conversions of the annual kWh figure, not measurements: coal at 24
-            MJ/kg and 35% plant efficiency (0.43 kg/kWh), gas at 36 MJ/m3 and 55% CCGT (0.18
-            m3/kWh), diesel at 38.6 MJ/L and 35% genset (0.27 L/kWh), cooling water 1.8 L/kWh,
-            solar 1,400 kWh per kWp per year.
+            These equivalences convert the annual kWh figure into familiar units; they are not
+            measured savings. Coal: 24 MJ/kg and 35% plant efficiency (0.43 kg/kWh). Gas: 36 MJ/m3
+            and 55% CCGT (0.18 m3/kWh). Diesel: 38.6 MJ/L and 35% genset (0.27 L/kWh). Cooling
+            water: 1.8 L/kWh. Solar: 1,400 kWh per kWp per year.
           </Text>
         </View>
 
@@ -1209,16 +1211,16 @@ export function ReportDocument({
                 );
               })}
               <Text style={[styles.paragraph, { marginTop: 6 }]}>
-                Your meter is the authoritative figure. A gap above 20% usually means one of:
-                unbooked hours the machine is actually on, a part drawing more than its rating, or
-                a supply running outside its efficiency sweet spot.
+                Your meter is the authoritative figure. A gap above 20% usually points to one of
+                three things: unbooked hours when the machine is on, a part drawing more than its
+                rating, or a supply running outside its efficiency sweet spot.
               </Text>
             </View>
           ) : (
             <Text style={styles.paragraph}>
               No meter readings were entered for this build. Add a smart-plug reading in the
-              calculator (How accurate is this?) and this section will show the model against
-              reality, reading by reading.
+              calculator (How accurate is this?) and this section will compare the model with your
+              measurements.
             </Text>
           )}
         </View>
@@ -1286,6 +1288,10 @@ export async function exportPdf(report: PdfReport, opts: ExportPdfOptions = {}):
   const anchor = document.createElement('a');
   anchor.href = url;
   anchor.download = reportFileName(report, 'pdf', now);
+  document.body.appendChild(anchor);
   anchor.click();
-  URL.revokeObjectURL(url);
+  anchor.remove();
+  // Let the download start before releasing the blob (revoking in the same
+  // tick cancels the download in several browsers).
+  setTimeout(() => URL.revokeObjectURL(url), 0);
 }

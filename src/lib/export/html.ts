@@ -244,11 +244,11 @@ ${barList(costRows, maxCost)}
 
   /* ── 3. How these figures are calculated ─────────────────────────────── */
   const steps = [
-    'Component draw: each part contributes its rated wattage (or the basis shown in the table). Overclock adds a percentage on top of the CPU and GPU figures.',
-    'Workload draw: each use case applies a utilisation factor to those components — office and browsing run a fraction of full load, gaming and rendering run close to it.',
+    'Component draw: each part contributes its rated wattage, or the basis shown in the table. Overclock adds a percentage to the CPU or GPU; AMD PBO or Intel PL1/PL2 sets the CPU active-power ceiling.',
+    'Workload draw: each use case applies a utilisation factor to those components. Office and browsing run a fraction of full load; gaming and rendering run close to it.',
     'Idle draw: a small fixed share of each component for the hours the machine is on but not working.',
     "PSU conversion: component draw is divided by the supply's efficiency at that load (a load-dependent 80 PLUS curve), giving the wall figure the meter sees.",
-    'Energy: wall watts x hours per day x days per week, summed across use cases and idle, then annualised.',
+    'Energy: wall watts × hours per day × days per week, summed across use cases and idle, then multiplied out for the year.',
     'Cost: energy is priced through the regional tariff, including slab tiers and taxes where the tariff data provides them.',
   ];
   const tariffNote = report.tariffEstimated
@@ -354,7 +354,7 @@ ${sectionTitle('Components')}
 ${sectionTitle('Power supply')}
 ${kvRows(psuRows)}
 <p>${escapeHtml(
-    "The recommendation is a practical PSU size: peak component draw plus 35% headroom for transient spikes and capacitor ageing, rounded up to the nearest standard rating — not peak draw multiplied by 1.35 exactly. Wall draw is component draw divided by the supply's conversion efficiency at this load (P_wall = P_components / efficiency).",
+    "The recommendation is a practical PSU size: peak component draw plus 35% headroom for transient spikes and capacitor ageing, rounded up to the nearest standard rating (not simply peak draw × 1.35). Wall draw is component draw divided by the supply's conversion efficiency at this load (P_wall = P_components / efficiency).",
   )}</p>
 ${undersized}
 </section>`;
@@ -372,7 +372,7 @@ ${kvRows([
     },
   ])}
 <p>${escapeHtml(
-    "A grid factor is an average, not a promise: it varies by state, season and time of day, and a supplier's published fuel mix will differ from it. Change the factor to your own supplier or state figure before quoting this number.",
+    "A grid factor varies by state, season and time of day, and a supplier's published fuel mix will differ from this figure. Change it to your own supplier or state figure before quoting this number.",
   )}</p>
 </section>`;
 
@@ -441,10 +441,10 @@ ${equivalenceRows}
         };
       }),
     )}
-<p>Your meter is the authoritative figure. A gap above 20% usually means one of: unbooked hours the machine is actually on, a part drawing more than its rating, or a supply running outside its efficiency sweet spot.</p>`;
+<p>Your meter is the authoritative figure. A gap above 20% usually points to one of three things: unbooked hours when the machine is on, a part drawing more than its rating, or a supply running outside its efficiency sweet spot.</p>`;
   } else {
     measuredBody =
-      '<p>No meter readings were entered for this build. Add a smart-plug reading in the calculator (How accurate is this?) and this section will show the model against reality, reading by reading.</p>';
+      '<p>No meter readings were entered for this build. Add a smart-plug reading in the calculator (How accurate is this?) and this section will compare the model with your measurements.</p>';
   }
   const measuredSection = `<section>
 ${sectionTitle('Estimated versus measured')}

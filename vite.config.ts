@@ -51,7 +51,7 @@ export default defineConfig(({ isSsrBuild, mode }) => ({
       : [
           VitePWA({
             registerType: 'autoUpdate',
-            includeAssets: ['icons/favicon.ico', 'icons/apple-touch-icon-180x180.png', 'brand/logo.png'],
+            includeAssets: ['icons/favicon.ico', 'icons/apple-touch-icon-180x180.png', 'brand/logo.png', 'brand/logo-report.png'],
             manifest: {
               name: 'PC Power Calculator',
               short_name: 'PC Power',

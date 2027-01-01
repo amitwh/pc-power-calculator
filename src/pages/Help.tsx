@@ -150,7 +150,7 @@ const WALKTHROUGHS: Walkthrough[] = [
   {
     title: 'Set your location and tariff',
     paragraphs: [
-      "'Change location or rate' in the tariff card sets your country and your state. The rate is read from the tariff table bundled with the app — a slab schedule from the utility, with the local taxes applied — and you can override it with your own rate if your bill says otherwise.",
+      "'Change location or rate' in the tariff card sets your country and your state. The rate is read from the tariff table bundled with the app (a slab schedule from the utility, with local taxes applied), and you can override it with your own rate if your bill says otherwise.",
       'Every country and state in that table has a page of its own: the slab rates, the duty, and a worked example of what a 150 W, 350 W or 600 W PC costs at four hours a day.',
     ],
     shot: {

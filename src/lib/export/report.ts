@@ -87,7 +87,7 @@ export interface PdfReport {
  * HTML report cannot drift apart.
  */
 export const REPORT_DISCLAIMER =
-  'Report generated automatically. This calculator is a planning aid for understanding the possible impact of a PC\'s power use on your electricity budget; it is not a legal, accounting, electrical or financial document and must not be used for legal, regulatory, billing-dispute or compliance purposes. Estimates are based on configured hardware, workload assumptions and electricity tariffs. Power figures are modelled from rated specifications (or the basis shown), not measured unless labelled Measured. Carbon uses an editable grid factor, not your supplier\'s fuel mix. Verify specifications with the manufacturer and rates with your utility.';
+  'Report generated automatically. This is a planning estimate of what a PC may cost to run. It is not a legal, accounting, electrical or financial document, and must not be used for legal, regulatory, billing-dispute or compliance purposes. Estimates depend on the configured hardware, workload assumptions and electricity tariffs. Power figures are modelled from rated specifications (or the basis shown), not measured unless labelled Measured. Carbon uses an editable grid factor, not your supplier\'s fuel mix. Verify specifications with the manufacturer and rates with your utility.';
 
 export const CATEGORY_LABEL: Record<ComponentCategory, string> = {
   cpu: 'CPU',
