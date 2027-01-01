@@ -1,13 +1,13 @@
 /**
- * Browser-only loaders for the images the PDF report embeds.
+ * Browser-only loaders for the images the PDF/HTML reports embed.
  *
- * Everything here touches `fetch`, `FileReader` and the browser QR encoder, so
- * it must never run in the Node test harness or be imported by the document
- * module itself. The print-sized logo is preferred over the 546 KB source so
- * the report stays small.
+ * The logo is bundled inline (a data URL) rather than fetched: exports must
+ * keep the logo even when offline, before the service worker has cached the
+ * asset, or when a fetch is blocked. The watermark and QR still load at
+ * export time because they are larger and only needed for rich reports.
  */
+import logoDataUrl from '@/assets/logo-report.png?inline';
 
-const LOGO_URLS = ['/brand/logo-report.png', '/brand/logo.png'] as const;
 const WATERMARK_URL = '/brand/watermark.png';
 
 function blobToDataUrl(blob: Blob): Promise<string> {
@@ -31,11 +31,7 @@ async function fetchAsDataUrl(url: string): Promise<string | null> {
 
 /** The report logo, printed at the top of every page. */
 export async function loadBrandLogo(): Promise<string | null> {
-  for (const url of LOGO_URLS) {
-    const dataUrl = await fetchAsDataUrl(url);
-    if (dataUrl) return dataUrl;
-  }
-  return null;
+  return logoDataUrl;
 }
 
 /**
