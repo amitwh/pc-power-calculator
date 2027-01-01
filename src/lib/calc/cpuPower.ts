@@ -30,17 +30,19 @@ interface AmdTier extends AmdPowerLimits {
 /**
  * Standard AMD stock limits at the socket (AMD CBS / HWiNFO defaults).
  * AM4 and AM5 differ mainly on TDC/EDC; both use PPT = 1.35 × TDP.
- * Tiers cover 35, 65, 95, 105, 110, 120, 125 and 170 W parts plus the
+ * Tiers cover 35, 45, 65, 95, 105, 110, 120, 125 and 170 W parts plus the
  * Threadripper 280/350 W classes; anything between is interpolated.
  */
 const AM4_TIERS: ReadonlyArray<AmdTier> = [
   { tdpW: 35, pptW: 47, tdcA: 45, edcA: 70 },
+  { tdpW: 45, pptW: 61, tdcA: 42, edcA: 62 },
   { tdpW: 65, pptW: 88, tdcA: 60, edcA: 90 },
   { tdpW: 95, pptW: 128, tdcA: 90, edcA: 140 },
   { tdpW: 105, pptW: 142, tdcA: 95, edcA: 140 },
 ];
 
 const AM5_TIERS: ReadonlyArray<AmdTier> = [
+  { tdpW: 45, pptW: 61, tdcA: 50, edcA: 100 },
   { tdpW: 65, pptW: 88, tdcA: 75, edcA: 150 },
   { tdpW: 95, pptW: 128, tdcA: 100, edcA: 162 },
   { tdpW: 105, pptW: 142, tdcA: 110, edcA: 170 },

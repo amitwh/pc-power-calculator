@@ -60,11 +60,16 @@ describe('AMD stock PPT / TDC / EDC limits', () => {
     expect(stockAmdLimits(170, 'AM5')).toEqual({ pptW: 230, tdcA: 160, edcA: 225 });
   });
 
-  test('returns AM4 values for 35/65/95/105 W parts (including 3700X/5700X)', () => {
+  test('returns AM4 values for 35/45/65/95/105 W parts (including 3700X/5700X)', () => {
     expect(stockAmdLimits(35, 'AM4')).toEqual({ pptW: 47, tdcA: 45, edcA: 70 });
+    expect(stockAmdLimits(45, 'AM4')).toEqual({ pptW: 61, tdcA: 42, edcA: 62 });
     expect(stockAmdLimits(65, 'AM4')).toEqual({ pptW: 88, tdcA: 60, edcA: 90 });
     expect(stockAmdLimits(95, 'AM4')).toEqual({ pptW: 128, tdcA: 90, edcA: 140 });
     expect(stockAmdLimits(105, 'AM4')).toEqual({ pptW: 142, tdcA: 95, edcA: 140 });
+  });
+
+  test('returns standard 45 W values for mobile/default socket parts', () => {
+    expect(stockAmdLimits(45, 'FP7')).toEqual({ pptW: 61, tdcA: 50, edcA: 100 });
   });
 
   test('every PBO-capable AM4 and AM5 CPU in the catalog gets standard limits', () => {
