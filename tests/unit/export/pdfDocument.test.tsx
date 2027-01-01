@@ -202,9 +202,9 @@ describe('ReportDocument', () => {
   );
 
   test.skipIf(!hasBinary('pdfinfo') || !hasBinary('pdftotext'))(
-    'keeps a 12-device report with measured readings and Disclaimer within three pages',
+    'keeps a 16-device report with measured readings and Disclaimer within three pages',
     async () => {
-      const devices = Array.from({ length: 12 }, (_, i) => {
+      const devices = Array.from({ length: 16 }, (_, i) => {
         const d = gamingReport.devices[i % gamingReport.devices.length];
         return { ...d, name: `${d.name} #${i + 1}` };
       });

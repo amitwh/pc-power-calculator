@@ -191,9 +191,9 @@ const styles = StyleSheet.create({
     letterSpacing: 0.4,
   },
   paragraph: {
-    fontSize: 9.2,
+    fontSize: 9.5,
     color: '#4a443f',
-    lineHeight: 1.35,
+    lineHeight: 1.45,
   },
   heroLabel: {
     fontSize: 8.4,
@@ -278,7 +278,7 @@ const styles = StyleSheet.create({
   },
   stepRow: {
     flexDirection: 'row',
-    marginBottom: 3,
+    marginBottom: 4,
   },
   stepNum: {
     width: 16,
@@ -288,9 +288,9 @@ const styles = StyleSheet.create({
   },
   stepText: {
     flex: 1,
-    fontSize: 9.2,
+    fontSize: 9.5,
     color: '#4a443f',
-    lineHeight: 1.35,
+    lineHeight: 1.45,
   },
   tableHeaderRow: {
     flexDirection: 'row',
@@ -303,9 +303,8 @@ const styles = StyleSheet.create({
     fontSize: 7.2,
     fontWeight: 700,
     letterSpacing: 0.3,
-    paddingVertical: 2,
+    paddingVertical: 4,
     paddingHorizontal: 4,
-    lineHeight: 1.1,
   },
   tableRow: {
     flexDirection: 'row',
@@ -317,10 +316,9 @@ const styles = StyleSheet.create({
     backgroundColor: ZEBRA,
   },
   tableCell: {
-    fontSize: 7.4,
+    fontSize: 7.6,
     color: INK,
-    lineHeight: 1.15,
-    paddingVertical: 1.4,
+    paddingVertical: 3.2,
     paddingHorizontal: 4,
   },
   tableCellNumeric: {
@@ -339,11 +337,10 @@ const styles = StyleSheet.create({
     borderBottomColor: BRAND,
   },
   tableFootCell: {
-    fontSize: 7.4,
+    fontSize: 7.6,
     fontWeight: 700,
     color: INK,
-    lineHeight: 1.15,
-    paddingVertical: 2,
+    paddingVertical: 4.5,
     paddingHorizontal: 4,
   },
   colDevice: {
@@ -416,7 +413,7 @@ const styles = StyleSheet.create({
   footnote: {
     fontSize: 7.5,
     color: '#4a443f',
-    lineHeight: 1.35,
+    lineHeight: 1.4,
   },
   kvRow: {
     flexDirection: 'row',
@@ -424,36 +421,38 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     borderBottomWidth: 0.5,
     borderBottomColor: RULE,
-    paddingVertical: 5,
+    paddingVertical: 0.6,
   },
   kvKey: {
-    fontSize: 9.5,
+    fontSize: 8.4,
     color: '#4a443f',
+    lineHeight: 1.15,
   },
   kvValue: {
     fontFamily: NUMERIC_FONT_STACK,
-    fontSize: 10,
+    fontSize: 8.8,
     fontWeight: 700,
     color: INK,
+    lineHeight: 1.15,
   },
   kvLabelWord: {
     fontFamily: REPORT_FONT_FAMILIES.body,
   },
   qrCard: {
-    marginTop: 10,
+    marginTop: 6,
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#fdf4ef',
     borderRadius: 3,
-    padding: 10,
+    padding: 7,
   },
   qrImage: {
-    width: 72,
-    height: 72,
+    width: 58,
+    height: 58,
   },
   qrCopy: {
     flex: 1,
-    marginLeft: 12,
+    marginLeft: 10,
   },
   qrCaption: {
     fontSize: 10,
@@ -507,6 +506,7 @@ const styles = StyleSheet.create({
     left: PAGE_MARGIN,
     right: PAGE_MARGIN,
     fontSize: 6,
+    lineHeight: 1.25,
     color: FAINT,
   },
   footerStrong: {
@@ -803,7 +803,7 @@ export function ReportDocument({
               ))}
             </View>
           ) : (
-            <Text style={[styles.paragraph, { marginTop: 4 }]}>No components selected.</Text>
+            <Text style={[styles.paragraph, { marginTop: 3 }]}>No components selected.</Text>
           )}
         </View>
 
@@ -886,7 +886,7 @@ export function ReportDocument({
               </Text>
             </View>
           </View>
-          <Text style={[styles.paragraph, { marginTop: 4 }]}>{tier.blurb}</Text>
+          <Text style={[styles.paragraph, { marginTop: 3 }]}>{tier.blurb}</Text>
           <Text style={[styles.paragraph, { marginTop: 5 }]}>
             Idle draw runs every hour the machine is on, so for a 24×7 server it matters more
             than peak draw. A machine idling at 100 W for 20 hours uses more energy than one
@@ -1004,7 +1004,7 @@ export function ReportDocument({
               <Text style={styles.paragraph}>No components selected.</Text>
             </View>
           )}
-          <Text style={[styles.paragraph, { marginTop: 6 }]}>
+          <Text style={[styles.paragraph, { marginTop: 3 }]}>
             Rated = the manufacturer&apos;s published figure. Measured = from independent
             testing. Estimated = derived by the calculator where no figure was published. These
             are component (DC) figures, before power-supply conversion.
@@ -1082,7 +1082,7 @@ export function ReportDocument({
               </Text>
             </View>
           </View>
-          <Text style={[styles.paragraph, { marginTop: 6 }]}>
+          <Text style={[styles.paragraph, { marginTop: 3 }]}>
             The recommendation is a practical PSU size: peak component draw plus 35% headroom for
             transient spikes and capacitor ageing, rounded up to the nearest standard rating (not
             simply peak draw × 1.35). Wall draw is component draw divided by the supply&apos;s
@@ -1129,7 +1129,7 @@ export function ReportDocument({
               </Text>
             </View>
           </View>
-          <Text style={[styles.paragraph, { marginTop: 6 }]}>
+          <Text style={[styles.paragraph, { marginTop: 3 }]}>
             A grid factor varies by state, season and time of day, and a supplier&apos;s
             published fuel mix will differ from this figure. Change it to your own supplier or
             state figure before quoting this number.
@@ -1173,7 +1173,7 @@ export function ReportDocument({
             </Text>
           ) : null}
           {equivalenceRows.length > 0 ? (
-            <View style={{ marginTop: 7 }}>
+            <View style={{ marginTop: 5 }}>
               {equivalenceRows.map((item) => (
                 <View key={item.key} style={styles.kvRow}>
                   <Text style={[styles.kvKey, styles.equivalenceSentence]}>
@@ -1184,7 +1184,7 @@ export function ReportDocument({
               ))}
             </View>
           ) : null}
-          <Text style={[styles.footnote, { marginTop: 6 }]}>
+          <Text style={[styles.footnote, { marginTop: 4 }]}>
             These equivalences convert the annual kWh figure into familiar units; they are not
             measured savings. Coal: 24 MJ/kg and 35% plant efficiency (0.43 kg/kWh). Gas: 36 MJ/m3
             and 55% CCGT (0.18 m3/kWh). Diesel: 38.6 MJ/L and 35% genset (0.27 L/kWh). Cooling
@@ -1213,7 +1213,7 @@ export function ReportDocument({
                   </View>
                 );
               })}
-              <Text style={[styles.paragraph, { marginTop: 6 }]}>
+              <Text style={[styles.paragraph, { marginTop: 3 }]}>
                 Your meter is the authoritative figure. A gap above 20% usually points to one of
                 three things: unbooked hours when the machine is on, a part drawing more than its
                 rating, or a supply running outside its efficiency sweet spot.
@@ -1246,7 +1246,7 @@ export function ReportDocument({
         {/* The full caveat, in the flow; the footer keeps the one-line version. */}
         <View wrap={false} style={styles.section}>
           <Text style={styles.sectionHeading}>Disclaimer</Text>
-          <Text style={styles.footnote}>{REPORT_DISCLAIMER}</Text>
+          <Text style={[styles.footnote, { lineHeight: 1.3 }]}>{REPORT_DISCLAIMER}</Text>
         </View>
 
         {/* Footer repeats on every page: attribution, traceability and caveat.
