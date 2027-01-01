@@ -421,25 +421,25 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     borderBottomWidth: 0.5,
     borderBottomColor: RULE,
-    paddingVertical: 0.6,
+    paddingVertical: 1.5,
   },
   kvKey: {
-    fontSize: 8.4,
+    fontSize: 8.6,
     color: '#4a443f',
-    lineHeight: 1.15,
+    lineHeight: 1.2,
   },
   kvValue: {
     fontFamily: NUMERIC_FONT_STACK,
-    fontSize: 8.8,
+    fontSize: 9,
     fontWeight: 700,
     color: INK,
-    lineHeight: 1.15,
+    lineHeight: 1.2,
   },
   kvLabelWord: {
     fontFamily: REPORT_FONT_FAMILIES.body,
   },
   qrCard: {
-    marginTop: 6,
+    marginTop: 7,
     flexDirection: 'row',
     alignItems: 'center',
     backgroundColor: '#fdf4ef',
@@ -447,8 +447,8 @@ const styles = StyleSheet.create({
     padding: 7,
   },
   qrImage: {
-    width: 58,
-    height: 58,
+    width: 60,
+    height: 60,
   },
   qrCopy: {
     flex: 1,
@@ -506,7 +506,7 @@ const styles = StyleSheet.create({
     left: PAGE_MARGIN,
     right: PAGE_MARGIN,
     fontSize: 6,
-    lineHeight: 1.6,
+    lineHeight: 1.25,
     color: FAINT,
   },
   footerStrong: {
