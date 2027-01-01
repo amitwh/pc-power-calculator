@@ -55,8 +55,10 @@ function Reading({
           W
         </span>
       </div>
-      <p className="mt-1 text-[11px] leading-tight text-gray-500" title={hint}>
-        {value != null && value > 0 ? deltaLabel(value, predicted) : `model ${Math.round(predicted)} W`}
+      <p className="mt-1 text-[11px] leading-tight text-gray-500">{hint}</p>
+      <p className="mt-0.5 text-[11px] leading-tight text-gray-500">
+        model {Math.round(predicted)} W
+        {value != null && value > 0 ? ` · ${deltaLabel(value, predicted)}` : ''}
       </p>
     </div>
   );
@@ -75,6 +77,16 @@ export function MeasuredCard() {
   const fileRef = useRef<HTMLInputElement>(null);
   const [imported, setImported] = useState<MeasuredCsvResult | null>(null);
   const [importError, setImportError] = useState<string | null>(null);
+  const [meterStart, setMeterStart] = useState('');
+  const [meterEnd, setMeterEnd] = useState('');
+  const [meterHours, setMeterHours] = useState('');
+
+  const startKwh = meterStart.trim() === '' ? NaN : Number(meterStart);
+  const endKwh = meterEnd.trim() === '' ? NaN : Number(meterEnd);
+  const elapsedHours = meterHours.trim() === '' ? NaN : Number(meterHours);
+  const meterFilled = Number.isFinite(startKwh) && Number.isFinite(endKwh) && Number.isFinite(elapsedHours);
+  const meterValid = meterFilled && endKwh > startKwh && elapsedHours > 0;
+  const meterAvgW = meterValid ? ((endKwh - startKwh) * 1000) / elapsedHours : null;
 
   async function onCsvFile(file: File | undefined) {
     if (!file) return;
@@ -139,7 +151,7 @@ export function MeasuredCard() {
         <Reading
           id="measured-idle"
           label="Idle"
-          hint="Wall draw with the machine on but nothing running"
+          hint="Wall draw while the PC is on but idle — nothing running, screen asleep"
           value={measured.idle_w}
           predicted={predictedIdle}
           onChange={(v) => setMeasured({ idle_w: v })}
@@ -147,7 +159,7 @@ export function MeasuredCard() {
         <Reading
           id="measured-load"
           label="Full load"
-          hint="Wall draw during a sustained heavy workload or benchmark"
+          hint="Sustained wall draw during a heavy workload or benchmark"
           value={measured.load_w}
           predicted={peakWallDrawW}
           onChange={(v) => setMeasured({ load_w: v })}
@@ -155,11 +167,87 @@ export function MeasuredCard() {
         <Reading
           id="measured-avg"
           label="Average"
-          hint="Subtract the meter's starting kWh from its ending kWh, multiply by 1,000, and divide by the elapsed hours. For example, 3.36 kWh over 168 hours is 20 W. Include the hours the PC was off if you are comparing a full-day average."
+          hint="Wall draw averaged across all 24 hours of a day, including hours the PC is off"
           value={measured.avg_w}
           predicted={predictedAvg}
           onChange={(v) => setMeasured({ avg_w: v })}
         />
+      </div>
+
+      <div className="mt-3 rounded-8 border border-gray-200 p-2 dark:border-gray-800">
+        <p className="text-xs font-semibold text-gray-700 dark:text-gray-200">
+          Wall meter reading in kWh → Average W
+        </p>
+        <p className="mt-0.5 text-[11px] leading-snug text-gray-500">
+          (End kWh − start kWh) × 1,000 ÷ elapsed hours. Include the hours the PC was off for a
+          full-day average — e.g. 3.36 kWh over 168 h = 20 W.
+        </p>
+        <div className="mt-2 grid grid-cols-3 gap-2">
+          <div>
+            <label htmlFor="meter-start-kwh" className="mb-1 block text-[11px] font-semibold text-gray-600 dark:text-gray-300">
+              Start (kWh)
+            </label>
+            <input
+              id="meter-start-kwh"
+              type="number"
+              inputMode="decimal"
+              min={0}
+              step="0.01"
+              value={meterStart}
+              onChange={(e) => setMeterStart(e.target.value)}
+              className="min-h-9 w-full rounded-8 border border-gray-300 bg-white px-2 font-numeric text-sm tabular-nums dark:border-gray-700 dark:bg-gray-900"
+            />
+          </div>
+          <div>
+            <label htmlFor="meter-end-kwh" className="mb-1 block text-[11px] font-semibold text-gray-600 dark:text-gray-300">
+              End (kWh)
+            </label>
+            <input
+              id="meter-end-kwh"
+              type="number"
+              inputMode="decimal"
+              min={0}
+              step="0.01"
+              value={meterEnd}
+              onChange={(e) => setMeterEnd(e.target.value)}
+              className="min-h-9 w-full rounded-8 border border-gray-300 bg-white px-2 font-numeric text-sm tabular-nums dark:border-gray-700 dark:bg-gray-900"
+            />
+          </div>
+          <div>
+            <label htmlFor="meter-hours" className="mb-1 block text-[11px] font-semibold text-gray-600 dark:text-gray-300">
+              Elapsed hours
+            </label>
+            <input
+              id="meter-hours"
+              type="number"
+              inputMode="decimal"
+              min={0}
+              step="1"
+              value={meterHours}
+              onChange={(e) => setMeterHours(e.target.value)}
+              className="min-h-9 w-full rounded-8 border border-gray-300 bg-white px-2 font-numeric text-sm tabular-nums dark:border-gray-700 dark:bg-gray-900"
+            />
+          </div>
+        </div>
+        {meterFilled && !meterValid && (
+          <p role="alert" className="mt-2 text-[11px] font-semibold text-danger">
+            End kWh must be above start kWh, and elapsed hours must be greater than 0.
+          </p>
+        )}
+        {meterAvgW != null && (
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
+            <p className="text-xs text-gray-700 dark:text-gray-200">
+              Average draw: <span className="font-numeric font-semibold">{Number(meterAvgW.toFixed(1))} W</span>
+            </p>
+            <button
+              type="button"
+              onClick={() => setMeasured({ avg_w: Math.round(meterAvgW * 10) / 10 })}
+              className="rounded-8 border border-gray-300 px-2.5 py-1 text-xs font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-800"
+            >
+              Use as Average
+            </button>
+          </div>
+        )}
       </div>
 
       <div className="mt-3 border-t border-gray-100 pt-2 dark:border-gray-800">
