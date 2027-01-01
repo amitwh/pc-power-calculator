@@ -30,6 +30,15 @@ describe('MeasuredCard CSV import', () => {
     expect(measured).toEqual({ idle_w: 80, load_w: 160, avg_w: 120 });
   });
 
+  test('Average hint explains converting a meter kWh reading to watts', () => {
+    render(<MeasuredCard />);
+    const hint = screen.getByLabelText('Average').getAttribute('title') ?? '';
+    expect(hint).toContain("Subtract the meter's starting kWh from its ending kWh");
+    expect(hint).toContain('multiply by 1,000');
+    expect(hint).toContain('3.36 kWh over 168 hours is 20 W');
+    expect(hint).toContain('Include the hours the PC was off');
+  });
+
   test('shows an error for a CSV without numeric readings', async () => {
     const user = userEvent.setup();
     render(<MeasuredCard />);

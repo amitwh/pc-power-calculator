@@ -64,7 +64,7 @@ export interface MeasuredReadings {
   idle_w?: number | null;
   /** Wall draw at full load, W. */
   load_w?: number | null;
-  /** Wall draw averaged over a day or a metered week, W. */
+  /** Wall draw averaged over a full day (24 h), W. */
   avg_w?: number | null;
 }
 

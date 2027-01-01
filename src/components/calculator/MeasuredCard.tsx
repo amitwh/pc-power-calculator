@@ -155,7 +155,7 @@ export function MeasuredCard() {
         <Reading
           id="measured-avg"
           label="Average"
-          hint="Wall draw averaged over a day, or over a metered week divided by the hours"
+          hint="Subtract the meter's starting kWh from its ending kWh, multiply by 1,000, and divide by the elapsed hours. For example, 3.36 kWh over 168 hours is 20 W. Include the hours the PC was off if you are comparing a full-day average."
           value={measured.avg_w}
           predicted={predictedAvg}
           onChange={(v) => setMeasured({ avg_w: v })}
