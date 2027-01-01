@@ -167,11 +167,6 @@ export const SETTINGS_GUIDE: ReadonlyArray<SettingGroup> = [
         effect: 'Each build is evaluated with its own parts, schedule and tariff. Costs are converted to the active display currency at the bundled FX snapshot when currencies differ; kWh, cost/year, peak draw and recommended PSU size are then compared.',
       },
       {
-        name: 'Performance radar',
-        what: 'Six-axis 0–100 chart for the active build on the calculator page and overlaid for both systems on the Compare page.',
-        effect: 'CPU, GPU, Memory and Storage are scored from each part’s published vendor specs against fixed reference numbers (32 threads, 24 GB VRAM / 450 W board power, 64 GB / 96 GB/s RAM, 7000 / 6000 MB/s and 2 TB storage). Power falls as the 24-hour average wall draw rises. Utility is a weighted average of the four component scores, weighted toward the scheduled use cases (gaming leans on GPU, compiling on CPU/memory, servers on storage). Missing parts read 0, and the table under each chart lists every score and its raw basis.',
-      },
-      {
         name: 'New build (Compare page)',
         what: 'Opens the same part picker and schedule editor inline and creates a saved build.',
         effect: 'The new build is saved in this browser and appears in both selector dropdowns, so you can compare it against anything without leaving the page.',

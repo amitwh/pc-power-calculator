@@ -7,7 +7,7 @@
 
 Pick your components, set the workload, and see how much power your PC draws and what it costs to run. Compare configurations side by side and get suggestions on power-vs-performance trade-offs.
 
-**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.3.2) — calculator, comparison, suggestions, 26 hardware guides, 2,559-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export, performance radar, CPU power limits and an offline-capable PWA.
+**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.3.3) — calculator, comparison, suggestions, 26 hardware guides, 2,559-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export, CPU power limits and an offline-capable PWA.
 
 ---
 
@@ -17,7 +17,7 @@ Pick your components, set the workload, and see how much power your PC draws and
 - ⚡ **Power calculation** — per-workload utilisation with load-dependent 80 PLUS efficiency curves, idle/active split, overclock and per-part TDP overrides, AMD PBO (standard/editable PPT, TDC, EDC) and Intel PL1/PL2 power limits, and measured smart-plug readings (manual or CSV import).
 - 🌍 **Localised cost** — bundled electricity tariffs for 35 countries / 54 subdivisions (including India's slab tariffs and regional taxes), 43 currencies with a bundled FX snapshot, and a manual rate override.
 - ⏱️ **Time horizon** — daily, monthly and yearly energy/cost projections from a workload schedule, plus carbon and equivalences.
-- 🔄 **Compare builds** — side-by-side builds with workload-specific performance and cost, plus an overlaid six-axis performance radar (CPU, GPU, Memory, Storage, Power, Utility) scored 0–100 from each part’s published vendor specs and the scheduled use cases.
+- 🔄 **Compare builds** — side-by-side builds with workload-specific performance and cost.
 - 💡 **Suggestions** — lower-power alternatives retaining ≥90% performance, benchmark-aware per workload with a release-year estimate fallback.
 - 🔌 **Power supply & UPS checks** — PSU headroom/connector advisories, UPS load margin and battery-runtime estimate.
 - 📤 **Export** — PDF, self-contained HTML (re-importable), CSV and JSON.

@@ -134,7 +134,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     title: 'Read the answer',
     paragraphs: [
       'The yearly cost is the headline. Under it sit the per-month and per-day figures and the year’s total energy in kWh, so you do not have to derive them yourself.',
-      "'Where the power goes' splits the draw between your parts and colours each slice to match the row it came from. The 'Performance radar' scores the build 0–100 on CPU, GPU, Memory, Storage, Power and Utility from each part’s published specs and your schedule, with the raw basis under the chart. 'How accurate is this?' shows the model's idle, full-load and daily-average draw next to the 80 PLUS curve that turns component watts into wall watts — the loss you pay for in every unit.",
+      "'Where the power goes' splits the draw between your parts and colours each slice to match the row it came from. 'How accurate is this?' shows the model's idle, full-load and daily-average draw next to the 80 PLUS curve that turns component watts into wall watts — the loss you pay for in every unit.",
       "'Share this estimate' gives you a link to the build. PDF and HTML export the whole thing as a report.",
     ],
     shot: {
@@ -168,7 +168,6 @@ const WALKTHROUGHS: Walkthrough[] = [
     paragraphs: [
       'The calculator keeps every build you make. Name one from the pencil icon in the top bar so you can tell it apart later, then open Compare and pick one as System A and one as System B.',
       'The verdict says which of the two is cheaper and by how much, in rupees per year and per month. Under it the bars are drawn to scale, row by row — energy per year, cost per year, peak draw at the wall — so the gap is something you can see, not only a number you are told.',
-      'The performance radar overlays both systems on the same six 0–100 scales. CPU, GPU, Memory and Storage are scored from each part’s published vendor specs against fixed references, Power rewards lower draw, and Utility weights those parts for the scheduled use cases. The table under the chart shows every score and its raw basis.',
     ],
     shot: {
       src: '/help/compare.png',
@@ -256,11 +255,6 @@ const FAQ: FaqItem[] = [
         enter start kWh, end kWh and elapsed hours, then press &lsquo;Use as Average&rsquo;.
       </>
     ),
-  },
-  {
-    question: 'What do the performance radar axes mean?',
-    answer:
-      'All six scores run 0–100, higher is better, and each row under the chart shows the raw fact it came from. CPU scales published threads against a 32-thread reference; GPU combines VRAM capacity and type with board power against a 24 GB / 450 W reference; Memory combines capacity and bandwidth (speed × 8 bytes × modules) against 64 GB / 96 GB/s; Storage combines rated read/write speed and capacity against 7000 / 6000 MB/s and 2 TB, using typical class speeds where a drive has no rated figures; Power falls as the 24-hour average wall draw rises; Utility is a weighted average of the four component scores, weighted toward your scheduled use cases (for example, gaming leans on GPU, code compiling on CPU and memory). Missing parts score 0 and say so.',
   },
   {
     question: 'Which countries are supported?',
