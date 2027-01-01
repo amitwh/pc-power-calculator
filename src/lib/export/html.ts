@@ -142,6 +142,7 @@ export function buildExportHtml(
       ? logoDataUrl
       : null;
   const currency = report.currency;
+  const copyrightYear = new Date().getFullYear();
   const yearly = report.totals.yearly;
   const totals = reconciledTotals(report);
   const money = (amount: number) => formatMoney(amount, currency);
@@ -750,7 +751,7 @@ ${measuredBody}
     </div>
     <p class="disclaimer">${REPORT_DISCLAIMER}</p>
     <div class="footer-row">
-      <span>© 2026 ConcreteInfo</span>
+      <span>© ${copyrightYear} ConcreteInfo</span>
       <a class="reimport screen-only" href="${escapeHtml(reimportHref)}">Open in PC Power Calculator</a>
     </div>
   </footer>

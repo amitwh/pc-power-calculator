@@ -17,6 +17,10 @@ const LINKS = [
  * that left the top bar when it was pruned to the four first-level pages —
  * followed by the disclaimer that governs every figure on the page.
  */
+const COPYRIGHT_YEAR = new Date().getFullYear();
+const APP_VERSION =
+  typeof __APP_VERSION__ !== 'undefined' ? __APP_VERSION__ : '';
+
 export default function Footer() {
   return (
     <footer className="mx-auto w-full max-w-7xl border-t border-gray-200 px-4 pb-20 pt-6 text-xs md:px-8 md:pb-8 dark:border-gray-800">
@@ -47,7 +51,10 @@ export default function Footer() {
               ConcreteInfo
             </a>
           </p>
-          <p className="mt-1 text-gray-500">© 2026 ConcreteInfo. All rights reserved.</p>
+          <p className="mt-1 text-gray-500">
+            © {COPYRIGHT_YEAR} ConcreteInfo. All rights reserved.
+            {APP_VERSION ? ` · v${APP_VERSION}` : ''}
+          </p>
         </div>
 
         <nav

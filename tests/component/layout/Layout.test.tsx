@@ -44,4 +44,8 @@ test('secondary destinations and the disclaimer live in the footer', () => {
   expect(
     screen.getByText(/Figures are estimates for information only/i),
   ).toBeInTheDocument();
+  expect(
+    screen.getByText(new RegExp(`© ${new Date().getFullYear()} ConcreteInfo`)),
+  ).toBeInTheDocument();
+  expect(screen.getByText(/· v\d+\.\d+\.\d+/)).toBeInTheDocument();
 });
