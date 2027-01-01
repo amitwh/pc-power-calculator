@@ -35,6 +35,8 @@ describe('settingsGuide', () => {
       'Rate override',
       'Currency',
       'Idle / Full load / Average',
+      'Wall meter reading in kWh',
+      'Performance radar',
       'PSU advisories',
       'UPS sizing',
       'System A / System B',

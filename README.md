@@ -17,7 +17,7 @@ Pick your components, set the workload, and see how much power your PC draws and
 - ⚡ **Power calculation** — per-workload utilisation with load-dependent 80 PLUS efficiency curves, idle/active split, overclock and per-part TDP overrides, and measured smart-plug readings (manual or CSV import).
 - 🌍 **Localised cost** — bundled electricity tariffs for 35 countries / 54 subdivisions (including India's slab tariffs and regional taxes), 43 currencies with a bundled FX snapshot, and a manual rate override.
 - ⏱️ **Time horizon** — daily, monthly and yearly energy/cost projections from a workload schedule, plus carbon and equivalences.
-- 🔄 **Compare builds** — side-by-side builds with workload-specific performance and cost.
+- 🔄 **Compare builds** — side-by-side builds with workload-specific performance and cost, plus an overlaid six-axis performance radar (Gaming, Compute, Low power, Utility, PSU headroom, Expandability) scored from published benchmarks and selected parts.
 - 💡 **Suggestions** — lower-power alternatives retaining ≥90% performance, benchmark-aware per workload with a release-year estimate fallback.
 - 🔌 **Power supply & UPS checks** — PSU headroom/connector advisories, UPS load margin and battery-runtime estimate.
 - 📤 **Export** — PDF, self-contained HTML (re-importable), CSV and JSON.

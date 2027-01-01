@@ -134,7 +134,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     title: 'Read the answer',
     paragraphs: [
       'The yearly cost is the headline. Under it sit the per-month and per-day figures and the year’s total energy in kWh, so you do not have to derive them yourself.',
-      "'Where the power goes' splits the draw between your parts and colours each slice to match the row it came from. 'How accurate is this?' shows the model's idle, full-load and daily-average draw next to the 80 PLUS curve that turns component watts into wall watts — the loss you pay for in every unit.",
+      "'Where the power goes' splits the draw between your parts and colours each slice to match the row it came from. The 'Performance radar' scores the build 0–100 on Gaming, Compute, Low power, Utility, PSU headroom and Expandability, with the raw basis under the chart. 'How accurate is this?' shows the model's idle, full-load and daily-average draw next to the 80 PLUS curve that turns component watts into wall watts — the loss you pay for in every unit.",
       "'Share this estimate' gives you a link to the build. PDF and HTML export the whole thing as a report.",
     ],
     shot: {
@@ -168,6 +168,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     paragraphs: [
       'The calculator keeps every build you make. Name one from the pencil icon in the top bar so you can tell it apart later, then open Compare and pick one as System A and one as System B.',
       'The verdict says which of the two is cheaper and by how much, in rupees per year and per month. Under it the bars are drawn to scale, row by row — energy per year, cost per year, peak draw at the wall — so the gap is something you can see, not only a number you are told.',
+      'The performance radar overlays both systems on the same six 0–100 scales. Gaming and Compute come from published benchmark results for the selected GPU and CPU; a part with no published benchmark reads 0 on that axis, which the table under the chart states explicitly.',
     ],
     shot: {
       src: '/help/compare.png',
@@ -199,7 +200,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     title: 'Get a number you can trust',
     paragraphs: [
       'Everything here is a model built from rated specifications. That is fine for most cards, but a factory-overclocked card, or one running with a non-standard power limit, will read low — the catalogue knows the rated TDP, not what your card actually does.',
-      "So measure it. The 'How accurate is this?' panel takes your own idle and full-load readings, and a daily average if you have one, and sets the estimate against them. Use your numbers where the gap matters.",
+      "So measure it. The 'How accurate is this?' panel takes your own idle and full-load readings, and a daily average if you have one, and sets the estimate against them. If your meter only reports kWh, enter the start and end readings and the elapsed hours under 'Wall meter reading in kWh' and press 'Use as Average'. Use your numbers where the gap matters.",
       'Two ground rules: this is an estimate and not electrical advice, and your utility’s tariff card is the authority on what you actually pay.',
     ],
     to: '/about',
@@ -251,9 +252,15 @@ const FAQ: FaqItem[] = [
       <>
         Because this is a model, not a measurement. Enter your idle and full-load readings from a
         smart plug or a wall meter in the &lsquo;How accurate is this?&rsquo; panel, and the estimate
-        is set against your numbers.
+        is set against your numbers. A meter that reports kWh can be converted in the same panel:
+        enter start kWh, end kWh and elapsed hours, then press &lsquo;Use as Average&rsquo;.
       </>
     ),
+  },
+  {
+    question: 'What do the performance radar axes mean?',
+    answer:
+      'All six scores run 0–100, higher is better, and each row under the chart shows the raw fact it came from. Gaming is the selected GPU’s published fps scaled to the fastest benchmarked card; Compute is the CPU’s published render/compile times scaled to the fastest result; Low power falls as the 24-hour average wall draw rises; Utility averages CPU threads, RAM, storage read speed and VRAM against fixed references; PSU headroom is installed wattage against the recommended size; Expandability scores the motherboard’s max RAM, M.2 slots, SATA ports and PCIe version. Missing parts or missing benchmarks score 0 and say so.',
   },
   {
     question: 'Which countries are supported?',

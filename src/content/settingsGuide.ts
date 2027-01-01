@@ -127,8 +127,13 @@ export const SETTINGS_GUIDE: ReadonlyArray<SettingGroup> = [
     items: [
       {
         name: 'Idle / Full load / Average readings',
-        what: 'Your own wall (AC) readings from a smart plug or meter, in watts.',
-        effect: 'Shown next to the model’s prediction with the % difference so you can judge accuracy. They are saved with the build and included in exports, but they do not replace the model in the kWh/cost calculation.',
+        what: 'Your own wall (AC) readings from a smart plug or meter, in watts. Each field carries its own visible definition, and Average is the mean across all 24 hours of a day including off hours.',
+        effect: 'Shown next to the model’s prediction and the % difference so you can judge accuracy. They are saved with the build and included in exports, but they do not replace the model in the kWh/cost calculation.',
+      },
+      {
+        name: 'Wall meter reading in kWh',
+        what: 'Three fields — start kWh, end kWh and elapsed hours — that convert a meter total into the Average field’s watts.',
+        effect: 'Average draw (W) = (end kWh − start kWh) × 1,000 ÷ elapsed hours; for example 3.36 kWh over 168 hours is 20 W. “Use as Average” writes the converted value into the Average reading. Include off hours when comparing with the model’s full-day average.',
       },
       {
         name: 'Import smart-plug CSV',
@@ -155,6 +160,11 @@ export const SETTINGS_GUIDE: ReadonlyArray<SettingGroup> = [
         name: 'System A / System B',
         what: 'The two saved builds shown side by side on the Compare page.',
         effect: 'Each build is evaluated with its own parts, schedule and tariff. Costs are converted to the active display currency at the bundled FX snapshot when currencies differ; kWh, cost/year, peak draw and recommended PSU size are then compared.',
+      },
+      {
+        name: 'Performance radar',
+        what: 'Six-axis 0–100 chart for the active build on the calculator page and overlaid for both systems on the Compare page.',
+        effect: 'Gaming and Compute use published benchmark results for the selected GPU/CPU (0 when the part has no benchmark), Low power uses the 24-hour average wall draw, Utility scores threads/RAM/storage read/VRAM, PSU headroom compares installed and recommended PSU size, and Expandability scores the motherboard’s RAM ceiling, M.2 slots, SATA ports and PCIe version. The table under each chart lists every score and its raw basis.',
       },
       {
         name: 'New build (Compare page)',
