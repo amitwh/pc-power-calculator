@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   section: {
-    marginTop: 10,
+    marginTop: 6,
   },
   sectionHeading: {
     fontSize: 11.5,
@@ -186,14 +186,14 @@ const styles = StyleSheet.create({
     color: INK,
     borderTopWidth: 0.9,
     borderTopColor: BRAND,
-    paddingTop: 5,
-    marginBottom: 6,
+    paddingTop: 3,
+    marginBottom: 4,
     letterSpacing: 0.4,
   },
   paragraph: {
-    fontSize: 9.5,
+    fontSize: 9.2,
     color: '#4a443f',
-    lineHeight: 1.45,
+    lineHeight: 1.35,
   },
   heroLabel: {
     fontSize: 8.4,
@@ -278,7 +278,7 @@ const styles = StyleSheet.create({
   },
   stepRow: {
     flexDirection: 'row',
-    marginBottom: 4,
+    marginBottom: 3,
   },
   stepNum: {
     width: 16,
@@ -288,9 +288,9 @@ const styles = StyleSheet.create({
   },
   stepText: {
     flex: 1,
-    fontSize: 9.5,
+    fontSize: 9.2,
     color: '#4a443f',
-    lineHeight: 1.45,
+    lineHeight: 1.35,
   },
   tableHeaderRow: {
     flexDirection: 'row',
@@ -303,8 +303,9 @@ const styles = StyleSheet.create({
     fontSize: 7.2,
     fontWeight: 700,
     letterSpacing: 0.3,
-    paddingVertical: 4,
+    paddingVertical: 2,
     paddingHorizontal: 4,
+    lineHeight: 1.1,
   },
   tableRow: {
     flexDirection: 'row',
@@ -316,9 +317,10 @@ const styles = StyleSheet.create({
     backgroundColor: ZEBRA,
   },
   tableCell: {
-    fontSize: 7.6,
+    fontSize: 7.4,
     color: INK,
-    paddingVertical: 3.2,
+    lineHeight: 1.15,
+    paddingVertical: 1.4,
     paddingHorizontal: 4,
   },
   tableCellNumeric: {
@@ -337,10 +339,11 @@ const styles = StyleSheet.create({
     borderBottomColor: BRAND,
   },
   tableFootCell: {
-    fontSize: 7.6,
+    fontSize: 7.4,
     fontWeight: 700,
     color: INK,
-    paddingVertical: 4.5,
+    lineHeight: 1.15,
+    paddingVertical: 2,
     paddingHorizontal: 4,
   },
   colDevice: {
@@ -413,7 +416,7 @@ const styles = StyleSheet.create({
   footnote: {
     fontSize: 7.5,
     color: '#4a443f',
-    lineHeight: 1.4,
+    lineHeight: 1.35,
   },
   kvRow: {
     flexDirection: 'row',
@@ -500,7 +503,7 @@ const styles = StyleSheet.create({
   },
   footerDisclaimer: {
     position: 'absolute',
-    top: A4_HEIGHT - FOOTER_SPACE + 19,
+    top: A4_HEIGHT - FOOTER_SPACE + 18,
     left: PAGE_MARGIN,
     right: PAGE_MARGIN,
     fontSize: 6,

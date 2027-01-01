@@ -7,7 +7,7 @@
 
 Pick your components, set the workload, and see how much power your PC draws and what it costs to run. Compare configurations side by side and get suggestions on power-vs-performance trade-offs.
 
-**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.3.6) — calculator, comparison, suggestions, 26 hardware guides, 2,559-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export, CPU power limits and an offline-capable PWA.
+**Status:** 🚀 **Live** at https://pcpower.concreteinfo.net (v1.3.7) — calculator, comparison, suggestions, 26 hardware guides, 2,559-part catalog, preredendered SEO pages, PDF/HTML/CSV/JSON export, CPU power limits and an offline-capable PWA.
 
 ---
 

@@ -201,6 +201,39 @@ describe('ReportDocument', () => {
     },
   );
 
+  test.skipIf(!hasBinary('pdfinfo') || !hasBinary('pdftotext'))(
+    'keeps a 12-device report with measured readings and Disclaimer within three pages',
+    async () => {
+      const devices = Array.from({ length: 12 }, (_, i) => {
+        const d = gamingReport.devices[i % gamingReport.devices.length];
+        return { ...d, name: `${d.name} #${i + 1}` };
+      });
+      const report = {
+        ...gamingReport,
+        devices,
+        typicalComponentW: devices.reduce((sum, d) => sum + d.totalW, 0),
+      };
+      const buffer = await renderToBuffer(
+        <ReportDocument
+          report={report}
+          generatedAt={new Date('2027-01-01T09:15:00+05:30')}
+          logoDataUrl={TINY_PNG}
+          qrDataUrl={TINY_PNG}
+          shareUrl="https://pcpower.concreteinfo.net/build/test"
+        />,
+      );
+      const pdfPath = writePdf(buffer);
+      const pages = pdfPageCount(pdfPath);
+      expect(pages).toBeLessThanOrEqual(3);
+      const lastPageText = execFileSync(
+        'pdftotext',
+        ['-f', String(pages), '-l', String(pages), '-layout', pdfPath, '-'],
+        { encoding: 'utf8' },
+      );
+      expect(lastPageText).toContain('Disclaimer');
+    },
+  );
+
   test.skipIf(!hasBinary('pdftotext'))(
     'prints the page-1 header meta and the build identity on continuation pages',
     async () => {
