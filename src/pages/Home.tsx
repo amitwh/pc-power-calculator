@@ -6,6 +6,7 @@ import { MeasuredCard } from '@/components/calculator/MeasuredCard';
 import { PowerChecks } from '@/components/calculator/PowerChecks';
 import { ConsumptionGauge } from '@/components/calculator/ConsumptionGauge';
 import { ResultsBreakdown } from '@/components/calculator/ResultsBreakdown';
+import { RadarCard } from '@/components/calculator/RadarCard';
 import { AllSystemsSummary } from '@/components/calculator/AllSystemsSummary';
 import { LocationPicker } from '@/components/calculator/LocationPicker';
 import { BuildBar } from '@/components/layout/BuildBar';
@@ -100,6 +101,10 @@ export default function Home() {
       {/* 3. Analysis, consolidated: where the power goes, and what each use costs. */}
       <div className="mt-4">
         <ResultsBreakdown />
+      </div>
+
+      <div className="mt-4">
+        <RadarCard />
       </div>
 
       <div className="mt-4">
