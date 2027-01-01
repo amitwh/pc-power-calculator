@@ -506,7 +506,7 @@ const styles = StyleSheet.create({
     left: PAGE_MARGIN,
     right: PAGE_MARGIN,
     fontSize: 6,
-    lineHeight: 1.25,
+    lineHeight: 1.6,
     color: FAINT,
   },
   footerStrong: {
