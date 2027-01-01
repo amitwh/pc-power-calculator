@@ -1,5 +1,6 @@
 /// <reference types="vitest/globals" />
 import { describe, expect, test } from 'vitest';
+import { listComponents } from '@/lib/data/components';
 import { resolveBuildComponents } from '@/lib/calc/energy';
 import { IDLE_UTILIZATION, systemPowerW } from '@/lib/calc/power';
 import {
@@ -59,10 +60,29 @@ describe('AMD stock PPT / TDC / EDC limits', () => {
     expect(stockAmdLimits(170, 'AM5')).toEqual({ pptW: 230, tdcA: 160, edcA: 225 });
   });
 
-  test('returns AM4 values for 3700X/5700X-class 65 W and 95 W parts', () => {
+  test('returns AM4 values for 35/65/95/105 W parts (including 3700X/5700X)', () => {
+    expect(stockAmdLimits(35, 'AM4')).toEqual({ pptW: 47, tdcA: 45, edcA: 70 });
     expect(stockAmdLimits(65, 'AM4')).toEqual({ pptW: 88, tdcA: 60, edcA: 90 });
     expect(stockAmdLimits(95, 'AM4')).toEqual({ pptW: 128, tdcA: 90, edcA: 140 });
     expect(stockAmdLimits(105, 'AM4')).toEqual({ pptW: 142, tdcA: 95, edcA: 140 });
+  });
+
+  test('every PBO-capable AM4 and AM5 CPU in the catalog gets standard limits', () => {
+    const boards = listComponents('cpu').filter(
+      (c) =>
+        c.brand === 'AMD' &&
+        supportsAmdPbo(c.model) &&
+        ['AM4', 'AM5'].includes(String(c.specs.socket ?? '').toUpperCase()),
+    );
+    expect(boards.length).toBeGreaterThan(60);
+    for (const cpu of boards) {
+      const tdp = cpu.tdp_w ?? 0;
+      expect(tdp).toBeGreaterThan(0);
+      const limits = stockAmdLimits(tdp, String(cpu.specs.socket));
+      expect(limits.pptW, `${cpu.model} PPT`).toBeGreaterThanOrEqual(tdp);
+      expect(limits.tdcA, `${cpu.model} TDC`).toBeGreaterThan(0);
+      expect(limits.edcA, `${cpu.model} EDC`).toBeGreaterThan(0);
+    }
   });
 
   test('interpolates non-standard TDPs and scales mobile/Threadripper classes', () => {
