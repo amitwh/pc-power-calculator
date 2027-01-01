@@ -143,4 +143,38 @@ describe('BuildPicker — devices cart', () => {
     expect(options.length).toBeGreaterThan(0);
     expect(options.every((o) => (o.textContent ?? '').includes('PSU'))).toBe(true);
   });
+
+  test('AMD CPU offers PBO off/on with prefilled PPT/TDC/EDC under Advanced', async () => {
+    const user = userEvent.setup();
+    useBuildStore.getState().addComponent('cpu', 'cpu-amd-ryzen-7-7800x3d');
+    render(<BuildPicker />);
+    await user.click(screen.getByText(/^Advanced$/));
+    const pbo = screen.getByLabelText('AMD PBO');
+    expect(pbo).toHaveValue('off');
+    await user.selectOptions(pbo, 'on');
+    expect(useBuildStore.getState().builds[0].cpu_power).toEqual({ pbo: true });
+
+    // 7800X3D is 120 W → standard AM5 limits 162 W / 120 A / 180 A.
+    expect(screen.getByLabelText('PPT (W)')).toHaveValue(162);
+    expect(screen.getByLabelText('TDC (A)')).toHaveValue(120);
+    expect(screen.getByLabelText('EDC (A)')).toHaveValue(180);
+
+    await user.clear(screen.getByLabelText('PPT (W)'));
+    await user.type(screen.getByLabelText('PPT (W)'), '200');
+    expect(useBuildStore.getState().builds[0].cpu_power).toEqual({ pbo: true, amd_ppt_w: 200 });
+
+    await user.click(screen.getByRole('button', { name: /Reset AMD limits to standard/i }));
+    expect(useBuildStore.getState().builds[0].cpu_power).toEqual({ pbo: true });
+  });
+
+  test('Intel CPU offers PL1/PL2 under Advanced and stores PL2', async () => {
+    const user = userEvent.setup();
+    useBuildStore.getState().addComponent('cpu', 'cpu-intel-i9-14900k');
+    render(<BuildPicker />);
+    await user.click(screen.getByText(/^Advanced$/));
+    const limit = screen.getByLabelText('Intel PL1 / PL2');
+    expect(limit).toHaveValue('pl1');
+    await user.selectOptions(limit, 'pl2');
+    expect(useBuildStore.getState().builds[0].cpu_power).toEqual({ intel_pl2: true });
+  });
 });

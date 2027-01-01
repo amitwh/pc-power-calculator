@@ -18,7 +18,8 @@ export function componentPowerW(component: Component, utilPct: number): number {
   if (component.category === 'cpu') {
     const r = idleRatios.desktop_cpu;
     const idle = (r.idle_fraction_of_tdp ?? 0.15) * component.tdp_w;
-    return idle + (component.tdp_w - idle) * u;
+    const factor = component.active_power_factor ?? 1;
+    return idle + (component.tdp_w - idle) * u * factor;
   }
   if (component.category === 'gpu') {
     const r = idleRatios.desktop_gpu;

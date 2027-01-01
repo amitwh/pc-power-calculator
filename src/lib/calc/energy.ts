@@ -7,6 +7,7 @@ import { resolveLocationTariff } from '@/lib/data/tariffs';
 import { coercePsuRating, psuWattageFromSpecs } from './psu';
 import { computeCost } from './cost';
 import { IDLE_UTILIZATION, systemPowerW } from './power';
+import { cpuPowerFactor } from './cpuPower';
 
 export interface PerWorkloadEnergy {
   workload_id: EnergyRowId;
@@ -97,6 +98,21 @@ export function resolveBuildComponents(
         if (c.category === 'gpu' && c.tdp_w != null) {
           out[i] = { ...c, tdp_w: c.tdp_w * (1 + oc.gpu_pct / 100) };
         }
+      }
+    }
+  }
+
+  // AMD PBO / Intel PL1-vs-turbo: scales only the above-idle part of the CPU
+  // power curve, so idle draw stays the same.
+  const cpuPower = build.cpu_power;
+  if (cpuPower) {
+    for (let i = 0; i < out.length; i++) {
+      const c = out[i];
+      if (c.category !== 'cpu') continue;
+      const socket = typeof c.specs.socket === 'string' ? c.specs.socket : undefined;
+      const factor = cpuPowerFactor(c.brand, cpuPower, c.tdp_w, socket);
+      if (factor !== 1) {
+        out[i] = { ...c, active_power_factor: (c.active_power_factor ?? 1) * factor };
       }
     }
   }

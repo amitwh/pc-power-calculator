@@ -68,6 +68,26 @@ export interface MeasuredReadings {
   avg_w?: number | null;
 }
 
+/**
+ * CPU power-limit behaviour beyond the catalog's rated TDP.
+ *
+ * AMD: PBO off caps the CPU at its rated TDP; PBO on uses the PPT / TDC / EDC
+ * package limits (standard values derived from TDP by default, adjustable).
+ * Intel: false/absent caps sustained power at the rated Processor Base Power
+ * (PL1); true allows the Maximum Turbo Power / PL2 headroom (modelled at 2×
+ * rated TDP).
+ */
+export interface CpuPowerConfig {
+  /** AMD only: Precision Boost Overdrive on/off. */
+  pbo?: boolean;
+  /** AMD PBO overrides; absent = standard PPT/TDC/EDC for the CPU's TDP. */
+  amd_ppt_w?: number;
+  amd_tdc_a?: number;
+  amd_edc_a?: number;
+  /** Intel only: true = PL2/MTP turbo headroom; absent = PL1 rated TDP. */
+  intel_pl2?: boolean;
+}
+
 export interface BuildConfig {
   id: string;
   name: string;
@@ -79,6 +99,8 @@ export interface BuildConfig {
   quantities?: ComponentQuantities;
   /** CPU/GPU overclock percentages (0 = stock). Optional for pre-v2 persisted builds. */
   overclock?: Overclock;
+  /** AMD PBO / Intel PL1-vs-turbo power limit choice; absent = rated TDP. */
+  cpu_power?: CpuPowerConfig;
   /** Case fan count (each modeled as a constant 2 W draw). */
   case_fans?: number;
   /**

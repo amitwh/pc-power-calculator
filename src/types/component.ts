@@ -15,6 +15,12 @@ export interface Component {
   releaseYear: number;
   tdp_w: number | null;
   specs: Record<string, string | number | boolean>;
+  /**
+   * Build-time CPU-only multiplier on the active (above-idle) portion of the
+   * power curve. Set by `resolveBuildComponents` for AMD PBO / Intel turbo
+   * mode; catalog entries never carry it.
+   */
+  active_power_factor?: number;
   source: string;
   addedAt: string;
 }

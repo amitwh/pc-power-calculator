@@ -118,7 +118,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     paragraphs: [
       "Open the calculator and press 'Add a part'. Type into the box — 'rtx 4070' is enough — and the picker returns the matching components from the catalogue. Every result carries its rated wattage, so you can see what a part costs you in power before you commit to it.",
       'The list on the left is your build; the watt figure on the right is that part’s rated draw. Click the watt field beside the name to override it when the manufacturer figure is wrong, and the calculation uses your number instead of the catalogue’s.',
-      "'Advanced' opens what the catalogue cannot give you: CPU and GPU overclock percentages, the case fan count, and a custom device row where you type the wattage yourself. UPS units, optical drives and extra monitors come from the same picker — filter by category to reach them.",
+      "'Advanced' opens what the catalogue cannot give you: CPU and GPU overclock percentages, the CPU power limit (AMD PBO off/on with editable PPT/TDC/EDC for Ryzen 3000-series and newer, or Intel PL1/PL2), the case fan count, and a custom device row where you type the wattage yourself. UPS units, optical drives and extra monitors come from the same picker — filter by category to reach them.",
     ],
     shot: {
       src: '/help/add-part.png',
@@ -134,7 +134,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     title: 'Read the answer',
     paragraphs: [
       'The yearly cost is the headline. Under it sit the per-month and per-day figures and the year’s total energy in kWh, so you do not have to derive them yourself.',
-      "'Where the power goes' splits the draw between your parts and colours each slice to match the row it came from. The 'Performance radar' scores the build 0–100 on Gaming, Compute, Low power, Utility, PSU headroom and Expandability, with the raw basis under the chart. 'How accurate is this?' shows the model's idle, full-load and daily-average draw next to the 80 PLUS curve that turns component watts into wall watts — the loss you pay for in every unit.",
+      "'Where the power goes' splits the draw between your parts and colours each slice to match the row it came from. The 'Performance radar' scores the build 0–100 on CPU, GPU, Memory, Storage, Power and Utility from each part’s published specs and your schedule, with the raw basis under the chart. 'How accurate is this?' shows the model's idle, full-load and daily-average draw next to the 80 PLUS curve that turns component watts into wall watts — the loss you pay for in every unit.",
       "'Share this estimate' gives you a link to the build. PDF and HTML export the whole thing as a report.",
     ],
     shot: {
@@ -168,7 +168,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     paragraphs: [
       'The calculator keeps every build you make. Name one from the pencil icon in the top bar so you can tell it apart later, then open Compare and pick one as System A and one as System B.',
       'The verdict says which of the two is cheaper and by how much, in rupees per year and per month. Under it the bars are drawn to scale, row by row — energy per year, cost per year, peak draw at the wall — so the gap is something you can see, not only a number you are told.',
-      'The performance radar overlays both systems on the same six 0–100 scales. Gaming and Compute come from published benchmark results for the selected GPU and CPU; a part with no published benchmark reads 0 on that axis, which the table under the chart states explicitly.',
+      'The performance radar overlays both systems on the same six 0–100 scales. CPU, GPU, Memory and Storage are scored from each part’s published vendor specs against fixed references, Power rewards lower draw, and Utility weights those parts for the scheduled use cases. The table under the chart shows every score and its raw basis.',
     ],
     shot: {
       src: '/help/compare.png',
@@ -201,7 +201,7 @@ const WALKTHROUGHS: Walkthrough[] = [
     paragraphs: [
       'Everything here is a model built from rated specifications. That is fine for most cards, but a factory-overclocked card, or one running with a non-standard power limit, will read low — the catalogue knows the rated TDP, not what your card actually does.',
       "So measure it. The 'How accurate is this?' panel takes your own idle and full-load readings, and a daily average if you have one, and sets the estimate against them. If your meter only reports kWh, enter the start and end readings and the elapsed hours under 'Wall meter reading in kWh' and press 'Use as Average'. Use your numbers where the gap matters.",
-      'Two ground rules: this is an estimate and not electrical advice, and your utility’s tariff card is the authority on what you actually pay.',
+      'Two ground rules: this is a planning estimate for understanding possible budget impact — not a legal document and not legal or electrical advice — and your utility’s tariff card is the authority on what you actually pay.',
     ],
     to: '/about',
     linkLabel: 'Read how the estimate is built',
@@ -260,7 +260,7 @@ const FAQ: FaqItem[] = [
   {
     question: 'What do the performance radar axes mean?',
     answer:
-      'All six scores run 0–100, higher is better, and each row under the chart shows the raw fact it came from. Gaming is the selected GPU’s published fps scaled to the fastest benchmarked card; Compute is the CPU’s published render/compile times scaled to the fastest result; Low power falls as the 24-hour average wall draw rises; Utility averages CPU threads, RAM, storage read speed and VRAM against fixed references; PSU headroom is installed wattage against the recommended size; Expandability scores the motherboard’s max RAM, M.2 slots, SATA ports and PCIe version. Missing parts or missing benchmarks score 0 and say so.',
+      'All six scores run 0–100, higher is better, and each row under the chart shows the raw fact it came from. CPU scales published threads against a 32-thread reference; GPU combines VRAM capacity and type with board power against a 24 GB / 450 W reference; Memory combines capacity and bandwidth (speed × 8 bytes × modules) against 64 GB / 96 GB/s; Storage combines rated read/write speed and capacity against 7000 / 6000 MB/s and 2 TB, using typical class speeds where a drive has no rated figures; Power falls as the 24-hour average wall draw rises; Utility is a weighted average of the four component scores, weighted toward your scheduled use cases (for example, gaming leans on GPU, code compiling on CPU and memory). Missing parts score 0 and say so.',
   },
   {
     question: 'Which countries are supported?',

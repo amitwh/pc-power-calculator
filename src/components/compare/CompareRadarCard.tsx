@@ -35,8 +35,9 @@ export function CompareRadarCard({ builds }: Props) {
     <Card>
       <CardTitle className="text-base">Performance radar</CardTitle>
       <p className="text-xs text-gray-500 -mt-1 mb-1">
-        Both systems are scored 0–100 on the same fixed scales from published benchmarks and
-        their parts.
+        Both systems are scored 0–100 on the same fixed scales from each part’s published specs
+        and its schedule. Higher is better; Power rewards lower draw and Utility weights the
+        parts for the scheduled use cases.
       </p>
 
       <DeferInView placeholder={<div className="h-[320px]" aria-hidden />}>

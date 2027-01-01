@@ -13,6 +13,30 @@ beforeEach(() => {
 });
 
 describe('buildStore — single-build actions on active build', () => {
+  test('setCpuPower stores and clears AMD PBO / Intel PL2 choices', () => {
+    useBuildStore.getState().setCpuPower({ pbo: true });
+    expect(active()!.cpu_power).toEqual({ pbo: true });
+    useBuildStore.getState().setCpuPower({ pbo: false });
+    expect(active()!.cpu_power).toBeUndefined();
+
+    useBuildStore.getState().setCpuPower({ pbo: true, amd_ppt_w: 200, amd_tdc_a: 150, amd_edc_a: 200 });
+    expect(active()!.cpu_power).toEqual({
+      pbo: true,
+      amd_ppt_w: 200,
+      amd_tdc_a: 150,
+      amd_edc_a: 200,
+    });
+    useBuildStore.getState().setCpuPower({ amd_ppt_w: undefined });
+    expect(active()!.cpu_power).toEqual({ pbo: true, amd_tdc_a: 150, amd_edc_a: 200 });
+    useBuildStore.getState().setCpuPower({ pbo: false, amd_tdc_a: undefined, amd_edc_a: undefined });
+    expect(active()!.cpu_power).toBeUndefined();
+
+    useBuildStore.getState().setCpuPower({ intel_pl2: true });
+    expect(active()!.cpu_power).toEqual({ intel_pl2: true });
+    useBuildStore.getState().setCpuPower({ intel_pl2: false });
+    expect(active()!.cpu_power).toBeUndefined();
+  });
+
   test('setComponent assigns a slot', () => {
     useBuildStore.getState().setComponent('cpu', 'cpu-amd-ryzen-7-7800x3d');
     expect(active()!.components.cpu).toBe('cpu-amd-ryzen-7-7800x3d');

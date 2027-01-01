@@ -43,6 +43,11 @@ export const SETTINGS_GUIDE: ReadonlyArray<SettingGroup> = [
         effect: 'Scales that part’s whole power model by (1 + %/100) — 10% on a 125 W CPU raises full-load draw from 125 W to 137.5 W and also raises its idle baseline proportionally. It does not simulate performance gains, only the extra power.',
       },
       {
+        name: 'AMD PBO / Intel PL1 & PL2',
+        what: 'Vendor-specific CPU power-limit control under Advanced. AMD PBO appears for Ryzen 3000-series and newer (except Zen+ 3200G/3400G APUs); Intel PL1/PL2 appears for Intel CPUs.',
+        effect: 'AMD PBO off caps at rated TDP; PBO on uses PPT, TDC and EDC limits — prefilled with standard values for the CPU’s TDP class (e.g. 65 W → 88 W / 75 A / 150 A) and editable. The tightest of PPT, TDC and EDC caps full-load draw. Intel PL1 caps at rated TDP; PL2 allows turbo headroom up to 2× rated TDP (MTP). Both leave idle draw unchanged and raise peak draw/PSU sizing accordingly.',
+      },
+      {
         name: 'Case fans',
         what: 'A count of generic case fans beyond any individual fan models you add from the catalog.',
         effect: 'Each counted fan adds a constant 2 W to component draw at all times the PC is on. Individual catalog fans use their own rated draw instead.',
@@ -164,7 +169,7 @@ export const SETTINGS_GUIDE: ReadonlyArray<SettingGroup> = [
       {
         name: 'Performance radar',
         what: 'Six-axis 0–100 chart for the active build on the calculator page and overlaid for both systems on the Compare page.',
-        effect: 'Gaming and Compute use published benchmark results for the selected GPU/CPU (0 when the part has no benchmark), Low power uses the 24-hour average wall draw, Utility scores threads/RAM/storage read/VRAM, PSU headroom compares installed and recommended PSU size, and Expandability scores the motherboard’s RAM ceiling, M.2 slots, SATA ports and PCIe version. The table under each chart lists every score and its raw basis.',
+        effect: 'CPU, GPU, Memory and Storage are scored from each part’s published vendor specs against fixed reference numbers (32 threads, 24 GB VRAM / 450 W board power, 64 GB / 96 GB/s RAM, 7000 / 6000 MB/s and 2 TB storage). Power falls as the 24-hour average wall draw rises. Utility is a weighted average of the four component scores, weighted toward the scheduled use cases (gaming leans on GPU, compiling on CPU/memory, servers on storage). Missing parts read 0, and the table under each chart lists every score and its raw basis.',
       },
       {
         name: 'New build (Compare page)',

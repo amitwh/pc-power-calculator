@@ -67,9 +67,10 @@ export default function Footer() {
       </div>
 
       <p className="mt-5 leading-relaxed text-gray-500">
-        Figures are estimates for information only — not electrical or financial advice. Power is
-        modelled from rated specifications; verify specs with manufacturers and rates with your
-        utility's tariff card.
+        Figures are estimates for information only — a calculator for understanding possible impact
+        on your electricity budget, not a legal document and not legal, electrical or financial
+        advice. Power is modelled from rated specifications; verify specs with manufacturers and
+        rates with your utility's tariff card.
       </p>
     </footer>
   );

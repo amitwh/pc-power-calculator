@@ -30,9 +30,9 @@ describe('CompareRadarCard', () => {
     expect(screen.getByRole('heading', { name: /Performance radar/i })).toBeInTheDocument();
     expect(screen.getByRole('columnheader', { name: /A · AMD gaming rig/ })).toBeInTheDocument();
     expect(screen.getByRole('columnheader', { name: /B · Intel workstation/ })).toBeInTheDocument();
-    expect(screen.getByText(/Render 410 s/)).toBeInTheDocument();
-    expect(screen.getByText(/Render 290 s/)).toBeInTheDocument();
-    expect(screen.getAllByText('76/100').length).toBeGreaterThan(0);
+    expect(screen.getByText(/8 cores · 16 threads/)).toBeInTheDocument();
+    expect(screen.getByText(/24 cores · 32 threads/)).toBeInTheDocument();
+    expect(screen.getAllByText('50/100').length).toBeGreaterThan(0);
     expect(screen.getAllByText('100/100').length).toBeGreaterThan(0);
   });
 

@@ -9,8 +9,9 @@ import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import { HelpTip } from '@/components/ui/HelpTip';
 import { categoryColor } from '@/lib/categoryColors';
+import { stockAmdLimits, supportsAmdPbo } from '@/lib/calc/cpuPower';
 import { confidenceFor } from '@/lib/data/confidence';
-import type { ComponentSlot } from '@/types/build';
+import type { ComponentSlot, CpuPowerConfig } from '@/types/build';
 import type { ComponentCategory, Component } from '@/types/component';
 
 /** Catalog category → build slot it lands in when picked (canonical keys). */
@@ -82,6 +83,7 @@ export function BuildPicker() {
   const setQty = useBuildStore((s) => s.setQty);
   const setTdpOverride = useBuildStore((s) => s.setTdpOverride);
   const setOverclock = useBuildStore((s) => s.setOverclock);
+  const setCpuPower = useBuildStore((s) => s.setCpuPower);
   const setCaseFans = useBuildStore((s) => s.setCaseFans);
   const addCustomPeripheral = useBuildStore((s) => s.addCustomPeripheral);
   const removeCustomPeripheral = useBuildStore((s) => s.removeCustomPeripheral);
@@ -361,6 +363,66 @@ export function BuildPicker() {
           Advanced
         </summary>
         <div className="mt-2 space-y-2">
+          {(() => {
+            const cpuId = activeBuild.components.cpu;
+            const cpu = cpuId ? findComponent(cpuId) : undefined;
+            const brand = cpu?.brand?.trim().toLowerCase();
+            if (brand === 'amd' && supportsAmdPbo(cpu?.model)) {
+              const id = `cpu-pbo-${fieldId}`;
+              const power = activeBuild.cpu_power;
+              const pboOn = Boolean(power?.pbo);
+              return (
+                <>
+                  <div className="flex items-center gap-2">
+                    <label htmlFor={id} className="w-20 shrink-0 text-sm text-gray-600 dark:text-gray-400">
+                      AMD PBO
+                    </label>
+                    <Select
+                      id={id}
+                      className="!min-h-8 !px-2 !text-xs"
+                      value={pboOn ? 'on' : 'off'}
+                      options={[
+                        { value: 'off', label: 'Off — capped at rated TDP' },
+                        { value: 'on', label: 'On — use PPT / TDC / EDC limits' },
+                      ]}
+                      onChange={(e) => setCpuPower({ pbo: e.target.value === 'on' })}
+                    />
+                  </div>
+                  {pboOn && (
+                    <AmdLimitsEditor
+                      key={cpu?.id ?? 'amd'}
+                      tdp={cpu?.tdp_w ?? 65}
+                      socket={typeof cpu?.specs.socket === 'string' ? cpu.specs.socket : undefined}
+                      config={power}
+                      onChange={setCpuPower}
+                      fieldId={fieldId}
+                    />
+                  )}
+                </>
+              );
+            }
+            if (brand === 'intel') {
+              const id = `cpu-intel-pl2-${fieldId}`;
+              return (
+                <div className="flex items-center gap-2">
+                  <label htmlFor={id} className="w-20 shrink-0 text-sm text-gray-600 dark:text-gray-400">
+                    Intel PL1 / PL2
+                  </label>
+                  <Select
+                    id={id}
+                    className="!min-h-8 !px-2 !text-xs"
+                    value={activeBuild.cpu_power?.intel_pl2 ? 'pl2' : 'pl1'}
+                    options={[
+                      { value: 'pl1', label: 'PL1 — rated TDP (sustained)' },
+                      { value: 'pl2', label: 'PL2 — MTP turbo (~2× TDP)' },
+                    ]}
+                    onChange={(e) => setCpuPower({ intel_pl2: e.target.value === 'pl2' })}
+                  />
+                </div>
+              );
+            }
+            return null;
+          })()}
           <div className="space-y-1">
             {([
               { part: 'cpu' as const, label: 'CPU OC' },
@@ -420,9 +482,11 @@ export function BuildPicker() {
           </div>
           <p className="text-xs leading-relaxed text-gray-500 dark:text-gray-400">
             CPU / GPU OC % scales that part’s rated draw by (1 + %/100), including its idle floor —
-            10% on a 125 W CPU raises full-load draw to 137.5 W. Case fans add a fixed 2 W each.
-            Custom device adds a constant draw (desk lamp, speakers, router) whenever the PC is
-            on.
+            10% on a 125 W CPU raises full-load draw to 137.5 W. AMD PBO On applies PPT, TDC and
+            EDC (standard limits prefilled for the CPU’s TDP, adjustable); Intel PL2 allows the
+            turbo power headroom up to 2× rated TDP (MTP/PL2 vs PL1). Both change only the active
+            load, not idle draw. Case fans add a fixed 2 W each. Custom device adds a constant
+            draw (desk lamp, speakers, router) whenever the PC is on.
           </p>
 
           {/* Custom device — anything not in the catalog */}
@@ -430,6 +494,108 @@ export function BuildPicker() {
         </div>
       </details>
     </Card>
+  );
+}
+
+const AMD_LIMIT_FIELDS = [
+  { key: 'amd_ppt_w' as const, label: 'PPT (W)', max: 2000, stock: (s: { pptW: number }) => s.pptW },
+  { key: 'amd_tdc_a' as const, label: 'TDC (A)', max: 500, stock: (s: { tdcA: number }) => s.tdcA },
+  { key: 'amd_edc_a' as const, label: 'EDC (A)', max: 1000, stock: (s: { edcA: number }) => s.edcA },
+];
+
+/** Editable AMD PPT / TDC / EDC limits, prefilled with standard values for the TDP. */
+function AmdLimitsEditor({
+  tdp,
+  socket,
+  config,
+  onChange,
+  fieldId,
+}: {
+  tdp: number;
+  socket?: string;
+  config: CpuPowerConfig | undefined;
+  onChange: (patch: Partial<CpuPowerConfig>) => void;
+  fieldId: string;
+}) {
+  const stock = stockAmdLimits(tdp, socket);
+  const [draft, setDraft] = useState<Record<string, string>>(() => ({
+    amd_ppt_w: String(config?.amd_ppt_w ?? stock.pptW),
+    amd_tdc_a: String(config?.amd_tdc_a ?? stock.tdcA),
+    amd_edc_a: String(config?.amd_edc_a ?? stock.edcA),
+  }));
+  const hasOverride =
+    config?.amd_ppt_w !== undefined ||
+    config?.amd_tdc_a !== undefined ||
+    config?.amd_edc_a !== undefined;
+
+  const commit = (key: 'amd_ppt_w' | 'amd_tdc_a' | 'amd_edc_a', raw: string, max: number) => {
+    setDraft((prev) => ({ ...prev, [key]: raw }));
+    const n = Number(raw.trim());
+    onChange({
+      [key]: raw.trim() !== '' && Number.isFinite(n) && n > 0 ? Math.min(max, n) : undefined,
+    });
+  };
+
+  const reset = () => {
+    setDraft({
+      amd_ppt_w: String(stock.pptW),
+      amd_tdc_a: String(stock.tdcA),
+      amd_edc_a: String(stock.edcA),
+    });
+    onChange({ amd_ppt_w: undefined, amd_tdc_a: undefined, amd_edc_a: undefined });
+  };
+
+  return (
+    <div className="space-y-1 rounded-8 border border-gray-100 p-2 dark:border-gray-800">
+      <div className="flex flex-wrap gap-2">
+        {AMD_LIMIT_FIELDS.map((f) => {
+          const fid = `${f.key}-${fieldId}`;
+          const standard = f.stock(stock);
+          return (
+            <div key={f.key} className="min-w-0 flex-1">
+              <label
+                htmlFor={fid}
+                className="mb-0.5 block text-[11px] font-semibold text-gray-600 dark:text-gray-300"
+              >
+                {f.label}
+              </label>
+              <input
+                id={fid}
+                type="number"
+                inputMode="numeric"
+                min={1}
+                max={f.max}
+                step={1}
+                value={draft[f.key] ?? String(standard)}
+                onChange={(e) => commit(f.key, e.target.value, f.max)}
+                onBlur={(e) => {
+                  const n = Number(e.target.value.trim());
+                  if (e.target.value.trim() === '' || !Number.isFinite(n) || n <= 0) {
+                    setDraft((prev) => ({ ...prev, [f.key]: String(standard) }));
+                    onChange({ [f.key]: undefined });
+                  }
+                }}
+                className="h-8 w-full rounded-8 border border-gray-300 bg-white px-2 font-numeric text-sm tabular-nums dark:border-gray-700 dark:bg-gray-900"
+              />
+            </div>
+          );
+        })}
+      </div>
+      <p className="text-[11px] leading-snug text-gray-500">
+        Standard for {tdp} W TDP{socket ? ` (${socket})` : ''}: PPT {stock.pptW} W · TDC{' '}
+        {stock.tdcA} A · EDC {stock.edcA} A. The tightest of the three limits caps full-load draw;
+        raising PPT alone does nothing while TDC stays at stock.
+      </p>
+      {hasOverride && (
+        <button
+          type="button"
+          onClick={reset}
+          className="text-[11px] font-semibold text-brand-text underline underline-offset-2 dark:text-orange-300"
+        >
+          Reset AMD limits to standard
+        </button>
+      )}
+    </div>
   );
 }
 

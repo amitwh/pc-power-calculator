@@ -129,7 +129,18 @@ function kvRows(rows: KvRow[]): string {
  * self-contained: no images, icon fonts or external stylesheet/font requests,
  * so it renders offline from a file:// URL.
  */
-export function buildExportHtml(report: PdfReport, build: BuildConfig): string {
+export function buildExportHtml(
+  report: PdfReport,
+  build: BuildConfig,
+  logoDataUrl: string | null = null,
+): string {
+  // Only an inline raster data URL is accepted: the report stays self-contained
+  // and the attribute cannot be used for script injection.
+  const safeLogo =
+    typeof logoDataUrl === 'string' &&
+    /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+={0,2}$/.test(logoDataUrl)
+      ? logoDataUrl
+      : null;
   const currency = report.currency;
   const yearly = report.totals.yearly;
   const totals = reconciledTotals(report);
@@ -468,6 +479,12 @@ ${measuredBody}
     print-color-adjust: exact;
   }
   .page { max-width: 780px; margin: 0 auto; padding: 28px 28px 40px; background: #fff; }
+  /* One-column layout table so the header in <thead> repeats on every
+     printed page (Chromium/WebKit honour table-header-group, position:fixed
+     overlaps the first lines of each page). */
+  .print-frame { width: 100%; border-collapse: collapse; }
+  .print-frame > thead > tr > td,
+  .print-frame > tbody > tr > td { padding: 0; }
   .brandbar {
     display: flex; justify-content: space-between; align-items: center;
     gap: 16px; flex-wrap: wrap;
@@ -476,6 +493,10 @@ ${measuredBody}
     font-size: 12px; letter-spacing: .06em;
   }
   .brandbar .brand { font-weight: 700; letter-spacing: .14em; }
+  .brandbar .brand-logo {
+    display: block; height: 28px; width: auto;
+    background: #fff; border-radius: 6px; padding: 4px 8px;
+  }
   .brandbar .ref {
     font-family: 'JetBrains Mono', ui-monospace, monospace;
     font-variant-numeric: tabular-nums; letter-spacing: 0;
@@ -693,10 +714,17 @@ ${measuredBody}
 <body>
 <div class="watermark" aria-hidden="true"><span>ConcreteInfo PC Power Consumption Calculator</span></div>
 <div class="page">
-  <header class="brandbar">
-    <span class="brand">PC POWER CALCULATOR</span>
-    <span class="ref">${escapeHtml(currency.code)} report · ${escapeHtml(date)} · ${escapeHtml(reportId)}</span>
-  </header>
+  <table class="print-frame">
+    <thead>
+      <tr><td>
+        <header class="brandbar">
+          ${safeLogo ? `<img class="brand-logo" src="${safeLogo}" alt="PC Power Calculator" />` : '<span class="brand">PC POWER CALCULATOR</span>'}
+          <span class="ref">${escapeHtml(currency.code)} report · ${escapeHtml(date)} · ${escapeHtml(reportId)}</span>
+        </header>
+      </td></tr>
+    </thead>
+    <tbody>
+      <tr><td>
   <main>
     <h1>${escapeHtml(report.buildName)}</h1>
     <p class="subtitle">${escapeHtml(subtitle)}</p>
@@ -726,6 +754,9 @@ ${measuredBody}
       <a class="reimport screen-only" href="${escapeHtml(reimportHref)}">Open in PC Power Calculator</a>
     </div>
   </footer>
+      </td></tr>
+    </tbody>
+  </table>
 </div>
 <div class="print-footer" aria-hidden="true">${SITE_HOST} · Report ID ${escapeHtml(reportId)} · ${escapeHtml(date)} (IST)</div>
 <script type="application/json" id="build-config">${safeJson}</script>

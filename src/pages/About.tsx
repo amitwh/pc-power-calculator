@@ -492,7 +492,10 @@ export default function About() {
           <p className={`mt-2 ${BODY}`}>
             All figures on this site — power draw, energy use, running cost, PSU sizing — are{' '}
             <strong>estimates for information only</strong> and are not professional, electrical or
-            financial advice. Spec values are compiled from public sources and may be incomplete,
+            financial advice. This is a calculator for understanding the possible impact of your
+            PC's power use on your budget; it is <strong>not a legal document</strong> and must not
+            be relied on for legal, regulatory, billing-dispute or compliance purposes. Spec values
+            are compiled from public sources and may be incomplete,
             rounded or out of date; always verify against the manufacturer's datasheet before
             purchase. For electrical work, UPS/inverter sizing or wiring decisions, consult a
             qualified electrician. Tariff and FX data change frequently — your actual electricity

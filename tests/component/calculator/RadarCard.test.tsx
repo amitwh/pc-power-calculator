@@ -25,9 +25,10 @@ describe('RadarCard', () => {
     render(<RadarCard />);
 
     expect(screen.getByRole('heading', { name: /Performance radar/i })).toBeInTheDocument();
-    expect(screen.getByText('Compute')).toBeInTheDocument();
-    expect(screen.getByText('76/100')).toBeInTheDocument();
-    expect(screen.getByText(/Render 410 s/)).toBeInTheDocument();
+    expect(screen.getByText('CPU')).toBeInTheDocument();
+    expect(screen.getByText('50/100')).toBeInTheDocument();
     expect(screen.getByText(/16 threads/)).toBeInTheDocument();
+    expect(screen.getByText('Memory')).toBeInTheDocument();
+    expect(screen.getByText('Storage')).toBeInTheDocument();
   });
 });

@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { BuildCategory, BuildConfig, ComponentSlot, MeasuredReadings } from '@/types/build';
+import type { BuildCategory, BuildConfig, ComponentSlot, CpuPowerConfig, MeasuredReadings } from '@/types/build';
 import type { WorkloadSchedule } from '@/types/workload';
 import type { Component } from '@/types/component';
 
@@ -84,6 +84,8 @@ interface BuildStore {
   setTdpOverride: (slot: string, watts: number | null) => void;
   /** Set CPU or GPU overclock percentage (0–50). */
   setOverclock: (part: 'cpu' | 'gpu', pct: number) => void;
+  /** Set AMD PBO / Intel base-vs-turbo power limit behaviour. */
+  setCpuPower: (patch: Partial<CpuPowerConfig>) => void;
   /** Set the case-fan count (0–20). */
   setCaseFans: (count: number) => void;
 
@@ -148,6 +150,7 @@ export const useBuildStore = create<BuildStore>()(
           tdpOverrides: { ...active.tdpOverrides },
           quantities: { ...(active.quantities ?? {}) },
           overclock: active.overclock ? { ...active.overclock } : undefined,
+          cpu_power: active.cpu_power ? { ...active.cpu_power } : undefined,
           schedule: active.schedule.map((s) => ({ ...s })),
           location: { ...active.location },
           measured: active.measured ? { ...active.measured } : undefined,
@@ -326,6 +329,36 @@ export const useBuildStore = create<BuildStore>()(
             gpu_pct: part === 'gpu' ? pct : b.overclock?.gpu_pct ?? 0,
           },
         })),
+
+      setCpuPower: (patch) =>
+        updateActive(set, (b) => {
+          const next: CpuPowerConfig = { ...(b.cpu_power ?? {}) };
+          if ('pbo' in patch) {
+            if (patch.pbo) next.pbo = true;
+            else delete next.pbo;
+          }
+          if ('intel_pl2' in patch) {
+            if (patch.intel_pl2) next.intel_pl2 = true;
+            else delete next.intel_pl2;
+          }
+          for (const key of ['amd_ppt_w', 'amd_tdc_a', 'amd_edc_a'] as const) {
+            if (key in patch) {
+              const value = patch[key];
+              if (typeof value === 'number' && Number.isFinite(value) && value > 0) {
+                next[key] = value;
+              } else {
+                delete next[key];
+              }
+            }
+          }
+          const empty =
+            next.pbo === undefined &&
+            next.intel_pl2 === undefined &&
+            next.amd_ppt_w === undefined &&
+            next.amd_tdc_a === undefined &&
+            next.amd_edc_a === undefined;
+          return { ...b, cpu_power: empty ? undefined : next };
+        }),
 
       setCaseFans: (count) =>
         updateActive(set, (b) => ({ ...b, case_fans: Math.max(0, Math.min(20, Math.round(count))) })),

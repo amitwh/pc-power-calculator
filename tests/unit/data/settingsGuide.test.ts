@@ -26,6 +26,7 @@ describe('settingsGuide', () => {
       'Rated watts',
       'Quantity',
       'overclock',
+      'PBO',
       'Case fans',
       'Custom device',
       'System type',

@@ -73,7 +73,7 @@ const PDF_SOURCE_URL = SITE;
  */
 const NUMERIC_FONT_STACK = [REPORT_FONT_FAMILIES.numeric, REPORT_FONT_FAMILIES.body];
 const SHORT_DISCLAIMER =
-  'Estimates only: power is modelled from rated specs (or the basis shown), not measured unless labelled, and carbon uses an editable grid factor — not electrical or financial advice.';
+  'Estimates only: a calculator for understanding possible budget impact — not a legal document and not legal, electrical or financial advice. Power is modelled from rated specs (or the basis shown), not measured unless labelled, and carbon uses an editable grid factor.';
 
 const styles = StyleSheet.create({
   page: {

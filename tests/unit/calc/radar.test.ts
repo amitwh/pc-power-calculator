@@ -34,20 +34,20 @@ describe('buildRadar', () => {
   test('empty build returns all six axes at zero with the no-parts basis', () => {
     const axes = buildRadar(makeBuild());
     expect(axes.map((a) => a.key)).toEqual([
-      'gaming',
-      'compute',
-      'lowPower',
+      'cpu',
+      'gpu',
+      'memory',
+      'storage',
+      'power',
       'utility',
-      'psuHeadroom',
-      'expandability',
     ]);
     expect(axes.map((a) => a.label)).toEqual([
-      'Gaming',
-      'Compute',
-      'Low power',
+      'CPU',
+      'GPU',
+      'Memory',
+      'Storage',
+      'Power',
       'Utility',
-      'PSU headroom',
-      'Expandability',
     ]);
     expect(axes).toHaveLength(6);
     for (const a of axes) {
@@ -56,54 +56,60 @@ describe('buildRadar', () => {
     }
   });
 
-  test('scores a full modern build from the published benchmarks and specs', () => {
+  test('scores each part from its published vendor specs on fixed 0–100 scales', () => {
     const axes = buildRadar(makeBuild({ components: FULL_COMPONENTS }));
 
-    expect(axis(axes, 'gaming').score).toBe(100);
-    expect(axis(axes, 'gaming').raw).toBe('165 fps · Cyberpunk 2077, Ultra');
+    expect(axis(axes, 'cpu').score).toBe(50);
+    expect(axis(axes, 'cpu').raw).toBe('8 cores · 16 threads');
 
-    expect(axis(axes, 'compute').score).toBe(76);
-    expect(axis(axes, 'compute').raw).toContain('Render 410 s');
-    expect(axis(axes, 'compute').raw).toContain('Compile 320 s');
+    expect(axis(axes, 'gpu').score).toBe(98);
+    expect(axis(axes, 'gpu').raw).toBe('24 GB GDDR6X · 450 W board power');
 
-    expect(axis(axes, 'utility').score).toBe(75);
-    expect(axis(axes, 'utility').raw).toBe('16 threads · 32 GB RAM · 7400 MB/s · 24 GB VRAM');
+    expect(axis(axes, 'memory').score).toBe(75);
+    expect(axis(axes, 'memory').raw).toBe('32 GB · DDR5-6000 · 96 GB/s');
 
-    expect(axis(axes, 'psuHeadroom').score).toBe(100);
-    expect(axis(axes, 'psuHeadroom').raw).toBe('850 W installed vs 850 W recommended');
+    expect(axis(axes, 'storage').score).toBe(78);
+    expect(axis(axes, 'storage').raw).toBe('7400 / 5500 MB/s · 1000 GB · NVMe');
 
-    expect(axis(axes, 'expandability').score).toBe(83);
-    expect(axis(axes, 'expandability').raw).toContain('mATX');
-    expect(axis(axes, 'expandability').raw).toContain('128 GB max');
-    expect(axis(axes, 'expandability').raw).toContain('2× M.2');
-    expect(axis(axes, 'expandability').raw).toContain('PCIe 5.0');
+    const power = axis(axes, 'power');
+    expect(power.score).toBeGreaterThan(0);
+    expect(power.score).toBeLessThan(100);
+    expect(power.raw.endsWith('W average over 24 h')).toBe(true);
 
-    const lowPower = axis(axes, 'lowPower');
-    expect(lowPower.score).toBeGreaterThan(0);
-    expect(lowPower.score).toBeLessThan(100);
-    expect(lowPower.raw.endsWith('W average over 24 h')).toBe(true);
+    // 0.35×50 + 0.10×98 + 0.25×75 + 0.30×78 = 69.45 → 69
+    expect(axis(axes, 'utility').score).toBe(69);
+    expect(axis(axes, 'utility').raw).toBe('Schedule-weighted: Productivity 8 h/day');
   });
 
-  test('GPU without published benchmarks scores gaming 0 and says so', () => {
-    const axes = buildRadar(
-      makeBuild({ components: { gpu: 'gpu-amd-hd2400pro' } }),
-    );
-    const gaming = axis(axes, 'gaming');
-    expect(gaming.score).toBe(0);
-    expect(gaming.raw.toLowerCase()).toContain('no published benchmark');
-  });
-
-  test('missing CPU/GPU/motherboard/PSU each give a named zero basis', () => {
+  test('missing CPU/GPU/RAM/storage each give a named zero basis', () => {
     const axes = buildRadar(makeBuild({ components: { cpu: 'cpu-amd-ryzen-7-7800x3d' } }));
-    expect(axis(axes, 'gaming').raw).toBe('No GPU selected');
-    expect(axis(axes, 'psuHeadroom').raw).toBe('No PSU selected');
-    expect(axis(axes, 'expandability').raw).toBe('No motherboard selected');
+    expect(axis(axes, 'gpu').raw).toBe('No GPU selected');
+    expect(axis(axes, 'memory').raw).toBe('No RAM selected');
+    expect(axis(axes, 'storage').raw).toBe('No storage selected');
 
     const gpuOnly = buildRadar(makeBuild({ components: { gpu: 'gpu-nvidia-rtx-4090' } }));
-    expect(axis(gpuOnly, 'compute').raw).toBe('No CPU selected');
+    expect(axis(gpuOnly, 'cpu').raw).toBe('No CPU selected');
   });
 
-  test('a heavier build scores lower on low power than a lighter one', () => {
+  test('CPU score scales with published thread count', () => {
+    const intel = buildRadar(makeBuild({ components: { cpu: 'cpu-intel-i9-14900k' } }));
+    expect(axis(intel, 'cpu').score).toBe(100);
+    expect(axis(intel, 'cpu').raw).toBe('24 cores · 32 threads');
+  });
+
+  test('storage without rated speeds falls back to typical figures for its class', () => {
+    const axes = buildRadar(
+      makeBuild({ components: { storage: ['storage-seagate-barracuda-7200-7-80gb'] } }),
+    );
+    const storage = axis(axes, 'storage');
+    expect(storage.score).toBe(3);
+    expect(storage.raw).toContain('100 / 100 MB/s');
+    expect(storage.raw).toContain('80 GB');
+    expect(storage.raw).toContain('IDE HDD');
+    expect(storage.raw).toContain('class typical where unrated');
+  });
+
+  test('a heavier build scores lower on power than a lighter one', () => {
     const light = buildRadar(
       makeBuild({
         components: { cpu: 'cpu-amd-ryzen-7-7800x3d', gpu: 'gpu-amd-hd2400pro' },
@@ -119,32 +125,43 @@ describe('buildRadar', () => {
         ],
       }),
     );
-    expect(axis(heavy, 'lowPower').score).toBeLessThan(axis(light, 'lowPower').score);
+    expect(axis(heavy, 'power').score).toBeLessThan(axis(light, 'power').score);
   });
 
-  test('counts RAM per resolved unit (quantities multiply capacity)', () => {
-    const single = buildRadar(makeBuild({ components: FULL_COMPONENTS }));
+  test('counts RAM per resolved unit (quantities multiply capacity and bandwidth)', () => {
     const doubled = buildRadar(
       makeBuild({
         components: FULL_COMPONENTS,
         quantities: { 'ram-adata-xpg-lancer-blade-32gb-ddr5-6000': 2 },
       }),
     );
-    // Threads 50, RAM 100, storage 100, VRAM 100 → mean 87.5 → 88.
-    expect(axis(single, 'utility').score).toBe(75);
-    expect(axis(doubled, 'utility').score).toBe(88);
-    expect(axis(doubled, 'utility').raw).toContain('64 GB RAM');
+    expect(axis(doubled, 'memory').score).toBe(100);
+    expect(axis(doubled, 'memory').raw).toBe('64 GB · DDR5-6000 · 192 GB/s');
   });
 
-  test('expandability ignores spec fields the motherboard does not publish', () => {
-    // This board has no m2_slots and no pcie_version; only max_ram_gb (4) and
-    // sata_ports (4) are measurable: (4/128*100 + 4/6*100) / 2 ≈ 35.
-    const axes = buildRadar(
-      makeBuild({ components: { motherboard: 'mb-abit-ic7-g' } }),
+  test('utility weights the parts toward the scheduled purpose', () => {
+    const gaming = buildRadar(
+      makeBuild({
+        components: FULL_COMPONENTS,
+        schedule: [{ workload_id: 'gaming_1080p', hours_per_day: 8 }],
+      }),
     );
-    const expandability = axis(axes, 'expandability');
-    expect(expandability.score).toBe(35);
-    expect(expandability.raw).not.toContain('M.2');
-    expect(expandability.raw).not.toContain('PCIe');
+    const office = buildRadar(
+      makeBuild({
+        components: FULL_COMPONENTS,
+        schedule: [{ workload_id: 'office', hours_per_day: 8 }],
+      }),
+    );
+    expect(axis(gaming, 'utility').score).toBe(81);
+    expect(axis(office, 'utility').score).toBe(69);
+    expect(axis(gaming, 'utility').score).toBeGreaterThan(axis(office, 'utility').score);
+    expect(axis(gaming, 'utility').raw).toContain('Gaming 8 h/day');
+  });
+
+  test('utility falls back to equal weights when nothing is scheduled', () => {
+    const axes = buildRadar(makeBuild({ components: FULL_COMPONENTS, schedule: [] }));
+    // (50 + 98 + 75 + 78) / 4 = 75.25 → 75
+    expect(axis(axes, 'utility').score).toBe(75);
+    expect(axis(axes, 'utility').raw).toBe('No scheduled hours — equal component weights');
   });
 });

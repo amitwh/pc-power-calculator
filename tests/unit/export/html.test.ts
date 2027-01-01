@@ -87,7 +87,7 @@ describe('buildExportHtml — document shape', () => {
     // Hero plus the nine numbered report sections.
     expect(doc.querySelectorAll('main > section')).toHaveLength(10);
     // Three non-PSU devices, and the PSU only in the power-supply block.
-    expect(doc.querySelectorAll('table tbody tr')).toHaveLength(3);
+    expect(doc.querySelectorAll('table:not(.print-frame) tbody tr')).toHaveLength(3);
     expect(doc.querySelector('footer .disclaimer')?.textContent).toBe(REPORT_DISCLAIMER);
     expect(doc.querySelectorAll('.fact-v')).toHaveLength(3);
     expect(doc.querySelectorAll('.gauge-seg').length).toBeGreaterThan(0);
@@ -111,6 +111,28 @@ describe('buildExportHtml — document shape', () => {
     expect(out).toContain('pointer-events: none');
     expect(out).toContain('opacity: .05');
     expect(out).toContain('position: fixed');
+  });
+
+  test('puts the logo top-left in the repeating print header when supplied', () => {
+    const png =
+      'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==';
+    const out = buildExportHtml(report, build, png);
+    const doc = new DOMParser().parseFromString(out, 'text/html');
+    const header = doc.querySelector('header.brandbar');
+    expect(header).not.toBeNull();
+    const img = header?.querySelector('img.brand-logo');
+    expect(img?.getAttribute('src')).toBe(png);
+    expect(img?.getAttribute('alt')).toBe('PC Power Calculator');
+    // Inside thead so the header repeats on every printed page.
+    expect(header?.closest('thead')).not.toBeNull();
+    expect(doc.querySelectorAll('main > section')).toHaveLength(10);
+  });
+
+  test('ignores a logo value that is not an inline raster image', () => {
+    const out = buildExportHtml(report, build, 'javascript:alert(1)');
+    expect(out).not.toContain('javascript:alert(1)');
+    expect(out).not.toContain('<img');
+    expect(out).toContain('<span class="brand">PC POWER CALCULATOR</span>');
   });
 
   test('renders all nine report sections in order', () => {

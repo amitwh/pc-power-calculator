@@ -173,9 +173,10 @@ export function ExportMenu({
     }
   };
 
-  const onHtml = () => {
+  const onHtml = async () => {
     const report = makeReport();
-    downloadExportHtml(buildExportHtml(report, build), reportFileName(report, 'html'));
+    const logoDataUrl = await loadBrandLogo().catch(() => null);
+    downloadExportHtml(buildExportHtml(report, build, logoDataUrl), reportFileName(report, 'html'));
     trackExport('html');
   };
 

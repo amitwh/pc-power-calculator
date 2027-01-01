@@ -20,9 +20,10 @@ export function RadarCard() {
     <Card>
       <CardTitle className="text-base">Performance radar</CardTitle>
       <p className="text-xs text-gray-500 -mt-1 mb-1">
-        Six 0–100 scores from published benchmarks and the selected parts; higher is better.
-        Gaming and Compute show 0 when the selected part has no published benchmark in the
-        bundled data.
+        Six 0–100 scores from the selected parts’ published specs and your schedule; higher is
+        better. CPU, GPU, Memory and Storage score each part against fixed vendor-spec
+        references, Power rewards lower draw, and Utility weights the parts for your scheduled
+        use cases.
       </p>
 
       <DeferInView placeholder={<div className="h-[320px]" aria-hidden />}>
